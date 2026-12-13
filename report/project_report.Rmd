@@ -1,0 +1,531 @@
+---
+title: "Predicting Diabetes from Routine Clinical Measures"
+subtitle: "IS 6114 Data Analytics – Course Project | First Semester 2026/2027"
+author:
+  - "Abdulmalik Almonif (ID: [ID])"
+  - "[Group member 2] (ID: [ID])"
+  - "[Group member 3] (ID: [ID])"
+date: "`r format(Sys.Date(), '%d %B %Y')`"
+output:
+  pdf_document:
+    latex_engine: xelatex
+    toc: true
+    toc_depth: 2
+    number_sections: true
+    fig_caption: true
+geometry: margin=2.3cm
+fontsize: 11pt
+linkcolor: blue
+urlcolor: blue
+header-includes:
+  - \usepackage{booktabs}
+  - \usepackage{array}
+  - \newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+  - \usepackage{float}
+  - \floatplacement{figure}{H}
+  - \usepackage{caption}
+  - \captionsetup{font=small}
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = FALSE, message = FALSE, warning = FALSE,
+                      fig.align = "center", out.width = "92%")
+knitr::opts_knit$set(root.dir = normalizePath(".."))
+suppressPackageStartupMessages(library(tidyverse))
+```
+
+```{r data}
+tab <- function(name) read_csv(file.path("outputs/tables", paste0(name, ".csv")), show_col_types = FALSE)
+fig <- function(name) normalizePath(file.path("outputs/figures", paste0(name, ".png")))
+k <- function(df, cap, ...) knitr::kable(df, format = "latex", caption = cap, booktabs = TRUE,
+                                         position = "H", linesep = "", ...)
+# kable with fixed-width (wrapping) columns for text-heavy tables
+kw <- function(df, cap, spec) {
+  x <- knitr::kable(df, format = "latex", caption = cap, booktabs = TRUE, position = "H", linesep = "")
+  x <- sub("\\\\begin\\{tabular\\}(\\[t\\])?\\{[^}]*\\}", paste0("\\\\begin{tabular}{", spec, "}"), x)
+  structure(x, format = "latex", class = "knitr_kable")
+}
+fmt_p <- function(p) ifelse(p < 0.001, "< 0.001", sprintf("%.3f", p))
+
+raw   <- read_csv("data/raw/pima_indians_diabetes_raw.csv", show_col_types = FALSE)
+clean <- read_csv("data/processed/pima_clean.csv", show_col_types = FALSE)
+miss  <- tab("wrangling_missing_values")
+outl  <- tab("wrangling_outliers")
+wsum  <- tab("wrangling_summary")
+stats <- tab("eda_summary_statistics")
+byout <- tab("eda_mean_sd_by_outcome")
+bal   <- tab("eda_class_balance")
+rates <- tab("eda_diabetes_rate_by_group")
+anom  <- tab("eda_anomalies")
+cormat <- tab("eda_correlation_matrix")
+norm  <- tab("stats_shapiro_normality")
+gt    <- tab("stats_group_tests")
+chi   <- tab("stats_chi_square")
+lr    <- tab("stats_logistic_regression")
+lrfit <- tab("stats_logistic_fit")
+vif   <- tab("stats_vif")
+bt    <- tab("stats_box_tidwell")
+mcmp  <- tab("stats_model_comparison")
+ref   <- tab("stats_refined_model")
+sdu   <- tab("stats_sd_units")
+split <- tab("ml_split_summary")
+tune  <- tab("ml_rf_tuning_grid")
+cvc   <- tab("ml_cv_auc_comparison")
+test  <- tab("ml_test_metrics")
+aucci <- tab("ml_test_auc_ci")
+imp   <- tab("ml_rf_variable_importance")
+
+pos_pct <- bal$pct[bal$outcome == "Diabetes"]
+or <- function(t) lr$odds_ratio[lr$term == t]
+orl <- function(t) lr$or_low[lr$term == t]; orh <- function(t) lr$or_high[lr$term == t]
+lrp <- function(t) lr$p_value[lr$term == t]
+sd1 <- function(v) sdu$one_sd[sdu$variable == v]
+rate <- function(g) rates$rate[rates$group == g]
+tm <- function(model, rule, col) test[[col]][test$model == model & test$threshold_rule == rule]
+best <- tune[1, ]
+```
+
+**GitHub repository:** `https://github.com/[username]/is6114-diabetes-prediction` *(replace with the group's public link)*
+
+\newpage
+
+# Introduction
+
+Type 2 diabetes is one of the most common chronic diseases worldwide. It often stays undiagnosed for years, and late diagnosis raises the risk of kidney, eye, nerve and heart complications. Screening programmes therefore need a quick way to decide **who should be sent for a full diagnostic test**.
+
+This project asks one question:
+
+> **Can routine clinical measures (glucose, BMI, age, blood pressure, family history and a few others) identify which patients have diabetes, and which measures matter most?**
+
+We use the *Pima Indians Diabetes* dataset, a well-known real-world medical dataset collected by the US National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK). The Pima community of Arizona has one of the highest recorded rates of type 2 diabetes, which is why it was studied closely and why the dataset is widely used to evaluate risk models.
+
+**Purpose of the project.** We apply the full analytics workflow taught in IS 6114:
+
+1. clean and transform the data (wrangling);
+2. explore distributions, relationships and anomalies (EDA);
+3. test which measures differ between diabetic and non-diabetic patients, and estimate their effect with logistic regression;
+4. build, tune and evaluate predictive models (logistic regression and random forest);
+5. document everything so it can be reproduced from the GitHub repository.
+
+**Why this dataset.** It fits the problem directly: it has a clear binary outcome (diabetes yes/no), clinically meaningful predictors, enough records for train/test splitting and cross-validation (`r nrow(raw)` rows, `r ncol(raw)` columns, which exceeds the required 100 samples and 5 attributes), and real data-quality problems (missing values hidden as zeros) that make the wrangling stage meaningful.
+
+# Dataset Description
+
+**Dataset:** Pima Indians Diabetes Database (Healthcare)
+
+**Overview.** Each record is one female patient of Pima Indian heritage, aged 21 or older. The record holds eight measurements from a medical examination and whether the patient tested positive for diabetes according to World Health Organization criteria. The data was first published by Smith et al. (1988), was distributed through the UCI Machine Learning Repository, and was obtained for this project from the `mlbench` R package, which ships an identical copy. The raw file is stored in the repository (`data/raw/pima_indians_diabetes_raw.csv`).
+
+**Size:** `r nrow(raw)` rows × `r ncol(raw)` columns (8 predictors + 1 outcome). After wrangling, the analysis file has `r nrow(clean)` rows × `r ncol(clean)` columns (derived, merged and standardised variables added).
+
+**Variables.**
+
+```{r variables}
+tibble(
+  `Original name` = names(raw),
+  `Name used` = c("pregnancies", "glucose", "blood_pressure", "skin_thickness", "insulin",
+                  "bmi", "pedigree", "age", "outcome"),
+  Description = c("Number of times pregnant",
+                  "Plasma glucose 2 hours into an oral glucose tolerance test (mg/dL)",
+                  "Diastolic blood pressure (mm Hg)",
+                  "Triceps skin-fold thickness (mm)",
+                  "2-hour serum insulin (mu U/mL)",
+                  "Body mass index (kg/m²)",
+                  "Diabetes pedigree function (family-history score)",
+                  "Age (years)",
+                  "Diabetes diagnosis (0 = no, 1 = yes)"),
+  Type = c("Numerical (discrete)", rep("Numerical (continuous)", 6), "Numerical (discrete)",
+           "Categorical (binary target)")
+) |> kw("Variables in the dataset", "L{4.4cm}L{2.5cm}L{5.4cm}L{3.4cm}")
+```
+
+**Context.** The outcome is binary and the predictors are cheap, routine measurements, so the dataset can be used to (a) find which risk factors are most strongly linked to diabetes and (b) train a screening model that flags high-risk patients for confirmatory testing.
+
+**Key characteristics and challenges.**
+
+* **Hidden missing values.** The file contains no `NA` values, but zeros appear where a measurement was not taken. A glucose, blood pressure, skin-fold, insulin or BMI value of 0 is physiologically impossible. Insulin is missing for `r miss$pct_missing[miss$variable=="insulin"]`% of patients and skin-fold for `r miss$pct_missing[miss$variable=="skin_thickness"]`%.
+* **Class imbalance.** `r pos_pct`% of patients have diabetes, so accuracy alone is a misleading metric.
+* **Skewed variables.** Insulin, pedigree and age are strongly right-skewed.
+* **Narrow population.** All patients are adult women from one community, which limits how far results generalise.
+* **Moderate size.** `r nrow(raw)` records is enough for the methods used, but confidence intervals on test metrics are wide.
+
+# Data Wrangling
+
+All steps are in `R/01_wrangling.R`. The table below summarises them.
+
+```{r wsteps}
+tibble(
+  Step = c("1. Inspect", "2. Rename", "3. Duplicates", "4. Missing values",
+           "5. Type conversion", "6. Derived variables", "7. Merging",
+           "8. Standardisation", "9. Outliers", "10. Filtering / subsetting", "11. Reshaping"),
+  `What was done` = c(
+    "Loaded the raw CSV and checked structure, types and value ranges with glimpse() and summary statistics.",
+    "Converted CamelCase source names to consistent snake_case and added a patient_id key.",
+    sprintf("Checked for duplicate records: %d found.", wsum$value[wsum$step == "Duplicates found"]),
+    sprintf("Recoded impossible zeros to NA in 5 variables (%d cells). 0 pregnancies is valid and kept.",
+            sum(miss$zeros_recoded_to_NA)),
+    "Counts to integer; the 0/1 outcome to a labelled factor (No diabetes / Diabetes).",
+    "BMI class (WHO cut-offs), age group (21-30, 31-40, 41-50, 51+), glucose band (OGTT cut-offs), insulin-measured flag; log(pedigree).",
+    "Left-joined two reference tables (WHO BMI risk table, OGTT glucose interpretation table) on the derived keys; row count checked unchanged.",
+    "Added z-score copies of all 8 numeric variables (suffix _z) so regression effects are per 1 standard deviation.",
+    "Flagged values beyond 1.5 x IQR. They are kept: all are clinically possible.",
+    sprintf("Complete-case subset on the six low-missingness predictors (%d rows) for regression.",
+            wsum$value[wsum$step == "Rows complete on core predictors"]),
+    "pivot_longer to a long table for faceted plots; pivot_wider to a variable x outcome summary.")
+) |> kw("Data wrangling steps", "L{3.4cm}L{12cm}")
+```
+
+## Handling missing data
+
+```{r miss}
+miss |> rename(Variable = variable, `Zeros recoded to NA` = zeros_recoded_to_NA,
+               `% missing` = pct_missing) |>
+  k("Impossible zeros recoded as missing values")
+```
+
+```{r fig-miss, fig.cap="Share of records missing each measure after recoding impossible zeros.", out.width="75%"}
+knitr::include_graphics(fig("eda_01_missing_values"), rel_path = FALSE)
+```
+
+We chose **not** to fill in missing values in the cleaned file, and to handle them differently in each stage:
+
+* **EDA and group tests** use all observed values of each variable (no data thrown away for other variables).
+* **Logistic regression (Section 5)** uses the six predictors with less than 5% missing values and complete cases (`r lrfit$n` of `r nrow(raw)` patients, 94%). Including insulin (49% missing) would have cut the sample almost in half.
+* **Machine learning (Section 6)** uses all eight predictors and fills gaps with the **median of the training data**, computed inside each cross-validation fold. This avoids *data leakage*: information from validation or test rows never influences the imputation.
+
+## Transformation techniques
+
+* **Standardisation (z-scores).** Variables are on very different scales (pedigree around 0.5, insulin up to 846). Standardised copies make regression coefficients comparable: each odds ratio in Section 5 is the effect of a one standard deviation increase.
+* **Log transform.** `log(pedigree)` reduces right skew and is used in the refined regression model.
+* **Merging.** The WHO BMI reference table adds a risk description to each BMI class; the oral glucose tolerance test (OGTT) table adds a clinical interpretation to each glucose band. A check confirms the joins keep all `r nrow(raw)` rows.
+* **Reshaping.** The data is pivoted to long format (one row per patient–variable pair) for faceted histograms and box plots, and pivoted back to wide format for the summary by outcome.
+
+# Exploratory Data Analysis
+
+## Summary statistics
+
+```{r stats-tab}
+stats |>
+  select(Variable = variable, n, Missing = missing, Mean = mean, SD = sd, Min = min,
+         Median = median, Max = max, Skew = skewness) |>
+  k("Summary statistics after cleaning (observed values only)")
+```
+
+```{r byout-tab}
+read_csv(file.path("outputs/tables", "eda_mean_sd_by_outcome.csv"), show_col_types = FALSE) |>
+  rename(Variable = variable, `No diabetes: mean (SD)` = `No diabetes`, `Diabetes: mean (SD)` = Diabetes) |>
+  k("Mean (standard deviation) by outcome")
+```
+
+The data has `r bal$n[1]` non-diabetic and `r bal$n[2]` diabetic patients (`r pos_pct`%). Diabetic patients have a higher average on every measure. The largest gap is glucose (`r byout[[3]][byout$variable=="glucose"]` vs `r byout[[2]][byout$variable=="glucose"]` mg/dL).
+
+## Distributions and group differences
+
+```{r fig-hist, fig.cap="Distributions by outcome. Glucose separates the two groups most clearly; insulin, pedigree and age are right-skewed."}
+knitr::include_graphics(fig("eda_02_histograms"), rel_path = FALSE)
+```
+
+```{r fig-box, fig.cap="Box plots by outcome. Diabetic patients have higher medians on all eight measures."}
+knitr::include_graphics(fig("eda_03_boxplots"), rel_path = FALSE)
+```
+
+## Relationships between variables
+
+```{r fig-cor, fig.cap="Correlation matrix. The strongest pairs are BMI–skin fold, glucose–insulin and age–pregnancies.", out.width="72%"}
+knitr::include_graphics(fig("eda_04_correlation_heatmap"), rel_path = FALSE)
+```
+
+```{r fig-scatter, fig.cap="Glucose against BMI. Most diabetic patients sit to the right of the 140 mg/dL impaired-tolerance line and above BMI 30.", out.width="80%"}
+knitr::include_graphics(fig("eda_05_scatter_glucose_bmi"), rel_path = FALSE)
+```
+
+```{r fig-rates, fig.cap="Diabetes prevalence by age group, WHO BMI class and OGTT glucose band (categories added during merging)."}
+knitr::include_graphics(fig("eda_06_prevalence_by_group"), rel_path = FALSE)
+```
+
+## Patterns, anomalies and insights
+
+* **Glucose is the dominant signal.** `r rate("Impaired (140-199)")`% of patients with glucose of 140–199 mg/dL have diabetes, against `r rate("Normal (<140)")`% below 140.
+* **Obesity raises risk steeply.** Prevalence climbs from `r rate("Normal")`% (normal BMI) to `r rate("Overweight")`% (overweight) and `r rate("Obese")`% (obese).
+* **Age is not linear.** Prevalence rises from `r rate("21-30")`% (21–30) to a peak of `r rate("41-50")`% (41–50), then falls to `r rate("51+")`% (51+). This curve matters for regression (Section 5).
+* **Correlated predictors.** BMI and skin fold (r = `r cormat$bmi[cormat$variable=="skin_thickness"]`), glucose and insulin (r = `r cormat$insulin[cormat$variable=="glucose"]`) and age and pregnancies (r = `r cormat$age[cormat$variable=="pregnancies"]`) partly carry the same information.
+* **Anomalies.** `r anom$records[1]` patients report 13 or more pregnancies, `r anom$records[2]` have insulin above 600 and `r anom$records[3]` have a pedigree score above 2.0. These are extreme but possible, so they are kept and flagged. No glucose value reaches 200 mg/dL (maximum 199), so the "diabetic range" band in the reference table is empty.
+* **Missingness is large for two variables.** Half the patients have no insulin value; a complete-case analysis on insulin would discard half the sample and could bias it if measurement was not random.
+
+# Statistical Analysis
+
+All tests are in `R/03_statistics.R`. The significance level is 5%.
+
+## Testing for differences between groups
+
+**Normality.** The Shapiro–Wilk test rejects normality for all eight variables (all p < 0.001), so we use the **Wilcoxon rank-sum test** (non-parametric) as the main test, report Welch's t-test alongside as a check, and apply the **Holm correction** because eight tests are run together.
+
+```{r gt}
+gt |>
+  transmute(Variable = variable,
+            `Median (no)` = median_no, `Median (yes)` = median_yes,
+            `Wilcoxon p (Holm)` = fmt_p(wilcoxon_p_holm),
+            `Welch t` = welch_t, `Welch p` = fmt_p(welch_p)) |>
+  k("Diabetic vs non-diabetic patients: rank-sum and t-tests")
+```
+
+**Result.** Every measure differs significantly between the two groups after correction. The difference is largest for glucose and BMI.
+
+**Chi-square tests of association.** We tested whether diabetes status is independent of age group and BMI class. Only `r rates$n[rates$group=="Underweight"]` patients are underweight, which gives an expected count below 5, so Underweight was merged with Normal to meet the test assumption.
+
+```{r chi}
+chi |>
+  transmute(Variable = recode(variable, age_group = "Age group", bmi_class3 = "BMI class (3 levels)"),
+            `Chi-square` = chi_sq, df, `p-value` = fmt_p(p_value),
+            `Cramér's V` = cramers_v, `Min. expected count` = round(min_expected, 1)) |>
+  k("Chi-square tests of independence with diabetes status")
+```
+
+Both associations are significant with a moderate effect size (Cramér's V around 0.3).
+
+## Logistic regression
+
+**Model.** The outcome is binary, so we fit a **logistic regression** of diabetes on six standardised predictors using `r lrfit$n` complete cases:
+
+$$\log\frac{P(\text{diabetes})}{1-P(\text{diabetes})} = \beta_0 + \beta_1 z_{\text{preg}} + \beta_2 z_{\text{glucose}} + \beta_3 z_{\text{BP}} + \beta_4 z_{\text{BMI}} + \beta_5 z_{\text{pedigree}} + \beta_6 z_{\text{age}}$$
+
+```{r lr}
+lr |>
+  transmute(Term = recode(term, "(Intercept)" = "Intercept", pregnancies_z = "Pregnancies (per SD)",
+                          glucose_z = "Glucose (per SD)", blood_pressure_z = "Diastolic BP (per SD)",
+                          bmi_z = "BMI (per SD)", pedigree_z = "Pedigree (per SD)", age_z = "Age (per SD)"),
+            Coefficient = estimate, SE = std_error, z, `p-value` = fmt_p(p_value),
+            `Odds ratio` = odds_ratio, `95% CI` = sprintf("%.2f – %.2f", or_low, or_high)) |>
+  k("Logistic regression results (standardised predictors)")
+```
+
+```{r fig-or, fig.cap="Odds ratios per one standard deviation increase, with 95% confidence intervals.", out.width="80%"}
+knitr::include_graphics(fig("stats_01_odds_ratios"), rel_path = FALSE)
+```
+
+**Interpretation.**
+
+* **Glucose** is the strongest predictor. Each 1 SD increase (about `r sd1("glucose")` mg/dL) multiplies the odds of diabetes by **`r or("glucose_z")`** (95% CI `r orl("glucose_z")`–`r orh("glucose_z")`), holding the other measures constant.
+* **BMI**: each 1 SD (about `r sd1("bmi")` kg/m²) multiplies the odds by **`r or("bmi_z")`**.
+* **Pregnancies** (OR `r or("pregnancies_z")`, per `r sd1("pregnancies")` pregnancies) and **pedigree** (OR `r or("pedigree_z")`) are also significant.
+* **Age** (OR `r or("age_z")`, p = `r fmt_p(lrp("age_z"))`) and **diastolic blood pressure** (OR `r or("blood_pressure_z")`, p = `r fmt_p(lrp("blood_pressure_z"))`) are not significant once the other measures are in the model. Blood pressure differed between groups in the univariate test, but that difference is most likely explained by its correlation with BMI and age.
+
+**Model fit.** The model is a large improvement on an intercept-only model (likelihood-ratio $\chi^2$ = `r lrfit$lr_chisq` on `r lrfit$lr_df` df, p < 0.001), with McFadden pseudo-R² = `r lrfit$mcfadden_r2` (values of 0.2–0.4 indicate a good fit for logistic models).
+
+**Assumption checks.**
+
+* *Multicollinearity:* all variance inflation factors are between `r min(vif$vif)` and `r max(vif$vif)`, well below the usual concern level of 5.
+* *Influential points:* the largest Cook's distance is 0.057, far below 1, so no single patient drives the results.
+* *Linearity of the logit (Box–Tidwell test):* satisfied for glucose, BMI, blood pressure and pregnancies, but **violated for age (p < 0.001) and pedigree (p = `r fmt_p(bt$p_value[bt$term=="pedigree"])`)**, which matches the age curve seen in EDA.
+
+**Refined model.** We refitted the model with log(pedigree) and a quadratic age term. AIC falls from `r mcmp$aic[1]` to `r mcmp$aic[2]` and pseudo-R² rises to `r mcmp$mcfadden_r2[2]`, so the refined model fits better. Both age terms are significant (risk rises with age and then levels off), and pregnancies is no longer significant (p = `r fmt_p(ref$p_value[ref$term=="pregnancies_z"])`): its earlier effect was largely a stand-in for age. Glucose and BMI stay strong in both models. Full results are in Appendix C.
+
+# Machine Learning Model
+
+All steps are in `R/04_machine_learning.R`.
+
+## Problem framing and algorithm choice
+
+* **Task:** binary classification. Input: eight clinical measures. Output: probability of diabetes.
+* **Baseline – logistic regression.** It is transparent, gives odds ratios clinicians can read, and was validated in Section 5.
+* **Main model – random forest.** An ensemble of decision trees (Breiman, 2001). It captures non-linear effects such as the age curve and interactions such as glucose × BMI without manual feature engineering, needs no scaling, copes with correlated predictors and gives variable importance. It is a strong default for small tabular datasets.
+* **Why not others?** A single decision tree is unstable on `r nrow(raw)` rows; k-nearest neighbours is sensitive to scaling and imputed values; neural networks need far more data than is available.
+
+## Data splitting, cross-validation and tuning
+
+```{r split}
+split |> select(Set = set, Outcome = outcome, n, `%` = pct) |>
+  k("Stratified 75/25 train–test split (seed 2026)")
+```
+
+* **Split.** A stratified 75/25 split keeps the `r pos_pct`% diabetes rate in both sets. The test set (192 patients) is used **once**, for the final evaluation.
+* **Cross-validation.** 10-fold cross-validation repeated 3 times (30 fits per setting) on the training set. Median imputation (and, for logistic regression, centring and scaling) is learned inside each fold.
+* **Tuning metric.** ROC AUC, because it does not depend on a threshold and is not distorted by class imbalance.
+* **Hyperparameters.** For the random forest we searched **mtry** (predictors tried at each split, 1–8) and **nodesize** (minimum leaf size: 1, 5, 10, 20) with 500 trees: 32 combinations in total.
+* **Decision threshold.** A default cut-off of 0.5 favours the majority class. We also chose a threshold on the *out-of-fold training predictions* using Youden's J (maximising sensitivity + specificity), never on the test set.
+
+```{r fig-tune, fig.cap="Cross-validated ROC AUC across the random forest tuning grid. Larger leaves (nodesize 20) and few variables per split (mtry 2) generalise best.", out.width="80%"}
+knitr::include_graphics(fig("ml_01_rf_tuning"), rel_path = FALSE)
+```
+
+The best setting is **mtry = `r best$mtry`, nodesize = `r best$nodesize`** (CV AUC `r sprintf("%.3f", best$ROC)`). Large leaves and few variables per split make the trees less likely to overfit a small, noisy dataset.
+
+## Performance
+
+```{r cv}
+cvc |> transmute(Model = recode(model, LogisticRegression = "Logistic regression", RandomForest = "Random forest"),
+                 `Min AUC` = min, `Median AUC` = median, `Mean AUC` = mean, `Max AUC` = max) |>
+  k("Cross-validated ROC AUC on the training set (30 resamples)")
+```
+
+The random forest has a slightly higher mean CV AUC, but the paired t-test on the 30 resamples finds the difference not significant (p = `r sprintf("%.2f", cvc$paired_t_p[1])`).
+
+```{r testm}
+test |>
+  transmute(Model = model, Threshold = sprintf("%s (%.2f)", threshold_rule, threshold),
+            Accuracy = accuracy, Sensitivity = sensitivity, Specificity = specificity,
+            Precision = precision, F1 = f1, AUC = auc) |>
+  k("Performance on the held-out test set (n = 192)")
+```
+
+```{r fig-roc, fig.cap="ROC curves on the test set.", out.width="55%"}
+knitr::include_graphics(fig("ml_02_roc_curves"), rel_path = FALSE)
+```
+
+```{r fig-cm, fig.cap="Test-set confusion matrices at the Youden threshold.", out.width="80%"}
+knitr::include_graphics(fig("ml_04_confusion_matrices"), rel_path = FALSE)
+```
+
+```{r fig-imp, fig.cap="Random forest variable importance (mean decrease in Gini, scaled 0–100).", out.width="75%"}
+knitr::include_graphics(fig("ml_03_variable_importance"), rel_path = FALSE)
+```
+
+**Reading the results.**
+
+* Both models discriminate well: test AUC **`r aucci$auc[1]`** for logistic regression (95% CI `r aucci$ci_low[1]`–`r aucci$ci_high[1]`) and **`r aucci$auc[2]`** for random forest (`r aucci$ci_low[2]`–`r aucci$ci_high[2]`). DeLong's test finds no significant difference (p = `r aucci$delong_p_difference[1]`).
+* At the default 0.5 threshold, logistic regression reaches `r sprintf("%.1f", 100*tm("Logistic regression","Default 0.5","accuracy"))`% accuracy but finds only `r sprintf("%.0f", 100*tm("Logistic regression","Default 0.5","sensitivity"))`% of diabetic patients.
+* With the Youden threshold, sensitivity rises to `r sprintf("%.0f", 100*tm("Random forest","Youden (CV)","sensitivity"))`% for both models (`r tm("Random forest","Youden (CV)","TP")` of 67 diabetic patients found). The random forest gives the better trade-off at that setting: specificity `r sprintf("%.0f", 100*tm("Random forest","Youden (CV)","specificity"))`% against `r sprintf("%.0f", 100*tm("Logistic regression","Youden (CV)","specificity"))`% (`r tm("Random forest","Youden (CV)","FP")` vs `r tm("Logistic regression","Youden (CV)","FP")` false alarms) and a higher F1 (`r tm("Random forest","Youden (CV)","f1")` vs `r tm("Logistic regression","Youden (CV)","f1")`).
+* Variable importance agrees with the regression: glucose first, then BMI, age and pedigree. Blood pressure and skin fold add almost nothing once the other measures are known.
+
+# Results and Discussion
+
+**Key findings.**
+
+1. **Glucose and BMI are the main risk factors.** Every method (group tests, regression, random forest importance) ranks them first and second. One SD more glucose almost triples the odds of diabetes.
+2. **Age matters, but not linearly.** Risk rises sharply up to the 40s and then levels off. Modelling this curve improves the regression and explains why pregnancies loses significance once age is modelled properly.
+3. **Family history adds independent information.** The pedigree score stays significant in every model.
+4. **Blood pressure and skin fold add little.** They differ between groups, but their information overlaps with BMI and age.
+5. **A simple model is as accurate as a complex one.** Logistic regression and random forest reach the same AUC (about 0.83–0.84). On data of this size, the interpretability of logistic regression is worth more than the small flexibility gain of the forest.
+6. **The threshold matters more than the algorithm.** Moving the threshold from 0.5 to the Youden value raised sensitivity from 64% to 84%. For screening, missing a diabetic patient is costlier than a false alarm (which only triggers a confirmatory test), so the lower threshold is the right operating point.
+
+**Limitations.**
+
+* **Circularity of glucose.** The diagnosis itself relies on glucose tests, which partly explains glucose's dominance. A model for *future* diabetes risk would need longitudinal data.
+* **Generalisability.** All patients are adult Pima women; results should not be applied to men or other populations without validation.
+* **Missing insulin and skin-fold data.** Median imputation is simple; multiple imputation could reduce bias.
+* **Small test set.** With 192 test patients, the AUC confidence intervals are about ±0.06 wide, so small differences between models cannot be resolved.
+
+# Conclusion and Recommendations
+
+Routine clinical measures identify diabetic patients with good accuracy (AUC about 0.84). Glucose, BMI, age and family history carry nearly all of the predictive signal. A tuned random forest does not beat a well-specified logistic regression on this data.
+
+**Recommendations.**
+
+1. **Prefer logistic regression for screening** (with log pedigree and a non-linear age term). It matches the random forest's AUC and its odds ratios can be explained to clinicians and patients. If specificity at high sensitivity matters most, the random forest is the alternative (fewer false alarms in our test).
+2. **Set the threshold for sensitivity, not accuracy.** Use a cut-off near 0.25–0.30, which finds about 84% of diabetic patients, and send flagged patients for confirmatory testing.
+3. **Prioritise glucose and BMI measurement** in screening programmes; together with age they capture most of the risk.
+4. **Target weight management** in community prevention, since obese patients had over six times the prevalence of normal-weight patients (`r rate("Obese")`% vs `r rate("Normal")`%).
+
+**Future work.**
+
+* Validate the model on an external dataset (for example, a different population or the NHANES survey).
+* Use multiple imputation for insulin and skin fold and test whether insulin then adds predictive value.
+* Try gradient boosting and calibrate predicted probabilities so they can be read as real risks.
+* Use longitudinal data to predict diabetes *before* onset.
+
+# References
+
+1. Smith, J. W., Everhart, J. E., Dickson, W. C., Knowler, W. C., & Johannes, R. S. (1988). Using the ADAP learning algorithm to forecast the onset of diabetes mellitus. *Proceedings of the Annual Symposium on Computer Application in Medical Care*, 261–265.
+2. National Institute of Diabetes and Digestive and Kidney Diseases. *Pima Indians Diabetes Database* (original data owner); distributed via the UCI Machine Learning Repository.
+3. Leisch, F., & Dimitriadou, E. `mlbench`: Machine Learning Benchmark Problems. R package (source of the data file).
+4. Irizarry, R. A. *Introduction to Data Science: Data Wrangling and Visualization with R*. <http://rafalab.dfci.harvard.edu/dsbook/>
+5. R Core Team. *R: A Language and Environment for Statistical Computing*. R Foundation for Statistical Computing, Vienna.
+6. Wickham, H., et al. (2019). Welcome to the tidyverse. *Journal of Open Source Software*, 4(43), 1686.
+7. Kuhn, M. (2008). Building predictive models in R using the caret package. *Journal of Statistical Software*, 28(5), 1–26.
+8. Liaw, A., & Wiener, M. (2002). Classification and regression by randomForest. *R News*, 2(3), 18–22.
+9. Breiman, L. (2001). Random forests. *Machine Learning*, 45(1), 5–32.
+10. Robin, X., et al. (2011). pROC: an open-source package for R and S+ to analyze and compare ROC curves. *BMC Bioinformatics*, 12, 77.
+11. Fox, J., & Weisberg, S. (2019). *An R Companion to Applied Regression* (3rd ed.). Sage. (`car` package, VIF)
+12. World Health Organization. Body mass index (BMI) classification for adults.
+13. American Diabetes Association. Classification and diagnosis of diabetes: *Standards of Care in Diabetes* (OGTT cut-offs of 140 and 200 mg/dL).
+
+**Tools:** R, RStudio, tidyverse, caret, randomForest, pROC, car, R Markdown, Git and GitHub.
+
+\newpage
+
+# Appendices
+
+## Appendix A – Repository structure and how to reproduce
+
+```
+is6114-diabetes-prediction/
+|-- data/raw/pima_indians_diabetes_raw.csv    original data (768 x 9)
+|-- data/processed/                           cleaned data (created by the scripts)
+|-- R/00_setup.R                              packages, paths, seed, plot theme
+|-- R/01_wrangling.R                          cleaning and transformation
+|-- R/02_eda.R                                summary statistics and figures
+|-- R/03_statistics.R                         tests and logistic regression
+|-- R/04_machine_learning.R                   models, CV, tuning, evaluation
+|-- run_all.R                                 runs scripts 01-04 in order
+|-- report/project_report.Rmd                 this report (knit to PDF)
+|-- outputs/figures, outputs/tables           all results used in the report
+|-- README.md
+```
+
+To reproduce: clone the repository, open it in RStudio, run `source("run_all.R")` (about four minutes), then knit `report/project_report.Rmd`. One seed (2026) controls all random steps.
+
+## Appendix B – Key code
+
+**Recoding impossible zeros (wrangling):**
+
+```r
+zero_as_missing <- c("glucose", "blood_pressure", "skin_thickness", "insulin", "bmi")
+pima <- pima |> mutate(across(all_of(zero_as_missing), ~ na_if(.x, 0)))
+```
+
+**Merging the WHO BMI reference table:**
+
+```r
+pima <- pima |>
+  left_join(bmi_reference, by = "bmi_class") |>
+  left_join(glucose_reference, by = "glucose_band")
+stopifnot(nrow(pima) == n_before)
+```
+
+**Logistic regression:**
+
+```r
+logit <- glm(outcome ~ ., data = reg_data, family = binomial)
+exp(cbind(OR = coef(logit), confint.default(logit)))
+```
+
+**Leakage-safe random forest tuning:**
+
+```r
+ctrl <- trainControl(method = "repeatedcv", number = 10, repeats = 3,
+                     classProbs = TRUE, summaryFunction = twoClassSummary)
+fit_rf <- train(outcome ~ ., data = train, method = "rf",
+                preProcess = "medianImpute", ntree = 500, nodesize = ns,
+                metric = "ROC", tuneGrid = expand.grid(mtry = 1:8),
+                trControl = ctrl, na.action = na.pass)
+```
+
+## Appendix C – Additional tables
+
+```{r outl}
+outl |> rename(Variable = variable, `Values beyond 1.5 x IQR` = iqr_outliers) |>
+  k("Outliers flagged (kept in the data)")
+```
+
+```{r norm}
+norm |> transmute(Variable = variable, `Shapiro-Wilk W` = shapiro_W, `p-value` = fmt_p(p_value)) |>
+  k("Normality tests")
+```
+
+```{r reftab}
+ref |> transmute(Term = term, Coefficient = estimate, SE = std_error, z, `p-value` = fmt_p(p_value)) |>
+  k("Refined logistic regression (log pedigree, quadratic age centred at the mean, per 10 years)")
+```
+
+```{r vif}
+vif |> rename(Term = term, VIF = vif) |> k("Variance inflation factors")
+```
+
+```{r tunetab}
+tune |> head(10) |> rename(`CV AUC` = ROC, Sensitivity = Sens, Specificity = Spec, `AUC SD` = ROCSD) |>
+  k("Random forest tuning: top 10 of 32 settings")
+```
+
+```{r imptab}
+imp |> rename(Variable = variable, `Importance (0-100)` = importance) |>
+  k("Random forest variable importance")
+```
