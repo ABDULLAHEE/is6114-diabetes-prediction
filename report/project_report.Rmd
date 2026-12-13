@@ -2,9 +2,10 @@
 title: "Predicting Diabetes from Routine Clinical Measures"
 subtitle: "IS 6114 Data Analytics – Course Project | First Semester 2026/2027"
 author:
-  - "Abdulmalik Almonif (ID: [ID])"
-  - "[Group member 2] (ID: [ID])"
-  - "[Group member 3] (ID: [ID])"
+  - "Abdulmalik Almonif "
+  - "albishi"
+  - "bin talib"
+  - "Alenezi"
 date: "`r format(Sys.Date(), '%d %B %Y')`"
 output:
   pdf_document:
