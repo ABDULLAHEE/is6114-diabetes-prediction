@@ -1,0 +1,9 @@
+variable,No diabetes,Diabetes
+pregnancies,3.3 (3.0),4.9 (3.7)
+glucose,110.6 (24.8),142.3 (29.6)
+blood_pressure,70.9 (12.2),75.3 (12.3)
+skin_thickness,27.2 (10.0),33.0 (10.3)
+insulin,130.3 (102.5),206.8 (132.7)
+bmi,30.9 (6.6),35.4 (6.6)
+pedigree,0.4 (0.3),0.6 (0.4)
+age,31.2 (11.7),37.1 (11.0)

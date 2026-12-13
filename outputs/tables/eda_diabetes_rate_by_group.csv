@@ -1,0 +1,11 @@
+group,n,rate,dimension
+21-30,417,21.6,Age group
+31-40,157,48.4,Age group
+41-50,113,56.6,Age group
+51+,81,46.9,Age group
+Underweight,4,0,BMI class (WHO)
+Normal,102,6.9,BMI class (WHO)
+Overweight,179,22.3,BMI class (WHO)
+Obese,472,46.4,BMI class (WHO)
+Normal (<140),566,23.1,Glucose band (OGTT)
+Impaired (140-199),197,68.5,Glucose band (OGTT)

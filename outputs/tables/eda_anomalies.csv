@@ -1,0 +1,7 @@
+check,records
+Pregnancies >= 13,14
+Insulin > 600,3
+Pedigree > 2.0,4
+Diastolic BP < 40,4
+Skin fold > 80 mm,1
+BMI > 55,3
