@@ -1,0 +1,5 @@
+model,threshold,accuracy,kappa,sensitivity,specificity,precision,f1,auc,TP,FN,FP,TN,threshold_rule
+Logistic regression,0.5,0.802,0.549,0.642,0.888,0.754,0.694,0.839,43,24,14,111,Default 0.5
+Logistic regression,0.247,0.688,0.392,0.836,0.608,0.533,0.651,0.839,56,11,49,76,Youden (CV)
+Random forest,0.5,0.776,0.498,0.642,0.848,0.694,0.667,0.832,43,24,19,106,Default 0.5
+Random forest,0.289,0.724,0.451,0.836,0.664,0.571,0.679,0.832,56,11,42,83,Youden (CV)

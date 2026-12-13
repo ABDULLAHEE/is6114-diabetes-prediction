@@ -1,0 +1,5 @@
+outcome,n,set,pct
+Yes,201,Train,34.9
+No,375,Train,65.1
+Yes,67,Test,34.9
+No,125,Test,65.1
