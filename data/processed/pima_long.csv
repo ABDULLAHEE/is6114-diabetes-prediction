@@ -1,0 +1,6145 @@
+patient_id,outcome,variable,value
+1,Diabetes,pregnancies,6
+1,Diabetes,glucose,148
+1,Diabetes,blood_pressure,72
+1,Diabetes,skin_thickness,35
+1,Diabetes,insulin,NA
+1,Diabetes,bmi,33.6
+1,Diabetes,pedigree,0.627
+1,Diabetes,age,50
+2,No diabetes,pregnancies,1
+2,No diabetes,glucose,85
+2,No diabetes,blood_pressure,66
+2,No diabetes,skin_thickness,29
+2,No diabetes,insulin,NA
+2,No diabetes,bmi,26.6
+2,No diabetes,pedigree,0.351
+2,No diabetes,age,31
+3,Diabetes,pregnancies,8
+3,Diabetes,glucose,183
+3,Diabetes,blood_pressure,64
+3,Diabetes,skin_thickness,NA
+3,Diabetes,insulin,NA
+3,Diabetes,bmi,23.3
+3,Diabetes,pedigree,0.672
+3,Diabetes,age,32
+4,No diabetes,pregnancies,1
+4,No diabetes,glucose,89
+4,No diabetes,blood_pressure,66
+4,No diabetes,skin_thickness,23
+4,No diabetes,insulin,94
+4,No diabetes,bmi,28.1
+4,No diabetes,pedigree,0.167
+4,No diabetes,age,21
+5,Diabetes,pregnancies,0
+5,Diabetes,glucose,137
+5,Diabetes,blood_pressure,40
+5,Diabetes,skin_thickness,35
+5,Diabetes,insulin,168
+5,Diabetes,bmi,43.1
+5,Diabetes,pedigree,2.288
+5,Diabetes,age,33
+6,No diabetes,pregnancies,5
+6,No diabetes,glucose,116
+6,No diabetes,blood_pressure,74
+6,No diabetes,skin_thickness,NA
+6,No diabetes,insulin,NA
+6,No diabetes,bmi,25.6
+6,No diabetes,pedigree,0.201
+6,No diabetes,age,30
+7,Diabetes,pregnancies,3
+7,Diabetes,glucose,78
+7,Diabetes,blood_pressure,50
+7,Diabetes,skin_thickness,32
+7,Diabetes,insulin,88
+7,Diabetes,bmi,31
+7,Diabetes,pedigree,0.248
+7,Diabetes,age,26
+8,No diabetes,pregnancies,10
+8,No diabetes,glucose,115
+8,No diabetes,blood_pressure,NA
+8,No diabetes,skin_thickness,NA
+8,No diabetes,insulin,NA
+8,No diabetes,bmi,35.3
+8,No diabetes,pedigree,0.134
+8,No diabetes,age,29
+9,Diabetes,pregnancies,2
+9,Diabetes,glucose,197
+9,Diabetes,blood_pressure,70
+9,Diabetes,skin_thickness,45
+9,Diabetes,insulin,543
+9,Diabetes,bmi,30.5
+9,Diabetes,pedigree,0.158
+9,Diabetes,age,53
+10,Diabetes,pregnancies,8
+10,Diabetes,glucose,125
+10,Diabetes,blood_pressure,96
+10,Diabetes,skin_thickness,NA
+10,Diabetes,insulin,NA
+10,Diabetes,bmi,NA
+10,Diabetes,pedigree,0.232
+10,Diabetes,age,54
+11,No diabetes,pregnancies,4
+11,No diabetes,glucose,110
+11,No diabetes,blood_pressure,92
+11,No diabetes,skin_thickness,NA
+11,No diabetes,insulin,NA
+11,No diabetes,bmi,37.6
+11,No diabetes,pedigree,0.191
+11,No diabetes,age,30
+12,Diabetes,pregnancies,10
+12,Diabetes,glucose,168
+12,Diabetes,blood_pressure,74
+12,Diabetes,skin_thickness,NA
+12,Diabetes,insulin,NA
+12,Diabetes,bmi,38
+12,Diabetes,pedigree,0.537
+12,Diabetes,age,34
+13,No diabetes,pregnancies,10
+13,No diabetes,glucose,139
+13,No diabetes,blood_pressure,80
+13,No diabetes,skin_thickness,NA
+13,No diabetes,insulin,NA
+13,No diabetes,bmi,27.1
+13,No diabetes,pedigree,1.441
+13,No diabetes,age,57
+14,Diabetes,pregnancies,1
+14,Diabetes,glucose,189
+14,Diabetes,blood_pressure,60
+14,Diabetes,skin_thickness,23
+14,Diabetes,insulin,846
+14,Diabetes,bmi,30.1
+14,Diabetes,pedigree,0.398
+14,Diabetes,age,59
+15,Diabetes,pregnancies,5
+15,Diabetes,glucose,166
+15,Diabetes,blood_pressure,72
+15,Diabetes,skin_thickness,19
+15,Diabetes,insulin,175
+15,Diabetes,bmi,25.8
+15,Diabetes,pedigree,0.587
+15,Diabetes,age,51
+16,Diabetes,pregnancies,7
+16,Diabetes,glucose,100
+16,Diabetes,blood_pressure,NA
+16,Diabetes,skin_thickness,NA
+16,Diabetes,insulin,NA
+16,Diabetes,bmi,30
+16,Diabetes,pedigree,0.484
+16,Diabetes,age,32
+17,Diabetes,pregnancies,0
+17,Diabetes,glucose,118
+17,Diabetes,blood_pressure,84
+17,Diabetes,skin_thickness,47
+17,Diabetes,insulin,230
+17,Diabetes,bmi,45.8
+17,Diabetes,pedigree,0.551
+17,Diabetes,age,31
+18,Diabetes,pregnancies,7
+18,Diabetes,glucose,107
+18,Diabetes,blood_pressure,74
+18,Diabetes,skin_thickness,NA
+18,Diabetes,insulin,NA
+18,Diabetes,bmi,29.6
+18,Diabetes,pedigree,0.254
+18,Diabetes,age,31
+19,No diabetes,pregnancies,1
+19,No diabetes,glucose,103
+19,No diabetes,blood_pressure,30
+19,No diabetes,skin_thickness,38
+19,No diabetes,insulin,83
+19,No diabetes,bmi,43.3
+19,No diabetes,pedigree,0.183
+19,No diabetes,age,33
+20,Diabetes,pregnancies,1
+20,Diabetes,glucose,115
+20,Diabetes,blood_pressure,70
+20,Diabetes,skin_thickness,30
+20,Diabetes,insulin,96
+20,Diabetes,bmi,34.6
+20,Diabetes,pedigree,0.529
+20,Diabetes,age,32
+21,No diabetes,pregnancies,3
+21,No diabetes,glucose,126
+21,No diabetes,blood_pressure,88
+21,No diabetes,skin_thickness,41
+21,No diabetes,insulin,235
+21,No diabetes,bmi,39.3
+21,No diabetes,pedigree,0.704
+21,No diabetes,age,27
+22,No diabetes,pregnancies,8
+22,No diabetes,glucose,99
+22,No diabetes,blood_pressure,84
+22,No diabetes,skin_thickness,NA
+22,No diabetes,insulin,NA
+22,No diabetes,bmi,35.4
+22,No diabetes,pedigree,0.388
+22,No diabetes,age,50
+23,Diabetes,pregnancies,7
+23,Diabetes,glucose,196
+23,Diabetes,blood_pressure,90
+23,Diabetes,skin_thickness,NA
+23,Diabetes,insulin,NA
+23,Diabetes,bmi,39.8
+23,Diabetes,pedigree,0.451
+23,Diabetes,age,41
+24,Diabetes,pregnancies,9
+24,Diabetes,glucose,119
+24,Diabetes,blood_pressure,80
+24,Diabetes,skin_thickness,35
+24,Diabetes,insulin,NA
+24,Diabetes,bmi,29
+24,Diabetes,pedigree,0.263
+24,Diabetes,age,29
+25,Diabetes,pregnancies,11
+25,Diabetes,glucose,143
+25,Diabetes,blood_pressure,94
+25,Diabetes,skin_thickness,33
+25,Diabetes,insulin,146
+25,Diabetes,bmi,36.6
+25,Diabetes,pedigree,0.254
+25,Diabetes,age,51
+26,Diabetes,pregnancies,10
+26,Diabetes,glucose,125
+26,Diabetes,blood_pressure,70
+26,Diabetes,skin_thickness,26
+26,Diabetes,insulin,115
+26,Diabetes,bmi,31.1
+26,Diabetes,pedigree,0.205
+26,Diabetes,age,41
+27,Diabetes,pregnancies,7
+27,Diabetes,glucose,147
+27,Diabetes,blood_pressure,76
+27,Diabetes,skin_thickness,NA
+27,Diabetes,insulin,NA
+27,Diabetes,bmi,39.4
+27,Diabetes,pedigree,0.257
+27,Diabetes,age,43
+28,No diabetes,pregnancies,1
+28,No diabetes,glucose,97
+28,No diabetes,blood_pressure,66
+28,No diabetes,skin_thickness,15
+28,No diabetes,insulin,140
+28,No diabetes,bmi,23.2
+28,No diabetes,pedigree,0.487
+28,No diabetes,age,22
+29,No diabetes,pregnancies,13
+29,No diabetes,glucose,145
+29,No diabetes,blood_pressure,82
+29,No diabetes,skin_thickness,19
+29,No diabetes,insulin,110
+29,No diabetes,bmi,22.2
+29,No diabetes,pedigree,0.245
+29,No diabetes,age,57
+30,No diabetes,pregnancies,5
+30,No diabetes,glucose,117
+30,No diabetes,blood_pressure,92
+30,No diabetes,skin_thickness,NA
+30,No diabetes,insulin,NA
+30,No diabetes,bmi,34.1
+30,No diabetes,pedigree,0.337
+30,No diabetes,age,38
+31,No diabetes,pregnancies,5
+31,No diabetes,glucose,109
+31,No diabetes,blood_pressure,75
+31,No diabetes,skin_thickness,26
+31,No diabetes,insulin,NA
+31,No diabetes,bmi,36
+31,No diabetes,pedigree,0.546
+31,No diabetes,age,60
+32,Diabetes,pregnancies,3
+32,Diabetes,glucose,158
+32,Diabetes,blood_pressure,76
+32,Diabetes,skin_thickness,36
+32,Diabetes,insulin,245
+32,Diabetes,bmi,31.6
+32,Diabetes,pedigree,0.851
+32,Diabetes,age,28
+33,No diabetes,pregnancies,3
+33,No diabetes,glucose,88
+33,No diabetes,blood_pressure,58
+33,No diabetes,skin_thickness,11
+33,No diabetes,insulin,54
+33,No diabetes,bmi,24.8
+33,No diabetes,pedigree,0.267
+33,No diabetes,age,22
+34,No diabetes,pregnancies,6
+34,No diabetes,glucose,92
+34,No diabetes,blood_pressure,92
+34,No diabetes,skin_thickness,NA
+34,No diabetes,insulin,NA
+34,No diabetes,bmi,19.9
+34,No diabetes,pedigree,0.188
+34,No diabetes,age,28
+35,No diabetes,pregnancies,10
+35,No diabetes,glucose,122
+35,No diabetes,blood_pressure,78
+35,No diabetes,skin_thickness,31
+35,No diabetes,insulin,NA
+35,No diabetes,bmi,27.6
+35,No diabetes,pedigree,0.512
+35,No diabetes,age,45
+36,No diabetes,pregnancies,4
+36,No diabetes,glucose,103
+36,No diabetes,blood_pressure,60
+36,No diabetes,skin_thickness,33
+36,No diabetes,insulin,192
+36,No diabetes,bmi,24
+36,No diabetes,pedigree,0.966
+36,No diabetes,age,33
+37,No diabetes,pregnancies,11
+37,No diabetes,glucose,138
+37,No diabetes,blood_pressure,76
+37,No diabetes,skin_thickness,NA
+37,No diabetes,insulin,NA
+37,No diabetes,bmi,33.2
+37,No diabetes,pedigree,0.42
+37,No diabetes,age,35
+38,Diabetes,pregnancies,9
+38,Diabetes,glucose,102
+38,Diabetes,blood_pressure,76
+38,Diabetes,skin_thickness,37
+38,Diabetes,insulin,NA
+38,Diabetes,bmi,32.9
+38,Diabetes,pedigree,0.665
+38,Diabetes,age,46
+39,Diabetes,pregnancies,2
+39,Diabetes,glucose,90
+39,Diabetes,blood_pressure,68
+39,Diabetes,skin_thickness,42
+39,Diabetes,insulin,NA
+39,Diabetes,bmi,38.2
+39,Diabetes,pedigree,0.503
+39,Diabetes,age,27
+40,Diabetes,pregnancies,4
+40,Diabetes,glucose,111
+40,Diabetes,blood_pressure,72
+40,Diabetes,skin_thickness,47
+40,Diabetes,insulin,207
+40,Diabetes,bmi,37.1
+40,Diabetes,pedigree,1.39
+40,Diabetes,age,56
+41,No diabetes,pregnancies,3
+41,No diabetes,glucose,180
+41,No diabetes,blood_pressure,64
+41,No diabetes,skin_thickness,25
+41,No diabetes,insulin,70
+41,No diabetes,bmi,34
+41,No diabetes,pedigree,0.271
+41,No diabetes,age,26
+42,No diabetes,pregnancies,7
+42,No diabetes,glucose,133
+42,No diabetes,blood_pressure,84
+42,No diabetes,skin_thickness,NA
+42,No diabetes,insulin,NA
+42,No diabetes,bmi,40.2
+42,No diabetes,pedigree,0.696
+42,No diabetes,age,37
+43,No diabetes,pregnancies,7
+43,No diabetes,glucose,106
+43,No diabetes,blood_pressure,92
+43,No diabetes,skin_thickness,18
+43,No diabetes,insulin,NA
+43,No diabetes,bmi,22.7
+43,No diabetes,pedigree,0.235
+43,No diabetes,age,48
+44,Diabetes,pregnancies,9
+44,Diabetes,glucose,171
+44,Diabetes,blood_pressure,110
+44,Diabetes,skin_thickness,24
+44,Diabetes,insulin,240
+44,Diabetes,bmi,45.4
+44,Diabetes,pedigree,0.721
+44,Diabetes,age,54
+45,No diabetes,pregnancies,7
+45,No diabetes,glucose,159
+45,No diabetes,blood_pressure,64
+45,No diabetes,skin_thickness,NA
+45,No diabetes,insulin,NA
+45,No diabetes,bmi,27.4
+45,No diabetes,pedigree,0.294
+45,No diabetes,age,40
+46,Diabetes,pregnancies,0
+46,Diabetes,glucose,180
+46,Diabetes,blood_pressure,66
+46,Diabetes,skin_thickness,39
+46,Diabetes,insulin,NA
+46,Diabetes,bmi,42
+46,Diabetes,pedigree,1.893
+46,Diabetes,age,25
+47,No diabetes,pregnancies,1
+47,No diabetes,glucose,146
+47,No diabetes,blood_pressure,56
+47,No diabetes,skin_thickness,NA
+47,No diabetes,insulin,NA
+47,No diabetes,bmi,29.7
+47,No diabetes,pedigree,0.564
+47,No diabetes,age,29
+48,No diabetes,pregnancies,2
+48,No diabetes,glucose,71
+48,No diabetes,blood_pressure,70
+48,No diabetes,skin_thickness,27
+48,No diabetes,insulin,NA
+48,No diabetes,bmi,28
+48,No diabetes,pedigree,0.586
+48,No diabetes,age,22
+49,Diabetes,pregnancies,7
+49,Diabetes,glucose,103
+49,Diabetes,blood_pressure,66
+49,Diabetes,skin_thickness,32
+49,Diabetes,insulin,NA
+49,Diabetes,bmi,39.1
+49,Diabetes,pedigree,0.344
+49,Diabetes,age,31
+50,No diabetes,pregnancies,7
+50,No diabetes,glucose,105
+50,No diabetes,blood_pressure,NA
+50,No diabetes,skin_thickness,NA
+50,No diabetes,insulin,NA
+50,No diabetes,bmi,NA
+50,No diabetes,pedigree,0.305
+50,No diabetes,age,24
+51,No diabetes,pregnancies,1
+51,No diabetes,glucose,103
+51,No diabetes,blood_pressure,80
+51,No diabetes,skin_thickness,11
+51,No diabetes,insulin,82
+51,No diabetes,bmi,19.4
+51,No diabetes,pedigree,0.491
+51,No diabetes,age,22
+52,No diabetes,pregnancies,1
+52,No diabetes,glucose,101
+52,No diabetes,blood_pressure,50
+52,No diabetes,skin_thickness,15
+52,No diabetes,insulin,36
+52,No diabetes,bmi,24.2
+52,No diabetes,pedigree,0.526
+52,No diabetes,age,26
+53,No diabetes,pregnancies,5
+53,No diabetes,glucose,88
+53,No diabetes,blood_pressure,66
+53,No diabetes,skin_thickness,21
+53,No diabetes,insulin,23
+53,No diabetes,bmi,24.4
+53,No diabetes,pedigree,0.342
+53,No diabetes,age,30
+54,Diabetes,pregnancies,8
+54,Diabetes,glucose,176
+54,Diabetes,blood_pressure,90
+54,Diabetes,skin_thickness,34
+54,Diabetes,insulin,300
+54,Diabetes,bmi,33.7
+54,Diabetes,pedigree,0.467
+54,Diabetes,age,58
+55,No diabetes,pregnancies,7
+55,No diabetes,glucose,150
+55,No diabetes,blood_pressure,66
+55,No diabetes,skin_thickness,42
+55,No diabetes,insulin,342
+55,No diabetes,bmi,34.7
+55,No diabetes,pedigree,0.718
+55,No diabetes,age,42
+56,No diabetes,pregnancies,1
+56,No diabetes,glucose,73
+56,No diabetes,blood_pressure,50
+56,No diabetes,skin_thickness,10
+56,No diabetes,insulin,NA
+56,No diabetes,bmi,23
+56,No diabetes,pedigree,0.248
+56,No diabetes,age,21
+57,Diabetes,pregnancies,7
+57,Diabetes,glucose,187
+57,Diabetes,blood_pressure,68
+57,Diabetes,skin_thickness,39
+57,Diabetes,insulin,304
+57,Diabetes,bmi,37.7
+57,Diabetes,pedigree,0.254
+57,Diabetes,age,41
+58,No diabetes,pregnancies,0
+58,No diabetes,glucose,100
+58,No diabetes,blood_pressure,88
+58,No diabetes,skin_thickness,60
+58,No diabetes,insulin,110
+58,No diabetes,bmi,46.8
+58,No diabetes,pedigree,0.962
+58,No diabetes,age,31
+59,No diabetes,pregnancies,0
+59,No diabetes,glucose,146
+59,No diabetes,blood_pressure,82
+59,No diabetes,skin_thickness,NA
+59,No diabetes,insulin,NA
+59,No diabetes,bmi,40.5
+59,No diabetes,pedigree,1.781
+59,No diabetes,age,44
+60,No diabetes,pregnancies,0
+60,No diabetes,glucose,105
+60,No diabetes,blood_pressure,64
+60,No diabetes,skin_thickness,41
+60,No diabetes,insulin,142
+60,No diabetes,bmi,41.5
+60,No diabetes,pedigree,0.173
+60,No diabetes,age,22
+61,No diabetes,pregnancies,2
+61,No diabetes,glucose,84
+61,No diabetes,blood_pressure,NA
+61,No diabetes,skin_thickness,NA
+61,No diabetes,insulin,NA
+61,No diabetes,bmi,NA
+61,No diabetes,pedigree,0.304
+61,No diabetes,age,21
+62,Diabetes,pregnancies,8
+62,Diabetes,glucose,133
+62,Diabetes,blood_pressure,72
+62,Diabetes,skin_thickness,NA
+62,Diabetes,insulin,NA
+62,Diabetes,bmi,32.9
+62,Diabetes,pedigree,0.27
+62,Diabetes,age,39
+63,No diabetes,pregnancies,5
+63,No diabetes,glucose,44
+63,No diabetes,blood_pressure,62
+63,No diabetes,skin_thickness,NA
+63,No diabetes,insulin,NA
+63,No diabetes,bmi,25
+63,No diabetes,pedigree,0.587
+63,No diabetes,age,36
+64,No diabetes,pregnancies,2
+64,No diabetes,glucose,141
+64,No diabetes,blood_pressure,58
+64,No diabetes,skin_thickness,34
+64,No diabetes,insulin,128
+64,No diabetes,bmi,25.4
+64,No diabetes,pedigree,0.699
+64,No diabetes,age,24
+65,Diabetes,pregnancies,7
+65,Diabetes,glucose,114
+65,Diabetes,blood_pressure,66
+65,Diabetes,skin_thickness,NA
+65,Diabetes,insulin,NA
+65,Diabetes,bmi,32.8
+65,Diabetes,pedigree,0.258
+65,Diabetes,age,42
+66,No diabetes,pregnancies,5
+66,No diabetes,glucose,99
+66,No diabetes,blood_pressure,74
+66,No diabetes,skin_thickness,27
+66,No diabetes,insulin,NA
+66,No diabetes,bmi,29
+66,No diabetes,pedigree,0.203
+66,No diabetes,age,32
+67,Diabetes,pregnancies,0
+67,Diabetes,glucose,109
+67,Diabetes,blood_pressure,88
+67,Diabetes,skin_thickness,30
+67,Diabetes,insulin,NA
+67,Diabetes,bmi,32.5
+67,Diabetes,pedigree,0.855
+67,Diabetes,age,38
+68,No diabetes,pregnancies,2
+68,No diabetes,glucose,109
+68,No diabetes,blood_pressure,92
+68,No diabetes,skin_thickness,NA
+68,No diabetes,insulin,NA
+68,No diabetes,bmi,42.7
+68,No diabetes,pedigree,0.845
+68,No diabetes,age,54
+69,No diabetes,pregnancies,1
+69,No diabetes,glucose,95
+69,No diabetes,blood_pressure,66
+69,No diabetes,skin_thickness,13
+69,No diabetes,insulin,38
+69,No diabetes,bmi,19.6
+69,No diabetes,pedigree,0.334
+69,No diabetes,age,25
+70,No diabetes,pregnancies,4
+70,No diabetes,glucose,146
+70,No diabetes,blood_pressure,85
+70,No diabetes,skin_thickness,27
+70,No diabetes,insulin,100
+70,No diabetes,bmi,28.9
+70,No diabetes,pedigree,0.189
+70,No diabetes,age,27
+71,Diabetes,pregnancies,2
+71,Diabetes,glucose,100
+71,Diabetes,blood_pressure,66
+71,Diabetes,skin_thickness,20
+71,Diabetes,insulin,90
+71,Diabetes,bmi,32.9
+71,Diabetes,pedigree,0.867
+71,Diabetes,age,28
+72,No diabetes,pregnancies,5
+72,No diabetes,glucose,139
+72,No diabetes,blood_pressure,64
+72,No diabetes,skin_thickness,35
+72,No diabetes,insulin,140
+72,No diabetes,bmi,28.6
+72,No diabetes,pedigree,0.411
+72,No diabetes,age,26
+73,Diabetes,pregnancies,13
+73,Diabetes,glucose,126
+73,Diabetes,blood_pressure,90
+73,Diabetes,skin_thickness,NA
+73,Diabetes,insulin,NA
+73,Diabetes,bmi,43.4
+73,Diabetes,pedigree,0.583
+73,Diabetes,age,42
+74,No diabetes,pregnancies,4
+74,No diabetes,glucose,129
+74,No diabetes,blood_pressure,86
+74,No diabetes,skin_thickness,20
+74,No diabetes,insulin,270
+74,No diabetes,bmi,35.1
+74,No diabetes,pedigree,0.231
+74,No diabetes,age,23
+75,No diabetes,pregnancies,1
+75,No diabetes,glucose,79
+75,No diabetes,blood_pressure,75
+75,No diabetes,skin_thickness,30
+75,No diabetes,insulin,NA
+75,No diabetes,bmi,32
+75,No diabetes,pedigree,0.396
+75,No diabetes,age,22
+76,No diabetes,pregnancies,1
+76,No diabetes,glucose,NA
+76,No diabetes,blood_pressure,48
+76,No diabetes,skin_thickness,20
+76,No diabetes,insulin,NA
+76,No diabetes,bmi,24.7
+76,No diabetes,pedigree,0.14
+76,No diabetes,age,22
+77,No diabetes,pregnancies,7
+77,No diabetes,glucose,62
+77,No diabetes,blood_pressure,78
+77,No diabetes,skin_thickness,NA
+77,No diabetes,insulin,NA
+77,No diabetes,bmi,32.6
+77,No diabetes,pedigree,0.391
+77,No diabetes,age,41
+78,No diabetes,pregnancies,5
+78,No diabetes,glucose,95
+78,No diabetes,blood_pressure,72
+78,No diabetes,skin_thickness,33
+78,No diabetes,insulin,NA
+78,No diabetes,bmi,37.7
+78,No diabetes,pedigree,0.37
+78,No diabetes,age,27
+79,Diabetes,pregnancies,0
+79,Diabetes,glucose,131
+79,Diabetes,blood_pressure,NA
+79,Diabetes,skin_thickness,NA
+79,Diabetes,insulin,NA
+79,Diabetes,bmi,43.2
+79,Diabetes,pedigree,0.27
+79,Diabetes,age,26
+80,No diabetes,pregnancies,2
+80,No diabetes,glucose,112
+80,No diabetes,blood_pressure,66
+80,No diabetes,skin_thickness,22
+80,No diabetes,insulin,NA
+80,No diabetes,bmi,25
+80,No diabetes,pedigree,0.307
+80,No diabetes,age,24
+81,No diabetes,pregnancies,3
+81,No diabetes,glucose,113
+81,No diabetes,blood_pressure,44
+81,No diabetes,skin_thickness,13
+81,No diabetes,insulin,NA
+81,No diabetes,bmi,22.4
+81,No diabetes,pedigree,0.14
+81,No diabetes,age,22
+82,No diabetes,pregnancies,2
+82,No diabetes,glucose,74
+82,No diabetes,blood_pressure,NA
+82,No diabetes,skin_thickness,NA
+82,No diabetes,insulin,NA
+82,No diabetes,bmi,NA
+82,No diabetes,pedigree,0.102
+82,No diabetes,age,22
+83,No diabetes,pregnancies,7
+83,No diabetes,glucose,83
+83,No diabetes,blood_pressure,78
+83,No diabetes,skin_thickness,26
+83,No diabetes,insulin,71
+83,No diabetes,bmi,29.3
+83,No diabetes,pedigree,0.767
+83,No diabetes,age,36
+84,No diabetes,pregnancies,0
+84,No diabetes,glucose,101
+84,No diabetes,blood_pressure,65
+84,No diabetes,skin_thickness,28
+84,No diabetes,insulin,NA
+84,No diabetes,bmi,24.6
+84,No diabetes,pedigree,0.237
+84,No diabetes,age,22
+85,Diabetes,pregnancies,5
+85,Diabetes,glucose,137
+85,Diabetes,blood_pressure,108
+85,Diabetes,skin_thickness,NA
+85,Diabetes,insulin,NA
+85,Diabetes,bmi,48.8
+85,Diabetes,pedigree,0.227
+85,Diabetes,age,37
+86,No diabetes,pregnancies,2
+86,No diabetes,glucose,110
+86,No diabetes,blood_pressure,74
+86,No diabetes,skin_thickness,29
+86,No diabetes,insulin,125
+86,No diabetes,bmi,32.4
+86,No diabetes,pedigree,0.698
+86,No diabetes,age,27
+87,No diabetes,pregnancies,13
+87,No diabetes,glucose,106
+87,No diabetes,blood_pressure,72
+87,No diabetes,skin_thickness,54
+87,No diabetes,insulin,NA
+87,No diabetes,bmi,36.6
+87,No diabetes,pedigree,0.178
+87,No diabetes,age,45
+88,No diabetes,pregnancies,2
+88,No diabetes,glucose,100
+88,No diabetes,blood_pressure,68
+88,No diabetes,skin_thickness,25
+88,No diabetes,insulin,71
+88,No diabetes,bmi,38.5
+88,No diabetes,pedigree,0.324
+88,No diabetes,age,26
+89,Diabetes,pregnancies,15
+89,Diabetes,glucose,136
+89,Diabetes,blood_pressure,70
+89,Diabetes,skin_thickness,32
+89,Diabetes,insulin,110
+89,Diabetes,bmi,37.1
+89,Diabetes,pedigree,0.153
+89,Diabetes,age,43
+90,No diabetes,pregnancies,1
+90,No diabetes,glucose,107
+90,No diabetes,blood_pressure,68
+90,No diabetes,skin_thickness,19
+90,No diabetes,insulin,NA
+90,No diabetes,bmi,26.5
+90,No diabetes,pedigree,0.165
+90,No diabetes,age,24
+91,No diabetes,pregnancies,1
+91,No diabetes,glucose,80
+91,No diabetes,blood_pressure,55
+91,No diabetes,skin_thickness,NA
+91,No diabetes,insulin,NA
+91,No diabetes,bmi,19.1
+91,No diabetes,pedigree,0.258
+91,No diabetes,age,21
+92,No diabetes,pregnancies,4
+92,No diabetes,glucose,123
+92,No diabetes,blood_pressure,80
+92,No diabetes,skin_thickness,15
+92,No diabetes,insulin,176
+92,No diabetes,bmi,32
+92,No diabetes,pedigree,0.443
+92,No diabetes,age,34
+93,No diabetes,pregnancies,7
+93,No diabetes,glucose,81
+93,No diabetes,blood_pressure,78
+93,No diabetes,skin_thickness,40
+93,No diabetes,insulin,48
+93,No diabetes,bmi,46.7
+93,No diabetes,pedigree,0.261
+93,No diabetes,age,42
+94,Diabetes,pregnancies,4
+94,Diabetes,glucose,134
+94,Diabetes,blood_pressure,72
+94,Diabetes,skin_thickness,NA
+94,Diabetes,insulin,NA
+94,Diabetes,bmi,23.8
+94,Diabetes,pedigree,0.277
+94,Diabetes,age,60
+95,No diabetes,pregnancies,2
+95,No diabetes,glucose,142
+95,No diabetes,blood_pressure,82
+95,No diabetes,skin_thickness,18
+95,No diabetes,insulin,64
+95,No diabetes,bmi,24.7
+95,No diabetes,pedigree,0.761
+95,No diabetes,age,21
+96,No diabetes,pregnancies,6
+96,No diabetes,glucose,144
+96,No diabetes,blood_pressure,72
+96,No diabetes,skin_thickness,27
+96,No diabetes,insulin,228
+96,No diabetes,bmi,33.9
+96,No diabetes,pedigree,0.255
+96,No diabetes,age,40
+97,No diabetes,pregnancies,2
+97,No diabetes,glucose,92
+97,No diabetes,blood_pressure,62
+97,No diabetes,skin_thickness,28
+97,No diabetes,insulin,NA
+97,No diabetes,bmi,31.6
+97,No diabetes,pedigree,0.13
+97,No diabetes,age,24
+98,No diabetes,pregnancies,1
+98,No diabetes,glucose,71
+98,No diabetes,blood_pressure,48
+98,No diabetes,skin_thickness,18
+98,No diabetes,insulin,76
+98,No diabetes,bmi,20.4
+98,No diabetes,pedigree,0.323
+98,No diabetes,age,22
+99,No diabetes,pregnancies,6
+99,No diabetes,glucose,93
+99,No diabetes,blood_pressure,50
+99,No diabetes,skin_thickness,30
+99,No diabetes,insulin,64
+99,No diabetes,bmi,28.7
+99,No diabetes,pedigree,0.356
+99,No diabetes,age,23
+100,Diabetes,pregnancies,1
+100,Diabetes,glucose,122
+100,Diabetes,blood_pressure,90
+100,Diabetes,skin_thickness,51
+100,Diabetes,insulin,220
+100,Diabetes,bmi,49.7
+100,Diabetes,pedigree,0.325
+100,Diabetes,age,31
+101,Diabetes,pregnancies,1
+101,Diabetes,glucose,163
+101,Diabetes,blood_pressure,72
+101,Diabetes,skin_thickness,NA
+101,Diabetes,insulin,NA
+101,Diabetes,bmi,39
+101,Diabetes,pedigree,1.222
+101,Diabetes,age,33
+102,No diabetes,pregnancies,1
+102,No diabetes,glucose,151
+102,No diabetes,blood_pressure,60
+102,No diabetes,skin_thickness,NA
+102,No diabetes,insulin,NA
+102,No diabetes,bmi,26.1
+102,No diabetes,pedigree,0.179
+102,No diabetes,age,22
+103,No diabetes,pregnancies,0
+103,No diabetes,glucose,125
+103,No diabetes,blood_pressure,96
+103,No diabetes,skin_thickness,NA
+103,No diabetes,insulin,NA
+103,No diabetes,bmi,22.5
+103,No diabetes,pedigree,0.262
+103,No diabetes,age,21
+104,No diabetes,pregnancies,1
+104,No diabetes,glucose,81
+104,No diabetes,blood_pressure,72
+104,No diabetes,skin_thickness,18
+104,No diabetes,insulin,40
+104,No diabetes,bmi,26.6
+104,No diabetes,pedigree,0.283
+104,No diabetes,age,24
+105,No diabetes,pregnancies,2
+105,No diabetes,glucose,85
+105,No diabetes,blood_pressure,65
+105,No diabetes,skin_thickness,NA
+105,No diabetes,insulin,NA
+105,No diabetes,bmi,39.6
+105,No diabetes,pedigree,0.93
+105,No diabetes,age,27
+106,No diabetes,pregnancies,1
+106,No diabetes,glucose,126
+106,No diabetes,blood_pressure,56
+106,No diabetes,skin_thickness,29
+106,No diabetes,insulin,152
+106,No diabetes,bmi,28.7
+106,No diabetes,pedigree,0.801
+106,No diabetes,age,21
+107,No diabetes,pregnancies,1
+107,No diabetes,glucose,96
+107,No diabetes,blood_pressure,122
+107,No diabetes,skin_thickness,NA
+107,No diabetes,insulin,NA
+107,No diabetes,bmi,22.4
+107,No diabetes,pedigree,0.207
+107,No diabetes,age,27
+108,No diabetes,pregnancies,4
+108,No diabetes,glucose,144
+108,No diabetes,blood_pressure,58
+108,No diabetes,skin_thickness,28
+108,No diabetes,insulin,140
+108,No diabetes,bmi,29.5
+108,No diabetes,pedigree,0.287
+108,No diabetes,age,37
+109,No diabetes,pregnancies,3
+109,No diabetes,glucose,83
+109,No diabetes,blood_pressure,58
+109,No diabetes,skin_thickness,31
+109,No diabetes,insulin,18
+109,No diabetes,bmi,34.3
+109,No diabetes,pedigree,0.336
+109,No diabetes,age,25
+110,Diabetes,pregnancies,0
+110,Diabetes,glucose,95
+110,Diabetes,blood_pressure,85
+110,Diabetes,skin_thickness,25
+110,Diabetes,insulin,36
+110,Diabetes,bmi,37.4
+110,Diabetes,pedigree,0.247
+110,Diabetes,age,24
+111,Diabetes,pregnancies,3
+111,Diabetes,glucose,171
+111,Diabetes,blood_pressure,72
+111,Diabetes,skin_thickness,33
+111,Diabetes,insulin,135
+111,Diabetes,bmi,33.3
+111,Diabetes,pedigree,0.199
+111,Diabetes,age,24
+112,Diabetes,pregnancies,8
+112,Diabetes,glucose,155
+112,Diabetes,blood_pressure,62
+112,Diabetes,skin_thickness,26
+112,Diabetes,insulin,495
+112,Diabetes,bmi,34
+112,Diabetes,pedigree,0.543
+112,Diabetes,age,46
+113,No diabetes,pregnancies,1
+113,No diabetes,glucose,89
+113,No diabetes,blood_pressure,76
+113,No diabetes,skin_thickness,34
+113,No diabetes,insulin,37
+113,No diabetes,bmi,31.2
+113,No diabetes,pedigree,0.192
+113,No diabetes,age,23
+114,No diabetes,pregnancies,4
+114,No diabetes,glucose,76
+114,No diabetes,blood_pressure,62
+114,No diabetes,skin_thickness,NA
+114,No diabetes,insulin,NA
+114,No diabetes,bmi,34
+114,No diabetes,pedigree,0.391
+114,No diabetes,age,25
+115,Diabetes,pregnancies,7
+115,Diabetes,glucose,160
+115,Diabetes,blood_pressure,54
+115,Diabetes,skin_thickness,32
+115,Diabetes,insulin,175
+115,Diabetes,bmi,30.5
+115,Diabetes,pedigree,0.588
+115,Diabetes,age,39
+116,Diabetes,pregnancies,4
+116,Diabetes,glucose,146
+116,Diabetes,blood_pressure,92
+116,Diabetes,skin_thickness,NA
+116,Diabetes,insulin,NA
+116,Diabetes,bmi,31.2
+116,Diabetes,pedigree,0.539
+116,Diabetes,age,61
+117,Diabetes,pregnancies,5
+117,Diabetes,glucose,124
+117,Diabetes,blood_pressure,74
+117,Diabetes,skin_thickness,NA
+117,Diabetes,insulin,NA
+117,Diabetes,bmi,34
+117,Diabetes,pedigree,0.22
+117,Diabetes,age,38
+118,No diabetes,pregnancies,5
+118,No diabetes,glucose,78
+118,No diabetes,blood_pressure,48
+118,No diabetes,skin_thickness,NA
+118,No diabetes,insulin,NA
+118,No diabetes,bmi,33.7
+118,No diabetes,pedigree,0.654
+118,No diabetes,age,25
+119,No diabetes,pregnancies,4
+119,No diabetes,glucose,97
+119,No diabetes,blood_pressure,60
+119,No diabetes,skin_thickness,23
+119,No diabetes,insulin,NA
+119,No diabetes,bmi,28.2
+119,No diabetes,pedigree,0.443
+119,No diabetes,age,22
+120,No diabetes,pregnancies,4
+120,No diabetes,glucose,99
+120,No diabetes,blood_pressure,76
+120,No diabetes,skin_thickness,15
+120,No diabetes,insulin,51
+120,No diabetes,bmi,23.2
+120,No diabetes,pedigree,0.223
+120,No diabetes,age,21
+121,Diabetes,pregnancies,0
+121,Diabetes,glucose,162
+121,Diabetes,blood_pressure,76
+121,Diabetes,skin_thickness,56
+121,Diabetes,insulin,100
+121,Diabetes,bmi,53.2
+121,Diabetes,pedigree,0.759
+121,Diabetes,age,25
+122,No diabetes,pregnancies,6
+122,No diabetes,glucose,111
+122,No diabetes,blood_pressure,64
+122,No diabetes,skin_thickness,39
+122,No diabetes,insulin,NA
+122,No diabetes,bmi,34.2
+122,No diabetes,pedigree,0.26
+122,No diabetes,age,24
+123,No diabetes,pregnancies,2
+123,No diabetes,glucose,107
+123,No diabetes,blood_pressure,74
+123,No diabetes,skin_thickness,30
+123,No diabetes,insulin,100
+123,No diabetes,bmi,33.6
+123,No diabetes,pedigree,0.404
+123,No diabetes,age,23
+124,No diabetes,pregnancies,5
+124,No diabetes,glucose,132
+124,No diabetes,blood_pressure,80
+124,No diabetes,skin_thickness,NA
+124,No diabetes,insulin,NA
+124,No diabetes,bmi,26.8
+124,No diabetes,pedigree,0.186
+124,No diabetes,age,69
+125,Diabetes,pregnancies,0
+125,Diabetes,glucose,113
+125,Diabetes,blood_pressure,76
+125,Diabetes,skin_thickness,NA
+125,Diabetes,insulin,NA
+125,Diabetes,bmi,33.3
+125,Diabetes,pedigree,0.278
+125,Diabetes,age,23
+126,Diabetes,pregnancies,1
+126,Diabetes,glucose,88
+126,Diabetes,blood_pressure,30
+126,Diabetes,skin_thickness,42
+126,Diabetes,insulin,99
+126,Diabetes,bmi,55
+126,Diabetes,pedigree,0.496
+126,Diabetes,age,26
+127,No diabetes,pregnancies,3
+127,No diabetes,glucose,120
+127,No diabetes,blood_pressure,70
+127,No diabetes,skin_thickness,30
+127,No diabetes,insulin,135
+127,No diabetes,bmi,42.9
+127,No diabetes,pedigree,0.452
+127,No diabetes,age,30
+128,No diabetes,pregnancies,1
+128,No diabetes,glucose,118
+128,No diabetes,blood_pressure,58
+128,No diabetes,skin_thickness,36
+128,No diabetes,insulin,94
+128,No diabetes,bmi,33.3
+128,No diabetes,pedigree,0.261
+128,No diabetes,age,23
+129,Diabetes,pregnancies,1
+129,Diabetes,glucose,117
+129,Diabetes,blood_pressure,88
+129,Diabetes,skin_thickness,24
+129,Diabetes,insulin,145
+129,Diabetes,bmi,34.5
+129,Diabetes,pedigree,0.403
+129,Diabetes,age,40
+130,Diabetes,pregnancies,0
+130,Diabetes,glucose,105
+130,Diabetes,blood_pressure,84
+130,Diabetes,skin_thickness,NA
+130,Diabetes,insulin,NA
+130,Diabetes,bmi,27.9
+130,Diabetes,pedigree,0.741
+130,Diabetes,age,62
+131,Diabetes,pregnancies,4
+131,Diabetes,glucose,173
+131,Diabetes,blood_pressure,70
+131,Diabetes,skin_thickness,14
+131,Diabetes,insulin,168
+131,Diabetes,bmi,29.7
+131,Diabetes,pedigree,0.361
+131,Diabetes,age,33
+132,Diabetes,pregnancies,9
+132,Diabetes,glucose,122
+132,Diabetes,blood_pressure,56
+132,Diabetes,skin_thickness,NA
+132,Diabetes,insulin,NA
+132,Diabetes,bmi,33.3
+132,Diabetes,pedigree,1.114
+132,Diabetes,age,33
+133,Diabetes,pregnancies,3
+133,Diabetes,glucose,170
+133,Diabetes,blood_pressure,64
+133,Diabetes,skin_thickness,37
+133,Diabetes,insulin,225
+133,Diabetes,bmi,34.5
+133,Diabetes,pedigree,0.356
+133,Diabetes,age,30
+134,No diabetes,pregnancies,8
+134,No diabetes,glucose,84
+134,No diabetes,blood_pressure,74
+134,No diabetes,skin_thickness,31
+134,No diabetes,insulin,NA
+134,No diabetes,bmi,38.3
+134,No diabetes,pedigree,0.457
+134,No diabetes,age,39
+135,No diabetes,pregnancies,2
+135,No diabetes,glucose,96
+135,No diabetes,blood_pressure,68
+135,No diabetes,skin_thickness,13
+135,No diabetes,insulin,49
+135,No diabetes,bmi,21.1
+135,No diabetes,pedigree,0.647
+135,No diabetes,age,26
+136,No diabetes,pregnancies,2
+136,No diabetes,glucose,125
+136,No diabetes,blood_pressure,60
+136,No diabetes,skin_thickness,20
+136,No diabetes,insulin,140
+136,No diabetes,bmi,33.8
+136,No diabetes,pedigree,0.088
+136,No diabetes,age,31
+137,No diabetes,pregnancies,0
+137,No diabetes,glucose,100
+137,No diabetes,blood_pressure,70
+137,No diabetes,skin_thickness,26
+137,No diabetes,insulin,50
+137,No diabetes,bmi,30.8
+137,No diabetes,pedigree,0.597
+137,No diabetes,age,21
+138,No diabetes,pregnancies,0
+138,No diabetes,glucose,93
+138,No diabetes,blood_pressure,60
+138,No diabetes,skin_thickness,25
+138,No diabetes,insulin,92
+138,No diabetes,bmi,28.7
+138,No diabetes,pedigree,0.532
+138,No diabetes,age,22
+139,No diabetes,pregnancies,0
+139,No diabetes,glucose,129
+139,No diabetes,blood_pressure,80
+139,No diabetes,skin_thickness,NA
+139,No diabetes,insulin,NA
+139,No diabetes,bmi,31.2
+139,No diabetes,pedigree,0.703
+139,No diabetes,age,29
+140,No diabetes,pregnancies,5
+140,No diabetes,glucose,105
+140,No diabetes,blood_pressure,72
+140,No diabetes,skin_thickness,29
+140,No diabetes,insulin,325
+140,No diabetes,bmi,36.9
+140,No diabetes,pedigree,0.159
+140,No diabetes,age,28
+141,No diabetes,pregnancies,3
+141,No diabetes,glucose,128
+141,No diabetes,blood_pressure,78
+141,No diabetes,skin_thickness,NA
+141,No diabetes,insulin,NA
+141,No diabetes,bmi,21.1
+141,No diabetes,pedigree,0.268
+141,No diabetes,age,55
+142,No diabetes,pregnancies,5
+142,No diabetes,glucose,106
+142,No diabetes,blood_pressure,82
+142,No diabetes,skin_thickness,30
+142,No diabetes,insulin,NA
+142,No diabetes,bmi,39.5
+142,No diabetes,pedigree,0.286
+142,No diabetes,age,38
+143,No diabetes,pregnancies,2
+143,No diabetes,glucose,108
+143,No diabetes,blood_pressure,52
+143,No diabetes,skin_thickness,26
+143,No diabetes,insulin,63
+143,No diabetes,bmi,32.5
+143,No diabetes,pedigree,0.318
+143,No diabetes,age,22
+144,Diabetes,pregnancies,10
+144,Diabetes,glucose,108
+144,Diabetes,blood_pressure,66
+144,Diabetes,skin_thickness,NA
+144,Diabetes,insulin,NA
+144,Diabetes,bmi,32.4
+144,Diabetes,pedigree,0.272
+144,Diabetes,age,42
+145,No diabetes,pregnancies,4
+145,No diabetes,glucose,154
+145,No diabetes,blood_pressure,62
+145,No diabetes,skin_thickness,31
+145,No diabetes,insulin,284
+145,No diabetes,bmi,32.8
+145,No diabetes,pedigree,0.237
+145,No diabetes,age,23
+146,No diabetes,pregnancies,0
+146,No diabetes,glucose,102
+146,No diabetes,blood_pressure,75
+146,No diabetes,skin_thickness,23
+146,No diabetes,insulin,NA
+146,No diabetes,bmi,NA
+146,No diabetes,pedigree,0.572
+146,No diabetes,age,21
+147,No diabetes,pregnancies,9
+147,No diabetes,glucose,57
+147,No diabetes,blood_pressure,80
+147,No diabetes,skin_thickness,37
+147,No diabetes,insulin,NA
+147,No diabetes,bmi,32.8
+147,No diabetes,pedigree,0.096
+147,No diabetes,age,41
+148,No diabetes,pregnancies,2
+148,No diabetes,glucose,106
+148,No diabetes,blood_pressure,64
+148,No diabetes,skin_thickness,35
+148,No diabetes,insulin,119
+148,No diabetes,bmi,30.5
+148,No diabetes,pedigree,1.4
+148,No diabetes,age,34
+149,No diabetes,pregnancies,5
+149,No diabetes,glucose,147
+149,No diabetes,blood_pressure,78
+149,No diabetes,skin_thickness,NA
+149,No diabetes,insulin,NA
+149,No diabetes,bmi,33.7
+149,No diabetes,pedigree,0.218
+149,No diabetes,age,65
+150,No diabetes,pregnancies,2
+150,No diabetes,glucose,90
+150,No diabetes,blood_pressure,70
+150,No diabetes,skin_thickness,17
+150,No diabetes,insulin,NA
+150,No diabetes,bmi,27.3
+150,No diabetes,pedigree,0.085
+150,No diabetes,age,22
+151,No diabetes,pregnancies,1
+151,No diabetes,glucose,136
+151,No diabetes,blood_pressure,74
+151,No diabetes,skin_thickness,50
+151,No diabetes,insulin,204
+151,No diabetes,bmi,37.4
+151,No diabetes,pedigree,0.399
+151,No diabetes,age,24
+152,No diabetes,pregnancies,4
+152,No diabetes,glucose,114
+152,No diabetes,blood_pressure,65
+152,No diabetes,skin_thickness,NA
+152,No diabetes,insulin,NA
+152,No diabetes,bmi,21.9
+152,No diabetes,pedigree,0.432
+152,No diabetes,age,37
+153,Diabetes,pregnancies,9
+153,Diabetes,glucose,156
+153,Diabetes,blood_pressure,86
+153,Diabetes,skin_thickness,28
+153,Diabetes,insulin,155
+153,Diabetes,bmi,34.3
+153,Diabetes,pedigree,1.189
+153,Diabetes,age,42
+154,No diabetes,pregnancies,1
+154,No diabetes,glucose,153
+154,No diabetes,blood_pressure,82
+154,No diabetes,skin_thickness,42
+154,No diabetes,insulin,485
+154,No diabetes,bmi,40.6
+154,No diabetes,pedigree,0.687
+154,No diabetes,age,23
+155,Diabetes,pregnancies,8
+155,Diabetes,glucose,188
+155,Diabetes,blood_pressure,78
+155,Diabetes,skin_thickness,NA
+155,Diabetes,insulin,NA
+155,Diabetes,bmi,47.9
+155,Diabetes,pedigree,0.137
+155,Diabetes,age,43
+156,Diabetes,pregnancies,7
+156,Diabetes,glucose,152
+156,Diabetes,blood_pressure,88
+156,Diabetes,skin_thickness,44
+156,Diabetes,insulin,NA
+156,Diabetes,bmi,50
+156,Diabetes,pedigree,0.337
+156,Diabetes,age,36
+157,No diabetes,pregnancies,2
+157,No diabetes,glucose,99
+157,No diabetes,blood_pressure,52
+157,No diabetes,skin_thickness,15
+157,No diabetes,insulin,94
+157,No diabetes,bmi,24.6
+157,No diabetes,pedigree,0.637
+157,No diabetes,age,21
+158,No diabetes,pregnancies,1
+158,No diabetes,glucose,109
+158,No diabetes,blood_pressure,56
+158,No diabetes,skin_thickness,21
+158,No diabetes,insulin,135
+158,No diabetes,bmi,25.2
+158,No diabetes,pedigree,0.833
+158,No diabetes,age,23
+159,No diabetes,pregnancies,2
+159,No diabetes,glucose,88
+159,No diabetes,blood_pressure,74
+159,No diabetes,skin_thickness,19
+159,No diabetes,insulin,53
+159,No diabetes,bmi,29
+159,No diabetes,pedigree,0.229
+159,No diabetes,age,22
+160,Diabetes,pregnancies,17
+160,Diabetes,glucose,163
+160,Diabetes,blood_pressure,72
+160,Diabetes,skin_thickness,41
+160,Diabetes,insulin,114
+160,Diabetes,bmi,40.9
+160,Diabetes,pedigree,0.817
+160,Diabetes,age,47
+161,No diabetes,pregnancies,4
+161,No diabetes,glucose,151
+161,No diabetes,blood_pressure,90
+161,No diabetes,skin_thickness,38
+161,No diabetes,insulin,NA
+161,No diabetes,bmi,29.7
+161,No diabetes,pedigree,0.294
+161,No diabetes,age,36
+162,No diabetes,pregnancies,7
+162,No diabetes,glucose,102
+162,No diabetes,blood_pressure,74
+162,No diabetes,skin_thickness,40
+162,No diabetes,insulin,105
+162,No diabetes,bmi,37.2
+162,No diabetes,pedigree,0.204
+162,No diabetes,age,45
+163,No diabetes,pregnancies,0
+163,No diabetes,glucose,114
+163,No diabetes,blood_pressure,80
+163,No diabetes,skin_thickness,34
+163,No diabetes,insulin,285
+163,No diabetes,bmi,44.2
+163,No diabetes,pedigree,0.167
+163,No diabetes,age,27
+164,No diabetes,pregnancies,2
+164,No diabetes,glucose,100
+164,No diabetes,blood_pressure,64
+164,No diabetes,skin_thickness,23
+164,No diabetes,insulin,NA
+164,No diabetes,bmi,29.7
+164,No diabetes,pedigree,0.368
+164,No diabetes,age,21
+165,Diabetes,pregnancies,0
+165,Diabetes,glucose,131
+165,Diabetes,blood_pressure,88
+165,Diabetes,skin_thickness,NA
+165,Diabetes,insulin,NA
+165,Diabetes,bmi,31.6
+165,Diabetes,pedigree,0.743
+165,Diabetes,age,32
+166,Diabetes,pregnancies,6
+166,Diabetes,glucose,104
+166,Diabetes,blood_pressure,74
+166,Diabetes,skin_thickness,18
+166,Diabetes,insulin,156
+166,Diabetes,bmi,29.9
+166,Diabetes,pedigree,0.722
+166,Diabetes,age,41
+167,No diabetes,pregnancies,3
+167,No diabetes,glucose,148
+167,No diabetes,blood_pressure,66
+167,No diabetes,skin_thickness,25
+167,No diabetes,insulin,NA
+167,No diabetes,bmi,32.5
+167,No diabetes,pedigree,0.256
+167,No diabetes,age,22
+168,No diabetes,pregnancies,4
+168,No diabetes,glucose,120
+168,No diabetes,blood_pressure,68
+168,No diabetes,skin_thickness,NA
+168,No diabetes,insulin,NA
+168,No diabetes,bmi,29.6
+168,No diabetes,pedigree,0.709
+168,No diabetes,age,34
+169,No diabetes,pregnancies,4
+169,No diabetes,glucose,110
+169,No diabetes,blood_pressure,66
+169,No diabetes,skin_thickness,NA
+169,No diabetes,insulin,NA
+169,No diabetes,bmi,31.9
+169,No diabetes,pedigree,0.471
+169,No diabetes,age,29
+170,No diabetes,pregnancies,3
+170,No diabetes,glucose,111
+170,No diabetes,blood_pressure,90
+170,No diabetes,skin_thickness,12
+170,No diabetes,insulin,78
+170,No diabetes,bmi,28.4
+170,No diabetes,pedigree,0.495
+170,No diabetes,age,29
+171,Diabetes,pregnancies,6
+171,Diabetes,glucose,102
+171,Diabetes,blood_pressure,82
+171,Diabetes,skin_thickness,NA
+171,Diabetes,insulin,NA
+171,Diabetes,bmi,30.8
+171,Diabetes,pedigree,0.18
+171,Diabetes,age,36
+172,Diabetes,pregnancies,6
+172,Diabetes,glucose,134
+172,Diabetes,blood_pressure,70
+172,Diabetes,skin_thickness,23
+172,Diabetes,insulin,130
+172,Diabetes,bmi,35.4
+172,Diabetes,pedigree,0.542
+172,Diabetes,age,29
+173,No diabetes,pregnancies,2
+173,No diabetes,glucose,87
+173,No diabetes,blood_pressure,NA
+173,No diabetes,skin_thickness,23
+173,No diabetes,insulin,NA
+173,No diabetes,bmi,28.9
+173,No diabetes,pedigree,0.773
+173,No diabetes,age,25
+174,No diabetes,pregnancies,1
+174,No diabetes,glucose,79
+174,No diabetes,blood_pressure,60
+174,No diabetes,skin_thickness,42
+174,No diabetes,insulin,48
+174,No diabetes,bmi,43.5
+174,No diabetes,pedigree,0.678
+174,No diabetes,age,23
+175,No diabetes,pregnancies,2
+175,No diabetes,glucose,75
+175,No diabetes,blood_pressure,64
+175,No diabetes,skin_thickness,24
+175,No diabetes,insulin,55
+175,No diabetes,bmi,29.7
+175,No diabetes,pedigree,0.37
+175,No diabetes,age,33
+176,Diabetes,pregnancies,8
+176,Diabetes,glucose,179
+176,Diabetes,blood_pressure,72
+176,Diabetes,skin_thickness,42
+176,Diabetes,insulin,130
+176,Diabetes,bmi,32.7
+176,Diabetes,pedigree,0.719
+176,Diabetes,age,36
+177,No diabetes,pregnancies,6
+177,No diabetes,glucose,85
+177,No diabetes,blood_pressure,78
+177,No diabetes,skin_thickness,NA
+177,No diabetes,insulin,NA
+177,No diabetes,bmi,31.2
+177,No diabetes,pedigree,0.382
+177,No diabetes,age,42
+178,Diabetes,pregnancies,0
+178,Diabetes,glucose,129
+178,Diabetes,blood_pressure,110
+178,Diabetes,skin_thickness,46
+178,Diabetes,insulin,130
+178,Diabetes,bmi,67.1
+178,Diabetes,pedigree,0.319
+178,Diabetes,age,26
+179,No diabetes,pregnancies,5
+179,No diabetes,glucose,143
+179,No diabetes,blood_pressure,78
+179,No diabetes,skin_thickness,NA
+179,No diabetes,insulin,NA
+179,No diabetes,bmi,45
+179,No diabetes,pedigree,0.19
+179,No diabetes,age,47
+180,Diabetes,pregnancies,5
+180,Diabetes,glucose,130
+180,Diabetes,blood_pressure,82
+180,Diabetes,skin_thickness,NA
+180,Diabetes,insulin,NA
+180,Diabetes,bmi,39.1
+180,Diabetes,pedigree,0.956
+180,Diabetes,age,37
+181,No diabetes,pregnancies,6
+181,No diabetes,glucose,87
+181,No diabetes,blood_pressure,80
+181,No diabetes,skin_thickness,NA
+181,No diabetes,insulin,NA
+181,No diabetes,bmi,23.2
+181,No diabetes,pedigree,0.084
+181,No diabetes,age,32
+182,No diabetes,pregnancies,0
+182,No diabetes,glucose,119
+182,No diabetes,blood_pressure,64
+182,No diabetes,skin_thickness,18
+182,No diabetes,insulin,92
+182,No diabetes,bmi,34.9
+182,No diabetes,pedigree,0.725
+182,No diabetes,age,23
+183,No diabetes,pregnancies,1
+183,No diabetes,glucose,NA
+183,No diabetes,blood_pressure,74
+183,No diabetes,skin_thickness,20
+183,No diabetes,insulin,23
+183,No diabetes,bmi,27.7
+183,No diabetes,pedigree,0.299
+183,No diabetes,age,21
+184,No diabetes,pregnancies,5
+184,No diabetes,glucose,73
+184,No diabetes,blood_pressure,60
+184,No diabetes,skin_thickness,NA
+184,No diabetes,insulin,NA
+184,No diabetes,bmi,26.8
+184,No diabetes,pedigree,0.268
+184,No diabetes,age,27
+185,No diabetes,pregnancies,4
+185,No diabetes,glucose,141
+185,No diabetes,blood_pressure,74
+185,No diabetes,skin_thickness,NA
+185,No diabetes,insulin,NA
+185,No diabetes,bmi,27.6
+185,No diabetes,pedigree,0.244
+185,No diabetes,age,40
+186,Diabetes,pregnancies,7
+186,Diabetes,glucose,194
+186,Diabetes,blood_pressure,68
+186,Diabetes,skin_thickness,28
+186,Diabetes,insulin,NA
+186,Diabetes,bmi,35.9
+186,Diabetes,pedigree,0.745
+186,Diabetes,age,41
+187,Diabetes,pregnancies,8
+187,Diabetes,glucose,181
+187,Diabetes,blood_pressure,68
+187,Diabetes,skin_thickness,36
+187,Diabetes,insulin,495
+187,Diabetes,bmi,30.1
+187,Diabetes,pedigree,0.615
+187,Diabetes,age,60
+188,Diabetes,pregnancies,1
+188,Diabetes,glucose,128
+188,Diabetes,blood_pressure,98
+188,Diabetes,skin_thickness,41
+188,Diabetes,insulin,58
+188,Diabetes,bmi,32
+188,Diabetes,pedigree,1.321
+188,Diabetes,age,33
+189,Diabetes,pregnancies,8
+189,Diabetes,glucose,109
+189,Diabetes,blood_pressure,76
+189,Diabetes,skin_thickness,39
+189,Diabetes,insulin,114
+189,Diabetes,bmi,27.9
+189,Diabetes,pedigree,0.64
+189,Diabetes,age,31
+190,Diabetes,pregnancies,5
+190,Diabetes,glucose,139
+190,Diabetes,blood_pressure,80
+190,Diabetes,skin_thickness,35
+190,Diabetes,insulin,160
+190,Diabetes,bmi,31.6
+190,Diabetes,pedigree,0.361
+190,Diabetes,age,25
+191,No diabetes,pregnancies,3
+191,No diabetes,glucose,111
+191,No diabetes,blood_pressure,62
+191,No diabetes,skin_thickness,NA
+191,No diabetes,insulin,NA
+191,No diabetes,bmi,22.6
+191,No diabetes,pedigree,0.142
+191,No diabetes,age,21
+192,No diabetes,pregnancies,9
+192,No diabetes,glucose,123
+192,No diabetes,blood_pressure,70
+192,No diabetes,skin_thickness,44
+192,No diabetes,insulin,94
+192,No diabetes,bmi,33.1
+192,No diabetes,pedigree,0.374
+192,No diabetes,age,40
+193,Diabetes,pregnancies,7
+193,Diabetes,glucose,159
+193,Diabetes,blood_pressure,66
+193,Diabetes,skin_thickness,NA
+193,Diabetes,insulin,NA
+193,Diabetes,bmi,30.4
+193,Diabetes,pedigree,0.383
+193,Diabetes,age,36
+194,Diabetes,pregnancies,11
+194,Diabetes,glucose,135
+194,Diabetes,blood_pressure,NA
+194,Diabetes,skin_thickness,NA
+194,Diabetes,insulin,NA
+194,Diabetes,bmi,52.3
+194,Diabetes,pedigree,0.578
+194,Diabetes,age,40
+195,No diabetes,pregnancies,8
+195,No diabetes,glucose,85
+195,No diabetes,blood_pressure,55
+195,No diabetes,skin_thickness,20
+195,No diabetes,insulin,NA
+195,No diabetes,bmi,24.4
+195,No diabetes,pedigree,0.136
+195,No diabetes,age,42
+196,Diabetes,pregnancies,5
+196,Diabetes,glucose,158
+196,Diabetes,blood_pressure,84
+196,Diabetes,skin_thickness,41
+196,Diabetes,insulin,210
+196,Diabetes,bmi,39.4
+196,Diabetes,pedigree,0.395
+196,Diabetes,age,29
+197,No diabetes,pregnancies,1
+197,No diabetes,glucose,105
+197,No diabetes,blood_pressure,58
+197,No diabetes,skin_thickness,NA
+197,No diabetes,insulin,NA
+197,No diabetes,bmi,24.3
+197,No diabetes,pedigree,0.187
+197,No diabetes,age,21
+198,Diabetes,pregnancies,3
+198,Diabetes,glucose,107
+198,Diabetes,blood_pressure,62
+198,Diabetes,skin_thickness,13
+198,Diabetes,insulin,48
+198,Diabetes,bmi,22.9
+198,Diabetes,pedigree,0.678
+198,Diabetes,age,23
+199,Diabetes,pregnancies,4
+199,Diabetes,glucose,109
+199,Diabetes,blood_pressure,64
+199,Diabetes,skin_thickness,44
+199,Diabetes,insulin,99
+199,Diabetes,bmi,34.8
+199,Diabetes,pedigree,0.905
+199,Diabetes,age,26
+200,Diabetes,pregnancies,4
+200,Diabetes,glucose,148
+200,Diabetes,blood_pressure,60
+200,Diabetes,skin_thickness,27
+200,Diabetes,insulin,318
+200,Diabetes,bmi,30.9
+200,Diabetes,pedigree,0.15
+200,Diabetes,age,29
+201,No diabetes,pregnancies,0
+201,No diabetes,glucose,113
+201,No diabetes,blood_pressure,80
+201,No diabetes,skin_thickness,16
+201,No diabetes,insulin,NA
+201,No diabetes,bmi,31
+201,No diabetes,pedigree,0.874
+201,No diabetes,age,21
+202,No diabetes,pregnancies,1
+202,No diabetes,glucose,138
+202,No diabetes,blood_pressure,82
+202,No diabetes,skin_thickness,NA
+202,No diabetes,insulin,NA
+202,No diabetes,bmi,40.1
+202,No diabetes,pedigree,0.236
+202,No diabetes,age,28
+203,No diabetes,pregnancies,0
+203,No diabetes,glucose,108
+203,No diabetes,blood_pressure,68
+203,No diabetes,skin_thickness,20
+203,No diabetes,insulin,NA
+203,No diabetes,bmi,27.3
+203,No diabetes,pedigree,0.787
+203,No diabetes,age,32
+204,No diabetes,pregnancies,2
+204,No diabetes,glucose,99
+204,No diabetes,blood_pressure,70
+204,No diabetes,skin_thickness,16
+204,No diabetes,insulin,44
+204,No diabetes,bmi,20.4
+204,No diabetes,pedigree,0.235
+204,No diabetes,age,27
+205,No diabetes,pregnancies,6
+205,No diabetes,glucose,103
+205,No diabetes,blood_pressure,72
+205,No diabetes,skin_thickness,32
+205,No diabetes,insulin,190
+205,No diabetes,bmi,37.7
+205,No diabetes,pedigree,0.324
+205,No diabetes,age,55
+206,No diabetes,pregnancies,5
+206,No diabetes,glucose,111
+206,No diabetes,blood_pressure,72
+206,No diabetes,skin_thickness,28
+206,No diabetes,insulin,NA
+206,No diabetes,bmi,23.9
+206,No diabetes,pedigree,0.407
+206,No diabetes,age,27
+207,Diabetes,pregnancies,8
+207,Diabetes,glucose,196
+207,Diabetes,blood_pressure,76
+207,Diabetes,skin_thickness,29
+207,Diabetes,insulin,280
+207,Diabetes,bmi,37.5
+207,Diabetes,pedigree,0.605
+207,Diabetes,age,57
+208,Diabetes,pregnancies,5
+208,Diabetes,glucose,162
+208,Diabetes,blood_pressure,104
+208,Diabetes,skin_thickness,NA
+208,Diabetes,insulin,NA
+208,Diabetes,bmi,37.7
+208,Diabetes,pedigree,0.151
+208,Diabetes,age,52
+209,No diabetes,pregnancies,1
+209,No diabetes,glucose,96
+209,No diabetes,blood_pressure,64
+209,No diabetes,skin_thickness,27
+209,No diabetes,insulin,87
+209,No diabetes,bmi,33.2
+209,No diabetes,pedigree,0.289
+209,No diabetes,age,21
+210,Diabetes,pregnancies,7
+210,Diabetes,glucose,184
+210,Diabetes,blood_pressure,84
+210,Diabetes,skin_thickness,33
+210,Diabetes,insulin,NA
+210,Diabetes,bmi,35.5
+210,Diabetes,pedigree,0.355
+210,Diabetes,age,41
+211,No diabetes,pregnancies,2
+211,No diabetes,glucose,81
+211,No diabetes,blood_pressure,60
+211,No diabetes,skin_thickness,22
+211,No diabetes,insulin,NA
+211,No diabetes,bmi,27.7
+211,No diabetes,pedigree,0.29
+211,No diabetes,age,25
+212,No diabetes,pregnancies,0
+212,No diabetes,glucose,147
+212,No diabetes,blood_pressure,85
+212,No diabetes,skin_thickness,54
+212,No diabetes,insulin,NA
+212,No diabetes,bmi,42.8
+212,No diabetes,pedigree,0.375
+212,No diabetes,age,24
+213,No diabetes,pregnancies,7
+213,No diabetes,glucose,179
+213,No diabetes,blood_pressure,95
+213,No diabetes,skin_thickness,31
+213,No diabetes,insulin,NA
+213,No diabetes,bmi,34.2
+213,No diabetes,pedigree,0.164
+213,No diabetes,age,60
+214,Diabetes,pregnancies,0
+214,Diabetes,glucose,140
+214,Diabetes,blood_pressure,65
+214,Diabetes,skin_thickness,26
+214,Diabetes,insulin,130
+214,Diabetes,bmi,42.6
+214,Diabetes,pedigree,0.431
+214,Diabetes,age,24
+215,Diabetes,pregnancies,9
+215,Diabetes,glucose,112
+215,Diabetes,blood_pressure,82
+215,Diabetes,skin_thickness,32
+215,Diabetes,insulin,175
+215,Diabetes,bmi,34.2
+215,Diabetes,pedigree,0.26
+215,Diabetes,age,36
+216,Diabetes,pregnancies,12
+216,Diabetes,glucose,151
+216,Diabetes,blood_pressure,70
+216,Diabetes,skin_thickness,40
+216,Diabetes,insulin,271
+216,Diabetes,bmi,41.8
+216,Diabetes,pedigree,0.742
+216,Diabetes,age,38
+217,Diabetes,pregnancies,5
+217,Diabetes,glucose,109
+217,Diabetes,blood_pressure,62
+217,Diabetes,skin_thickness,41
+217,Diabetes,insulin,129
+217,Diabetes,bmi,35.8
+217,Diabetes,pedigree,0.514
+217,Diabetes,age,25
+218,No diabetes,pregnancies,6
+218,No diabetes,glucose,125
+218,No diabetes,blood_pressure,68
+218,No diabetes,skin_thickness,30
+218,No diabetes,insulin,120
+218,No diabetes,bmi,30
+218,No diabetes,pedigree,0.464
+218,No diabetes,age,32
+219,Diabetes,pregnancies,5
+219,Diabetes,glucose,85
+219,Diabetes,blood_pressure,74
+219,Diabetes,skin_thickness,22
+219,Diabetes,insulin,NA
+219,Diabetes,bmi,29
+219,Diabetes,pedigree,1.224
+219,Diabetes,age,32
+220,Diabetes,pregnancies,5
+220,Diabetes,glucose,112
+220,Diabetes,blood_pressure,66
+220,Diabetes,skin_thickness,NA
+220,Diabetes,insulin,NA
+220,Diabetes,bmi,37.8
+220,Diabetes,pedigree,0.261
+220,Diabetes,age,41
+221,Diabetes,pregnancies,0
+221,Diabetes,glucose,177
+221,Diabetes,blood_pressure,60
+221,Diabetes,skin_thickness,29
+221,Diabetes,insulin,478
+221,Diabetes,bmi,34.6
+221,Diabetes,pedigree,1.072
+221,Diabetes,age,21
+222,Diabetes,pregnancies,2
+222,Diabetes,glucose,158
+222,Diabetes,blood_pressure,90
+222,Diabetes,skin_thickness,NA
+222,Diabetes,insulin,NA
+222,Diabetes,bmi,31.6
+222,Diabetes,pedigree,0.805
+222,Diabetes,age,66
+223,No diabetes,pregnancies,7
+223,No diabetes,glucose,119
+223,No diabetes,blood_pressure,NA
+223,No diabetes,skin_thickness,NA
+223,No diabetes,insulin,NA
+223,No diabetes,bmi,25.2
+223,No diabetes,pedigree,0.209
+223,No diabetes,age,37
+224,No diabetes,pregnancies,7
+224,No diabetes,glucose,142
+224,No diabetes,blood_pressure,60
+224,No diabetes,skin_thickness,33
+224,No diabetes,insulin,190
+224,No diabetes,bmi,28.8
+224,No diabetes,pedigree,0.687
+224,No diabetes,age,61
+225,No diabetes,pregnancies,1
+225,No diabetes,glucose,100
+225,No diabetes,blood_pressure,66
+225,No diabetes,skin_thickness,15
+225,No diabetes,insulin,56
+225,No diabetes,bmi,23.6
+225,No diabetes,pedigree,0.666
+225,No diabetes,age,26
+226,No diabetes,pregnancies,1
+226,No diabetes,glucose,87
+226,No diabetes,blood_pressure,78
+226,No diabetes,skin_thickness,27
+226,No diabetes,insulin,32
+226,No diabetes,bmi,34.6
+226,No diabetes,pedigree,0.101
+226,No diabetes,age,22
+227,No diabetes,pregnancies,0
+227,No diabetes,glucose,101
+227,No diabetes,blood_pressure,76
+227,No diabetes,skin_thickness,NA
+227,No diabetes,insulin,NA
+227,No diabetes,bmi,35.7
+227,No diabetes,pedigree,0.198
+227,No diabetes,age,26
+228,Diabetes,pregnancies,3
+228,Diabetes,glucose,162
+228,Diabetes,blood_pressure,52
+228,Diabetes,skin_thickness,38
+228,Diabetes,insulin,NA
+228,Diabetes,bmi,37.2
+228,Diabetes,pedigree,0.652
+228,Diabetes,age,24
+229,No diabetes,pregnancies,4
+229,No diabetes,glucose,197
+229,No diabetes,blood_pressure,70
+229,No diabetes,skin_thickness,39
+229,No diabetes,insulin,744
+229,No diabetes,bmi,36.7
+229,No diabetes,pedigree,2.329
+229,No diabetes,age,31
+230,No diabetes,pregnancies,0
+230,No diabetes,glucose,117
+230,No diabetes,blood_pressure,80
+230,No diabetes,skin_thickness,31
+230,No diabetes,insulin,53
+230,No diabetes,bmi,45.2
+230,No diabetes,pedigree,0.089
+230,No diabetes,age,24
+231,Diabetes,pregnancies,4
+231,Diabetes,glucose,142
+231,Diabetes,blood_pressure,86
+231,Diabetes,skin_thickness,NA
+231,Diabetes,insulin,NA
+231,Diabetes,bmi,44
+231,Diabetes,pedigree,0.645
+231,Diabetes,age,22
+232,Diabetes,pregnancies,6
+232,Diabetes,glucose,134
+232,Diabetes,blood_pressure,80
+232,Diabetes,skin_thickness,37
+232,Diabetes,insulin,370
+232,Diabetes,bmi,46.2
+232,Diabetes,pedigree,0.238
+232,Diabetes,age,46
+233,No diabetes,pregnancies,1
+233,No diabetes,glucose,79
+233,No diabetes,blood_pressure,80
+233,No diabetes,skin_thickness,25
+233,No diabetes,insulin,37
+233,No diabetes,bmi,25.4
+233,No diabetes,pedigree,0.583
+233,No diabetes,age,22
+234,No diabetes,pregnancies,4
+234,No diabetes,glucose,122
+234,No diabetes,blood_pressure,68
+234,No diabetes,skin_thickness,NA
+234,No diabetes,insulin,NA
+234,No diabetes,bmi,35
+234,No diabetes,pedigree,0.394
+234,No diabetes,age,29
+235,No diabetes,pregnancies,3
+235,No diabetes,glucose,74
+235,No diabetes,blood_pressure,68
+235,No diabetes,skin_thickness,28
+235,No diabetes,insulin,45
+235,No diabetes,bmi,29.7
+235,No diabetes,pedigree,0.293
+235,No diabetes,age,23
+236,Diabetes,pregnancies,4
+236,Diabetes,glucose,171
+236,Diabetes,blood_pressure,72
+236,Diabetes,skin_thickness,NA
+236,Diabetes,insulin,NA
+236,Diabetes,bmi,43.6
+236,Diabetes,pedigree,0.479
+236,Diabetes,age,26
+237,Diabetes,pregnancies,7
+237,Diabetes,glucose,181
+237,Diabetes,blood_pressure,84
+237,Diabetes,skin_thickness,21
+237,Diabetes,insulin,192
+237,Diabetes,bmi,35.9
+237,Diabetes,pedigree,0.586
+237,Diabetes,age,51
+238,Diabetes,pregnancies,0
+238,Diabetes,glucose,179
+238,Diabetes,blood_pressure,90
+238,Diabetes,skin_thickness,27
+238,Diabetes,insulin,NA
+238,Diabetes,bmi,44.1
+238,Diabetes,pedigree,0.686
+238,Diabetes,age,23
+239,Diabetes,pregnancies,9
+239,Diabetes,glucose,164
+239,Diabetes,blood_pressure,84
+239,Diabetes,skin_thickness,21
+239,Diabetes,insulin,NA
+239,Diabetes,bmi,30.8
+239,Diabetes,pedigree,0.831
+239,Diabetes,age,32
+240,No diabetes,pregnancies,0
+240,No diabetes,glucose,104
+240,No diabetes,blood_pressure,76
+240,No diabetes,skin_thickness,NA
+240,No diabetes,insulin,NA
+240,No diabetes,bmi,18.4
+240,No diabetes,pedigree,0.582
+240,No diabetes,age,27
+241,No diabetes,pregnancies,1
+241,No diabetes,glucose,91
+241,No diabetes,blood_pressure,64
+241,No diabetes,skin_thickness,24
+241,No diabetes,insulin,NA
+241,No diabetes,bmi,29.2
+241,No diabetes,pedigree,0.192
+241,No diabetes,age,21
+242,No diabetes,pregnancies,4
+242,No diabetes,glucose,91
+242,No diabetes,blood_pressure,70
+242,No diabetes,skin_thickness,32
+242,No diabetes,insulin,88
+242,No diabetes,bmi,33.1
+242,No diabetes,pedigree,0.446
+242,No diabetes,age,22
+243,Diabetes,pregnancies,3
+243,Diabetes,glucose,139
+243,Diabetes,blood_pressure,54
+243,Diabetes,skin_thickness,NA
+243,Diabetes,insulin,NA
+243,Diabetes,bmi,25.6
+243,Diabetes,pedigree,0.402
+243,Diabetes,age,22
+244,Diabetes,pregnancies,6
+244,Diabetes,glucose,119
+244,Diabetes,blood_pressure,50
+244,Diabetes,skin_thickness,22
+244,Diabetes,insulin,176
+244,Diabetes,bmi,27.1
+244,Diabetes,pedigree,1.318
+244,Diabetes,age,33
+245,No diabetes,pregnancies,2
+245,No diabetes,glucose,146
+245,No diabetes,blood_pressure,76
+245,No diabetes,skin_thickness,35
+245,No diabetes,insulin,194
+245,No diabetes,bmi,38.2
+245,No diabetes,pedigree,0.329
+245,No diabetes,age,29
+246,Diabetes,pregnancies,9
+246,Diabetes,glucose,184
+246,Diabetes,blood_pressure,85
+246,Diabetes,skin_thickness,15
+246,Diabetes,insulin,NA
+246,Diabetes,bmi,30
+246,Diabetes,pedigree,1.213
+246,Diabetes,age,49
+247,No diabetes,pregnancies,10
+247,No diabetes,glucose,122
+247,No diabetes,blood_pressure,68
+247,No diabetes,skin_thickness,NA
+247,No diabetes,insulin,NA
+247,No diabetes,bmi,31.2
+247,No diabetes,pedigree,0.258
+247,No diabetes,age,41
+248,No diabetes,pregnancies,0
+248,No diabetes,glucose,165
+248,No diabetes,blood_pressure,90
+248,No diabetes,skin_thickness,33
+248,No diabetes,insulin,680
+248,No diabetes,bmi,52.3
+248,No diabetes,pedigree,0.427
+248,No diabetes,age,23
+249,No diabetes,pregnancies,9
+249,No diabetes,glucose,124
+249,No diabetes,blood_pressure,70
+249,No diabetes,skin_thickness,33
+249,No diabetes,insulin,402
+249,No diabetes,bmi,35.4
+249,No diabetes,pedigree,0.282
+249,No diabetes,age,34
+250,No diabetes,pregnancies,1
+250,No diabetes,glucose,111
+250,No diabetes,blood_pressure,86
+250,No diabetes,skin_thickness,19
+250,No diabetes,insulin,NA
+250,No diabetes,bmi,30.1
+250,No diabetes,pedigree,0.143
+250,No diabetes,age,23
+251,No diabetes,pregnancies,9
+251,No diabetes,glucose,106
+251,No diabetes,blood_pressure,52
+251,No diabetes,skin_thickness,NA
+251,No diabetes,insulin,NA
+251,No diabetes,bmi,31.2
+251,No diabetes,pedigree,0.38
+251,No diabetes,age,42
+252,No diabetes,pregnancies,2
+252,No diabetes,glucose,129
+252,No diabetes,blood_pressure,84
+252,No diabetes,skin_thickness,NA
+252,No diabetes,insulin,NA
+252,No diabetes,bmi,28
+252,No diabetes,pedigree,0.284
+252,No diabetes,age,27
+253,No diabetes,pregnancies,2
+253,No diabetes,glucose,90
+253,No diabetes,blood_pressure,80
+253,No diabetes,skin_thickness,14
+253,No diabetes,insulin,55
+253,No diabetes,bmi,24.4
+253,No diabetes,pedigree,0.249
+253,No diabetes,age,24
+254,No diabetes,pregnancies,0
+254,No diabetes,glucose,86
+254,No diabetes,blood_pressure,68
+254,No diabetes,skin_thickness,32
+254,No diabetes,insulin,NA
+254,No diabetes,bmi,35.8
+254,No diabetes,pedigree,0.238
+254,No diabetes,age,25
+255,Diabetes,pregnancies,12
+255,Diabetes,glucose,92
+255,Diabetes,blood_pressure,62
+255,Diabetes,skin_thickness,7
+255,Diabetes,insulin,258
+255,Diabetes,bmi,27.6
+255,Diabetes,pedigree,0.926
+255,Diabetes,age,44
+256,Diabetes,pregnancies,1
+256,Diabetes,glucose,113
+256,Diabetes,blood_pressure,64
+256,Diabetes,skin_thickness,35
+256,Diabetes,insulin,NA
+256,Diabetes,bmi,33.6
+256,Diabetes,pedigree,0.543
+256,Diabetes,age,21
+257,No diabetes,pregnancies,3
+257,No diabetes,glucose,111
+257,No diabetes,blood_pressure,56
+257,No diabetes,skin_thickness,39
+257,No diabetes,insulin,NA
+257,No diabetes,bmi,30.1
+257,No diabetes,pedigree,0.557
+257,No diabetes,age,30
+258,No diabetes,pregnancies,2
+258,No diabetes,glucose,114
+258,No diabetes,blood_pressure,68
+258,No diabetes,skin_thickness,22
+258,No diabetes,insulin,NA
+258,No diabetes,bmi,28.7
+258,No diabetes,pedigree,0.092
+258,No diabetes,age,25
+259,No diabetes,pregnancies,1
+259,No diabetes,glucose,193
+259,No diabetes,blood_pressure,50
+259,No diabetes,skin_thickness,16
+259,No diabetes,insulin,375
+259,No diabetes,bmi,25.9
+259,No diabetes,pedigree,0.655
+259,No diabetes,age,24
+260,Diabetes,pregnancies,11
+260,Diabetes,glucose,155
+260,Diabetes,blood_pressure,76
+260,Diabetes,skin_thickness,28
+260,Diabetes,insulin,150
+260,Diabetes,bmi,33.3
+260,Diabetes,pedigree,1.353
+260,Diabetes,age,51
+261,No diabetes,pregnancies,3
+261,No diabetes,glucose,191
+261,No diabetes,blood_pressure,68
+261,No diabetes,skin_thickness,15
+261,No diabetes,insulin,130
+261,No diabetes,bmi,30.9
+261,No diabetes,pedigree,0.299
+261,No diabetes,age,34
+262,Diabetes,pregnancies,3
+262,Diabetes,glucose,141
+262,Diabetes,blood_pressure,NA
+262,Diabetes,skin_thickness,NA
+262,Diabetes,insulin,NA
+262,Diabetes,bmi,30
+262,Diabetes,pedigree,0.761
+262,Diabetes,age,27
+263,No diabetes,pregnancies,4
+263,No diabetes,glucose,95
+263,No diabetes,blood_pressure,70
+263,No diabetes,skin_thickness,32
+263,No diabetes,insulin,NA
+263,No diabetes,bmi,32.1
+263,No diabetes,pedigree,0.612
+263,No diabetes,age,24
+264,No diabetes,pregnancies,3
+264,No diabetes,glucose,142
+264,No diabetes,blood_pressure,80
+264,No diabetes,skin_thickness,15
+264,No diabetes,insulin,NA
+264,No diabetes,bmi,32.4
+264,No diabetes,pedigree,0.2
+264,No diabetes,age,63
+265,Diabetes,pregnancies,4
+265,Diabetes,glucose,123
+265,Diabetes,blood_pressure,62
+265,Diabetes,skin_thickness,NA
+265,Diabetes,insulin,NA
+265,Diabetes,bmi,32
+265,Diabetes,pedigree,0.226
+265,Diabetes,age,35
+266,No diabetes,pregnancies,5
+266,No diabetes,glucose,96
+266,No diabetes,blood_pressure,74
+266,No diabetes,skin_thickness,18
+266,No diabetes,insulin,67
+266,No diabetes,bmi,33.6
+266,No diabetes,pedigree,0.997
+266,No diabetes,age,43
+267,Diabetes,pregnancies,0
+267,Diabetes,glucose,138
+267,Diabetes,blood_pressure,NA
+267,Diabetes,skin_thickness,NA
+267,Diabetes,insulin,NA
+267,Diabetes,bmi,36.3
+267,Diabetes,pedigree,0.933
+267,Diabetes,age,25
+268,No diabetes,pregnancies,2
+268,No diabetes,glucose,128
+268,No diabetes,blood_pressure,64
+268,No diabetes,skin_thickness,42
+268,No diabetes,insulin,NA
+268,No diabetes,bmi,40
+268,No diabetes,pedigree,1.101
+268,No diabetes,age,24
+269,No diabetes,pregnancies,0
+269,No diabetes,glucose,102
+269,No diabetes,blood_pressure,52
+269,No diabetes,skin_thickness,NA
+269,No diabetes,insulin,NA
+269,No diabetes,bmi,25.1
+269,No diabetes,pedigree,0.078
+269,No diabetes,age,21
+270,Diabetes,pregnancies,2
+270,Diabetes,glucose,146
+270,Diabetes,blood_pressure,NA
+270,Diabetes,skin_thickness,NA
+270,Diabetes,insulin,NA
+270,Diabetes,bmi,27.5
+270,Diabetes,pedigree,0.24
+270,Diabetes,age,28
+271,Diabetes,pregnancies,10
+271,Diabetes,glucose,101
+271,Diabetes,blood_pressure,86
+271,Diabetes,skin_thickness,37
+271,Diabetes,insulin,NA
+271,Diabetes,bmi,45.6
+271,Diabetes,pedigree,1.136
+271,Diabetes,age,38
+272,No diabetes,pregnancies,2
+272,No diabetes,glucose,108
+272,No diabetes,blood_pressure,62
+272,No diabetes,skin_thickness,32
+272,No diabetes,insulin,56
+272,No diabetes,bmi,25.2
+272,No diabetes,pedigree,0.128
+272,No diabetes,age,21
+273,No diabetes,pregnancies,3
+273,No diabetes,glucose,122
+273,No diabetes,blood_pressure,78
+273,No diabetes,skin_thickness,NA
+273,No diabetes,insulin,NA
+273,No diabetes,bmi,23
+273,No diabetes,pedigree,0.254
+273,No diabetes,age,40
+274,No diabetes,pregnancies,1
+274,No diabetes,glucose,71
+274,No diabetes,blood_pressure,78
+274,No diabetes,skin_thickness,50
+274,No diabetes,insulin,45
+274,No diabetes,bmi,33.2
+274,No diabetes,pedigree,0.422
+274,No diabetes,age,21
+275,No diabetes,pregnancies,13
+275,No diabetes,glucose,106
+275,No diabetes,blood_pressure,70
+275,No diabetes,skin_thickness,NA
+275,No diabetes,insulin,NA
+275,No diabetes,bmi,34.2
+275,No diabetes,pedigree,0.251
+275,No diabetes,age,52
+276,No diabetes,pregnancies,2
+276,No diabetes,glucose,100
+276,No diabetes,blood_pressure,70
+276,No diabetes,skin_thickness,52
+276,No diabetes,insulin,57
+276,No diabetes,bmi,40.5
+276,No diabetes,pedigree,0.677
+276,No diabetes,age,25
+277,Diabetes,pregnancies,7
+277,Diabetes,glucose,106
+277,Diabetes,blood_pressure,60
+277,Diabetes,skin_thickness,24
+277,Diabetes,insulin,NA
+277,Diabetes,bmi,26.5
+277,Diabetes,pedigree,0.296
+277,Diabetes,age,29
+278,No diabetes,pregnancies,0
+278,No diabetes,glucose,104
+278,No diabetes,blood_pressure,64
+278,No diabetes,skin_thickness,23
+278,No diabetes,insulin,116
+278,No diabetes,bmi,27.8
+278,No diabetes,pedigree,0.454
+278,No diabetes,age,23
+279,No diabetes,pregnancies,5
+279,No diabetes,glucose,114
+279,No diabetes,blood_pressure,74
+279,No diabetes,skin_thickness,NA
+279,No diabetes,insulin,NA
+279,No diabetes,bmi,24.9
+279,No diabetes,pedigree,0.744
+279,No diabetes,age,57
+280,No diabetes,pregnancies,2
+280,No diabetes,glucose,108
+280,No diabetes,blood_pressure,62
+280,No diabetes,skin_thickness,10
+280,No diabetes,insulin,278
+280,No diabetes,bmi,25.3
+280,No diabetes,pedigree,0.881
+280,No diabetes,age,22
+281,Diabetes,pregnancies,0
+281,Diabetes,glucose,146
+281,Diabetes,blood_pressure,70
+281,Diabetes,skin_thickness,NA
+281,Diabetes,insulin,NA
+281,Diabetes,bmi,37.9
+281,Diabetes,pedigree,0.334
+281,Diabetes,age,28
+282,No diabetes,pregnancies,10
+282,No diabetes,glucose,129
+282,No diabetes,blood_pressure,76
+282,No diabetes,skin_thickness,28
+282,No diabetes,insulin,122
+282,No diabetes,bmi,35.9
+282,No diabetes,pedigree,0.28
+282,No diabetes,age,39
+283,No diabetes,pregnancies,7
+283,No diabetes,glucose,133
+283,No diabetes,blood_pressure,88
+283,No diabetes,skin_thickness,15
+283,No diabetes,insulin,155
+283,No diabetes,bmi,32.4
+283,No diabetes,pedigree,0.262
+283,No diabetes,age,37
+284,Diabetes,pregnancies,7
+284,Diabetes,glucose,161
+284,Diabetes,blood_pressure,86
+284,Diabetes,skin_thickness,NA
+284,Diabetes,insulin,NA
+284,Diabetes,bmi,30.4
+284,Diabetes,pedigree,0.165
+284,Diabetes,age,47
+285,Diabetes,pregnancies,2
+285,Diabetes,glucose,108
+285,Diabetes,blood_pressure,80
+285,Diabetes,skin_thickness,NA
+285,Diabetes,insulin,NA
+285,Diabetes,bmi,27
+285,Diabetes,pedigree,0.259
+285,Diabetes,age,52
+286,No diabetes,pregnancies,7
+286,No diabetes,glucose,136
+286,No diabetes,blood_pressure,74
+286,No diabetes,skin_thickness,26
+286,No diabetes,insulin,135
+286,No diabetes,bmi,26
+286,No diabetes,pedigree,0.647
+286,No diabetes,age,51
+287,No diabetes,pregnancies,5
+287,No diabetes,glucose,155
+287,No diabetes,blood_pressure,84
+287,No diabetes,skin_thickness,44
+287,No diabetes,insulin,545
+287,No diabetes,bmi,38.7
+287,No diabetes,pedigree,0.619
+287,No diabetes,age,34
+288,Diabetes,pregnancies,1
+288,Diabetes,glucose,119
+288,Diabetes,blood_pressure,86
+288,Diabetes,skin_thickness,39
+288,Diabetes,insulin,220
+288,Diabetes,bmi,45.6
+288,Diabetes,pedigree,0.808
+288,Diabetes,age,29
+289,No diabetes,pregnancies,4
+289,No diabetes,glucose,96
+289,No diabetes,blood_pressure,56
+289,No diabetes,skin_thickness,17
+289,No diabetes,insulin,49
+289,No diabetes,bmi,20.8
+289,No diabetes,pedigree,0.34
+289,No diabetes,age,26
+290,No diabetes,pregnancies,5
+290,No diabetes,glucose,108
+290,No diabetes,blood_pressure,72
+290,No diabetes,skin_thickness,43
+290,No diabetes,insulin,75
+290,No diabetes,bmi,36.1
+290,No diabetes,pedigree,0.263
+290,No diabetes,age,33
+291,No diabetes,pregnancies,0
+291,No diabetes,glucose,78
+291,No diabetes,blood_pressure,88
+291,No diabetes,skin_thickness,29
+291,No diabetes,insulin,40
+291,No diabetes,bmi,36.9
+291,No diabetes,pedigree,0.434
+291,No diabetes,age,21
+292,Diabetes,pregnancies,0
+292,Diabetes,glucose,107
+292,Diabetes,blood_pressure,62
+292,Diabetes,skin_thickness,30
+292,Diabetes,insulin,74
+292,Diabetes,bmi,36.6
+292,Diabetes,pedigree,0.757
+292,Diabetes,age,25
+293,Diabetes,pregnancies,2
+293,Diabetes,glucose,128
+293,Diabetes,blood_pressure,78
+293,Diabetes,skin_thickness,37
+293,Diabetes,insulin,182
+293,Diabetes,bmi,43.3
+293,Diabetes,pedigree,1.224
+293,Diabetes,age,31
+294,Diabetes,pregnancies,1
+294,Diabetes,glucose,128
+294,Diabetes,blood_pressure,48
+294,Diabetes,skin_thickness,45
+294,Diabetes,insulin,194
+294,Diabetes,bmi,40.5
+294,Diabetes,pedigree,0.613
+294,Diabetes,age,24
+295,No diabetes,pregnancies,0
+295,No diabetes,glucose,161
+295,No diabetes,blood_pressure,50
+295,No diabetes,skin_thickness,NA
+295,No diabetes,insulin,NA
+295,No diabetes,bmi,21.9
+295,No diabetes,pedigree,0.254
+295,No diabetes,age,65
+296,No diabetes,pregnancies,6
+296,No diabetes,glucose,151
+296,No diabetes,blood_pressure,62
+296,No diabetes,skin_thickness,31
+296,No diabetes,insulin,120
+296,No diabetes,bmi,35.5
+296,No diabetes,pedigree,0.692
+296,No diabetes,age,28
+297,Diabetes,pregnancies,2
+297,Diabetes,glucose,146
+297,Diabetes,blood_pressure,70
+297,Diabetes,skin_thickness,38
+297,Diabetes,insulin,360
+297,Diabetes,bmi,28
+297,Diabetes,pedigree,0.337
+297,Diabetes,age,29
+298,No diabetes,pregnancies,0
+298,No diabetes,glucose,126
+298,No diabetes,blood_pressure,84
+298,No diabetes,skin_thickness,29
+298,No diabetes,insulin,215
+298,No diabetes,bmi,30.7
+298,No diabetes,pedigree,0.52
+298,No diabetes,age,24
+299,Diabetes,pregnancies,14
+299,Diabetes,glucose,100
+299,Diabetes,blood_pressure,78
+299,Diabetes,skin_thickness,25
+299,Diabetes,insulin,184
+299,Diabetes,bmi,36.6
+299,Diabetes,pedigree,0.412
+299,Diabetes,age,46
+300,No diabetes,pregnancies,8
+300,No diabetes,glucose,112
+300,No diabetes,blood_pressure,72
+300,No diabetes,skin_thickness,NA
+300,No diabetes,insulin,NA
+300,No diabetes,bmi,23.6
+300,No diabetes,pedigree,0.84
+300,No diabetes,age,58
+301,Diabetes,pregnancies,0
+301,Diabetes,glucose,167
+301,Diabetes,blood_pressure,NA
+301,Diabetes,skin_thickness,NA
+301,Diabetes,insulin,NA
+301,Diabetes,bmi,32.3
+301,Diabetes,pedigree,0.839
+301,Diabetes,age,30
+302,Diabetes,pregnancies,2
+302,Diabetes,glucose,144
+302,Diabetes,blood_pressure,58
+302,Diabetes,skin_thickness,33
+302,Diabetes,insulin,135
+302,Diabetes,bmi,31.6
+302,Diabetes,pedigree,0.422
+302,Diabetes,age,25
+303,No diabetes,pregnancies,5
+303,No diabetes,glucose,77
+303,No diabetes,blood_pressure,82
+303,No diabetes,skin_thickness,41
+303,No diabetes,insulin,42
+303,No diabetes,bmi,35.8
+303,No diabetes,pedigree,0.156
+303,No diabetes,age,35
+304,Diabetes,pregnancies,5
+304,Diabetes,glucose,115
+304,Diabetes,blood_pressure,98
+304,Diabetes,skin_thickness,NA
+304,Diabetes,insulin,NA
+304,Diabetes,bmi,52.9
+304,Diabetes,pedigree,0.209
+304,Diabetes,age,28
+305,No diabetes,pregnancies,3
+305,No diabetes,glucose,150
+305,No diabetes,blood_pressure,76
+305,No diabetes,skin_thickness,NA
+305,No diabetes,insulin,NA
+305,No diabetes,bmi,21
+305,No diabetes,pedigree,0.207
+305,No diabetes,age,37
+306,No diabetes,pregnancies,2
+306,No diabetes,glucose,120
+306,No diabetes,blood_pressure,76
+306,No diabetes,skin_thickness,37
+306,No diabetes,insulin,105
+306,No diabetes,bmi,39.7
+306,No diabetes,pedigree,0.215
+306,No diabetes,age,29
+307,Diabetes,pregnancies,10
+307,Diabetes,glucose,161
+307,Diabetes,blood_pressure,68
+307,Diabetes,skin_thickness,23
+307,Diabetes,insulin,132
+307,Diabetes,bmi,25.5
+307,Diabetes,pedigree,0.326
+307,Diabetes,age,47
+308,No diabetes,pregnancies,0
+308,No diabetes,glucose,137
+308,No diabetes,blood_pressure,68
+308,No diabetes,skin_thickness,14
+308,No diabetes,insulin,148
+308,No diabetes,bmi,24.8
+308,No diabetes,pedigree,0.143
+308,No diabetes,age,21
+309,Diabetes,pregnancies,0
+309,Diabetes,glucose,128
+309,Diabetes,blood_pressure,68
+309,Diabetes,skin_thickness,19
+309,Diabetes,insulin,180
+309,Diabetes,bmi,30.5
+309,Diabetes,pedigree,1.391
+309,Diabetes,age,25
+310,Diabetes,pregnancies,2
+310,Diabetes,glucose,124
+310,Diabetes,blood_pressure,68
+310,Diabetes,skin_thickness,28
+310,Diabetes,insulin,205
+310,Diabetes,bmi,32.9
+310,Diabetes,pedigree,0.875
+310,Diabetes,age,30
+311,No diabetes,pregnancies,6
+311,No diabetes,glucose,80
+311,No diabetes,blood_pressure,66
+311,No diabetes,skin_thickness,30
+311,No diabetes,insulin,NA
+311,No diabetes,bmi,26.2
+311,No diabetes,pedigree,0.313
+311,No diabetes,age,41
+312,No diabetes,pregnancies,0
+312,No diabetes,glucose,106
+312,No diabetes,blood_pressure,70
+312,No diabetes,skin_thickness,37
+312,No diabetes,insulin,148
+312,No diabetes,bmi,39.4
+312,No diabetes,pedigree,0.605
+312,No diabetes,age,22
+313,Diabetes,pregnancies,2
+313,Diabetes,glucose,155
+313,Diabetes,blood_pressure,74
+313,Diabetes,skin_thickness,17
+313,Diabetes,insulin,96
+313,Diabetes,bmi,26.6
+313,Diabetes,pedigree,0.433
+313,Diabetes,age,27
+314,No diabetes,pregnancies,3
+314,No diabetes,glucose,113
+314,No diabetes,blood_pressure,50
+314,No diabetes,skin_thickness,10
+314,No diabetes,insulin,85
+314,No diabetes,bmi,29.5
+314,No diabetes,pedigree,0.626
+314,No diabetes,age,25
+315,Diabetes,pregnancies,7
+315,Diabetes,glucose,109
+315,Diabetes,blood_pressure,80
+315,Diabetes,skin_thickness,31
+315,Diabetes,insulin,NA
+315,Diabetes,bmi,35.9
+315,Diabetes,pedigree,1.127
+315,Diabetes,age,43
+316,No diabetes,pregnancies,2
+316,No diabetes,glucose,112
+316,No diabetes,blood_pressure,68
+316,No diabetes,skin_thickness,22
+316,No diabetes,insulin,94
+316,No diabetes,bmi,34.1
+316,No diabetes,pedigree,0.315
+316,No diabetes,age,26
+317,No diabetes,pregnancies,3
+317,No diabetes,glucose,99
+317,No diabetes,blood_pressure,80
+317,No diabetes,skin_thickness,11
+317,No diabetes,insulin,64
+317,No diabetes,bmi,19.3
+317,No diabetes,pedigree,0.284
+317,No diabetes,age,30
+318,Diabetes,pregnancies,3
+318,Diabetes,glucose,182
+318,Diabetes,blood_pressure,74
+318,Diabetes,skin_thickness,NA
+318,Diabetes,insulin,NA
+318,Diabetes,bmi,30.5
+318,Diabetes,pedigree,0.345
+318,Diabetes,age,29
+319,No diabetes,pregnancies,3
+319,No diabetes,glucose,115
+319,No diabetes,blood_pressure,66
+319,No diabetes,skin_thickness,39
+319,No diabetes,insulin,140
+319,No diabetes,bmi,38.1
+319,No diabetes,pedigree,0.15
+319,No diabetes,age,28
+320,Diabetes,pregnancies,6
+320,Diabetes,glucose,194
+320,Diabetes,blood_pressure,78
+320,Diabetes,skin_thickness,NA
+320,Diabetes,insulin,NA
+320,Diabetes,bmi,23.5
+320,Diabetes,pedigree,0.129
+320,Diabetes,age,59
+321,No diabetes,pregnancies,4
+321,No diabetes,glucose,129
+321,No diabetes,blood_pressure,60
+321,No diabetes,skin_thickness,12
+321,No diabetes,insulin,231
+321,No diabetes,bmi,27.5
+321,No diabetes,pedigree,0.527
+321,No diabetes,age,31
+322,Diabetes,pregnancies,3
+322,Diabetes,glucose,112
+322,Diabetes,blood_pressure,74
+322,Diabetes,skin_thickness,30
+322,Diabetes,insulin,NA
+322,Diabetes,bmi,31.6
+322,Diabetes,pedigree,0.197
+322,Diabetes,age,25
+323,Diabetes,pregnancies,0
+323,Diabetes,glucose,124
+323,Diabetes,blood_pressure,70
+323,Diabetes,skin_thickness,20
+323,Diabetes,insulin,NA
+323,Diabetes,bmi,27.4
+323,Diabetes,pedigree,0.254
+323,Diabetes,age,36
+324,Diabetes,pregnancies,13
+324,Diabetes,glucose,152
+324,Diabetes,blood_pressure,90
+324,Diabetes,skin_thickness,33
+324,Diabetes,insulin,29
+324,Diabetes,bmi,26.8
+324,Diabetes,pedigree,0.731
+324,Diabetes,age,43
+325,No diabetes,pregnancies,2
+325,No diabetes,glucose,112
+325,No diabetes,blood_pressure,75
+325,No diabetes,skin_thickness,32
+325,No diabetes,insulin,NA
+325,No diabetes,bmi,35.7
+325,No diabetes,pedigree,0.148
+325,No diabetes,age,21
+326,No diabetes,pregnancies,1
+326,No diabetes,glucose,157
+326,No diabetes,blood_pressure,72
+326,No diabetes,skin_thickness,21
+326,No diabetes,insulin,168
+326,No diabetes,bmi,25.6
+326,No diabetes,pedigree,0.123
+326,No diabetes,age,24
+327,Diabetes,pregnancies,1
+327,Diabetes,glucose,122
+327,Diabetes,blood_pressure,64
+327,Diabetes,skin_thickness,32
+327,Diabetes,insulin,156
+327,Diabetes,bmi,35.1
+327,Diabetes,pedigree,0.692
+327,Diabetes,age,30
+328,No diabetes,pregnancies,10
+328,No diabetes,glucose,179
+328,No diabetes,blood_pressure,70
+328,No diabetes,skin_thickness,NA
+328,No diabetes,insulin,NA
+328,No diabetes,bmi,35.1
+328,No diabetes,pedigree,0.2
+328,No diabetes,age,37
+329,Diabetes,pregnancies,2
+329,Diabetes,glucose,102
+329,Diabetes,blood_pressure,86
+329,Diabetes,skin_thickness,36
+329,Diabetes,insulin,120
+329,Diabetes,bmi,45.5
+329,Diabetes,pedigree,0.127
+329,Diabetes,age,23
+330,No diabetes,pregnancies,6
+330,No diabetes,glucose,105
+330,No diabetes,blood_pressure,70
+330,No diabetes,skin_thickness,32
+330,No diabetes,insulin,68
+330,No diabetes,bmi,30.8
+330,No diabetes,pedigree,0.122
+330,No diabetes,age,37
+331,No diabetes,pregnancies,8
+331,No diabetes,glucose,118
+331,No diabetes,blood_pressure,72
+331,No diabetes,skin_thickness,19
+331,No diabetes,insulin,NA
+331,No diabetes,bmi,23.1
+331,No diabetes,pedigree,1.476
+331,No diabetes,age,46
+332,No diabetes,pregnancies,2
+332,No diabetes,glucose,87
+332,No diabetes,blood_pressure,58
+332,No diabetes,skin_thickness,16
+332,No diabetes,insulin,52
+332,No diabetes,bmi,32.7
+332,No diabetes,pedigree,0.166
+332,No diabetes,age,25
+333,Diabetes,pregnancies,1
+333,Diabetes,glucose,180
+333,Diabetes,blood_pressure,NA
+333,Diabetes,skin_thickness,NA
+333,Diabetes,insulin,NA
+333,Diabetes,bmi,43.3
+333,Diabetes,pedigree,0.282
+333,Diabetes,age,41
+334,No diabetes,pregnancies,12
+334,No diabetes,glucose,106
+334,No diabetes,blood_pressure,80
+334,No diabetes,skin_thickness,NA
+334,No diabetes,insulin,NA
+334,No diabetes,bmi,23.6
+334,No diabetes,pedigree,0.137
+334,No diabetes,age,44
+335,No diabetes,pregnancies,1
+335,No diabetes,glucose,95
+335,No diabetes,blood_pressure,60
+335,No diabetes,skin_thickness,18
+335,No diabetes,insulin,58
+335,No diabetes,bmi,23.9
+335,No diabetes,pedigree,0.26
+335,No diabetes,age,22
+336,No diabetes,pregnancies,0
+336,No diabetes,glucose,165
+336,No diabetes,blood_pressure,76
+336,No diabetes,skin_thickness,43
+336,No diabetes,insulin,255
+336,No diabetes,bmi,47.9
+336,No diabetes,pedigree,0.259
+336,No diabetes,age,26
+337,No diabetes,pregnancies,0
+337,No diabetes,glucose,117
+337,No diabetes,blood_pressure,NA
+337,No diabetes,skin_thickness,NA
+337,No diabetes,insulin,NA
+337,No diabetes,bmi,33.8
+337,No diabetes,pedigree,0.932
+337,No diabetes,age,44
+338,Diabetes,pregnancies,5
+338,Diabetes,glucose,115
+338,Diabetes,blood_pressure,76
+338,Diabetes,skin_thickness,NA
+338,Diabetes,insulin,NA
+338,Diabetes,bmi,31.2
+338,Diabetes,pedigree,0.343
+338,Diabetes,age,44
+339,Diabetes,pregnancies,9
+339,Diabetes,glucose,152
+339,Diabetes,blood_pressure,78
+339,Diabetes,skin_thickness,34
+339,Diabetes,insulin,171
+339,Diabetes,bmi,34.2
+339,Diabetes,pedigree,0.893
+339,Diabetes,age,33
+340,Diabetes,pregnancies,7
+340,Diabetes,glucose,178
+340,Diabetes,blood_pressure,84
+340,Diabetes,skin_thickness,NA
+340,Diabetes,insulin,NA
+340,Diabetes,bmi,39.9
+340,Diabetes,pedigree,0.331
+340,Diabetes,age,41
+341,No diabetes,pregnancies,1
+341,No diabetes,glucose,130
+341,No diabetes,blood_pressure,70
+341,No diabetes,skin_thickness,13
+341,No diabetes,insulin,105
+341,No diabetes,bmi,25.9
+341,No diabetes,pedigree,0.472
+341,No diabetes,age,22
+342,No diabetes,pregnancies,1
+342,No diabetes,glucose,95
+342,No diabetes,blood_pressure,74
+342,No diabetes,skin_thickness,21
+342,No diabetes,insulin,73
+342,No diabetes,bmi,25.9
+342,No diabetes,pedigree,0.673
+342,No diabetes,age,36
+343,No diabetes,pregnancies,1
+343,No diabetes,glucose,NA
+343,No diabetes,blood_pressure,68
+343,No diabetes,skin_thickness,35
+343,No diabetes,insulin,NA
+343,No diabetes,bmi,32
+343,No diabetes,pedigree,0.389
+343,No diabetes,age,22
+344,No diabetes,pregnancies,5
+344,No diabetes,glucose,122
+344,No diabetes,blood_pressure,86
+344,No diabetes,skin_thickness,NA
+344,No diabetes,insulin,NA
+344,No diabetes,bmi,34.7
+344,No diabetes,pedigree,0.29
+344,No diabetes,age,33
+345,No diabetes,pregnancies,8
+345,No diabetes,glucose,95
+345,No diabetes,blood_pressure,72
+345,No diabetes,skin_thickness,NA
+345,No diabetes,insulin,NA
+345,No diabetes,bmi,36.8
+345,No diabetes,pedigree,0.485
+345,No diabetes,age,57
+346,No diabetes,pregnancies,8
+346,No diabetes,glucose,126
+346,No diabetes,blood_pressure,88
+346,No diabetes,skin_thickness,36
+346,No diabetes,insulin,108
+346,No diabetes,bmi,38.5
+346,No diabetes,pedigree,0.349
+346,No diabetes,age,49
+347,No diabetes,pregnancies,1
+347,No diabetes,glucose,139
+347,No diabetes,blood_pressure,46
+347,No diabetes,skin_thickness,19
+347,No diabetes,insulin,83
+347,No diabetes,bmi,28.7
+347,No diabetes,pedigree,0.654
+347,No diabetes,age,22
+348,No diabetes,pregnancies,3
+348,No diabetes,glucose,116
+348,No diabetes,blood_pressure,NA
+348,No diabetes,skin_thickness,NA
+348,No diabetes,insulin,NA
+348,No diabetes,bmi,23.5
+348,No diabetes,pedigree,0.187
+348,No diabetes,age,23
+349,No diabetes,pregnancies,3
+349,No diabetes,glucose,99
+349,No diabetes,blood_pressure,62
+349,No diabetes,skin_thickness,19
+349,No diabetes,insulin,74
+349,No diabetes,bmi,21.8
+349,No diabetes,pedigree,0.279
+349,No diabetes,age,26
+350,Diabetes,pregnancies,5
+350,Diabetes,glucose,NA
+350,Diabetes,blood_pressure,80
+350,Diabetes,skin_thickness,32
+350,Diabetes,insulin,NA
+350,Diabetes,bmi,41
+350,Diabetes,pedigree,0.346
+350,Diabetes,age,37
+351,No diabetes,pregnancies,4
+351,No diabetes,glucose,92
+351,No diabetes,blood_pressure,80
+351,No diabetes,skin_thickness,NA
+351,No diabetes,insulin,NA
+351,No diabetes,bmi,42.2
+351,No diabetes,pedigree,0.237
+351,No diabetes,age,29
+352,No diabetes,pregnancies,4
+352,No diabetes,glucose,137
+352,No diabetes,blood_pressure,84
+352,No diabetes,skin_thickness,NA
+352,No diabetes,insulin,NA
+352,No diabetes,bmi,31.2
+352,No diabetes,pedigree,0.252
+352,No diabetes,age,30
+353,No diabetes,pregnancies,3
+353,No diabetes,glucose,61
+353,No diabetes,blood_pressure,82
+353,No diabetes,skin_thickness,28
+353,No diabetes,insulin,NA
+353,No diabetes,bmi,34.4
+353,No diabetes,pedigree,0.243
+353,No diabetes,age,46
+354,No diabetes,pregnancies,1
+354,No diabetes,glucose,90
+354,No diabetes,blood_pressure,62
+354,No diabetes,skin_thickness,12
+354,No diabetes,insulin,43
+354,No diabetes,bmi,27.2
+354,No diabetes,pedigree,0.58
+354,No diabetes,age,24
+355,No diabetes,pregnancies,3
+355,No diabetes,glucose,90
+355,No diabetes,blood_pressure,78
+355,No diabetes,skin_thickness,NA
+355,No diabetes,insulin,NA
+355,No diabetes,bmi,42.7
+355,No diabetes,pedigree,0.559
+355,No diabetes,age,21
+356,Diabetes,pregnancies,9
+356,Diabetes,glucose,165
+356,Diabetes,blood_pressure,88
+356,Diabetes,skin_thickness,NA
+356,Diabetes,insulin,NA
+356,Diabetes,bmi,30.4
+356,Diabetes,pedigree,0.302
+356,Diabetes,age,49
+357,Diabetes,pregnancies,1
+357,Diabetes,glucose,125
+357,Diabetes,blood_pressure,50
+357,Diabetes,skin_thickness,40
+357,Diabetes,insulin,167
+357,Diabetes,bmi,33.3
+357,Diabetes,pedigree,0.962
+357,Diabetes,age,28
+358,Diabetes,pregnancies,13
+358,Diabetes,glucose,129
+358,Diabetes,blood_pressure,NA
+358,Diabetes,skin_thickness,30
+358,Diabetes,insulin,NA
+358,Diabetes,bmi,39.9
+358,Diabetes,pedigree,0.569
+358,Diabetes,age,44
+359,No diabetes,pregnancies,12
+359,No diabetes,glucose,88
+359,No diabetes,blood_pressure,74
+359,No diabetes,skin_thickness,40
+359,No diabetes,insulin,54
+359,No diabetes,bmi,35.3
+359,No diabetes,pedigree,0.378
+359,No diabetes,age,48
+360,Diabetes,pregnancies,1
+360,Diabetes,glucose,196
+360,Diabetes,blood_pressure,76
+360,Diabetes,skin_thickness,36
+360,Diabetes,insulin,249
+360,Diabetes,bmi,36.5
+360,Diabetes,pedigree,0.875
+360,Diabetes,age,29
+361,Diabetes,pregnancies,5
+361,Diabetes,glucose,189
+361,Diabetes,blood_pressure,64
+361,Diabetes,skin_thickness,33
+361,Diabetes,insulin,325
+361,Diabetes,bmi,31.2
+361,Diabetes,pedigree,0.583
+361,Diabetes,age,29
+362,No diabetes,pregnancies,5
+362,No diabetes,glucose,158
+362,No diabetes,blood_pressure,70
+362,No diabetes,skin_thickness,NA
+362,No diabetes,insulin,NA
+362,No diabetes,bmi,29.8
+362,No diabetes,pedigree,0.207
+362,No diabetes,age,63
+363,No diabetes,pregnancies,5
+363,No diabetes,glucose,103
+363,No diabetes,blood_pressure,108
+363,No diabetes,skin_thickness,37
+363,No diabetes,insulin,NA
+363,No diabetes,bmi,39.2
+363,No diabetes,pedigree,0.305
+363,No diabetes,age,65
+364,Diabetes,pregnancies,4
+364,Diabetes,glucose,146
+364,Diabetes,blood_pressure,78
+364,Diabetes,skin_thickness,NA
+364,Diabetes,insulin,NA
+364,Diabetes,bmi,38.5
+364,Diabetes,pedigree,0.52
+364,Diabetes,age,67
+365,No diabetes,pregnancies,4
+365,No diabetes,glucose,147
+365,No diabetes,blood_pressure,74
+365,No diabetes,skin_thickness,25
+365,No diabetes,insulin,293
+365,No diabetes,bmi,34.9
+365,No diabetes,pedigree,0.385
+365,No diabetes,age,30
+366,No diabetes,pregnancies,5
+366,No diabetes,glucose,99
+366,No diabetes,blood_pressure,54
+366,No diabetes,skin_thickness,28
+366,No diabetes,insulin,83
+366,No diabetes,bmi,34
+366,No diabetes,pedigree,0.499
+366,No diabetes,age,30
+367,Diabetes,pregnancies,6
+367,Diabetes,glucose,124
+367,Diabetes,blood_pressure,72
+367,Diabetes,skin_thickness,NA
+367,Diabetes,insulin,NA
+367,Diabetes,bmi,27.6
+367,Diabetes,pedigree,0.368
+367,Diabetes,age,29
+368,No diabetes,pregnancies,0
+368,No diabetes,glucose,101
+368,No diabetes,blood_pressure,64
+368,No diabetes,skin_thickness,17
+368,No diabetes,insulin,NA
+368,No diabetes,bmi,21
+368,No diabetes,pedigree,0.252
+368,No diabetes,age,21
+369,No diabetes,pregnancies,3
+369,No diabetes,glucose,81
+369,No diabetes,blood_pressure,86
+369,No diabetes,skin_thickness,16
+369,No diabetes,insulin,66
+369,No diabetes,bmi,27.5
+369,No diabetes,pedigree,0.306
+369,No diabetes,age,22
+370,Diabetes,pregnancies,1
+370,Diabetes,glucose,133
+370,Diabetes,blood_pressure,102
+370,Diabetes,skin_thickness,28
+370,Diabetes,insulin,140
+370,Diabetes,bmi,32.8
+370,Diabetes,pedigree,0.234
+370,Diabetes,age,45
+371,Diabetes,pregnancies,3
+371,Diabetes,glucose,173
+371,Diabetes,blood_pressure,82
+371,Diabetes,skin_thickness,48
+371,Diabetes,insulin,465
+371,Diabetes,bmi,38.4
+371,Diabetes,pedigree,2.137
+371,Diabetes,age,25
+372,No diabetes,pregnancies,0
+372,No diabetes,glucose,118
+372,No diabetes,blood_pressure,64
+372,No diabetes,skin_thickness,23
+372,No diabetes,insulin,89
+372,No diabetes,bmi,NA
+372,No diabetes,pedigree,1.731
+372,No diabetes,age,21
+373,No diabetes,pregnancies,0
+373,No diabetes,glucose,84
+373,No diabetes,blood_pressure,64
+373,No diabetes,skin_thickness,22
+373,No diabetes,insulin,66
+373,No diabetes,bmi,35.8
+373,No diabetes,pedigree,0.545
+373,No diabetes,age,21
+374,No diabetes,pregnancies,2
+374,No diabetes,glucose,105
+374,No diabetes,blood_pressure,58
+374,No diabetes,skin_thickness,40
+374,No diabetes,insulin,94
+374,No diabetes,bmi,34.9
+374,No diabetes,pedigree,0.225
+374,No diabetes,age,25
+375,No diabetes,pregnancies,2
+375,No diabetes,glucose,122
+375,No diabetes,blood_pressure,52
+375,No diabetes,skin_thickness,43
+375,No diabetes,insulin,158
+375,No diabetes,bmi,36.2
+375,No diabetes,pedigree,0.816
+375,No diabetes,age,28
+376,Diabetes,pregnancies,12
+376,Diabetes,glucose,140
+376,Diabetes,blood_pressure,82
+376,Diabetes,skin_thickness,43
+376,Diabetes,insulin,325
+376,Diabetes,bmi,39.2
+376,Diabetes,pedigree,0.528
+376,Diabetes,age,58
+377,No diabetes,pregnancies,0
+377,No diabetes,glucose,98
+377,No diabetes,blood_pressure,82
+377,No diabetes,skin_thickness,15
+377,No diabetes,insulin,84
+377,No diabetes,bmi,25.2
+377,No diabetes,pedigree,0.299
+377,No diabetes,age,22
+378,No diabetes,pregnancies,1
+378,No diabetes,glucose,87
+378,No diabetes,blood_pressure,60
+378,No diabetes,skin_thickness,37
+378,No diabetes,insulin,75
+378,No diabetes,bmi,37.2
+378,No diabetes,pedigree,0.509
+378,No diabetes,age,22
+379,Diabetes,pregnancies,4
+379,Diabetes,glucose,156
+379,Diabetes,blood_pressure,75
+379,Diabetes,skin_thickness,NA
+379,Diabetes,insulin,NA
+379,Diabetes,bmi,48.3
+379,Diabetes,pedigree,0.238
+379,Diabetes,age,32
+380,No diabetes,pregnancies,0
+380,No diabetes,glucose,93
+380,No diabetes,blood_pressure,100
+380,No diabetes,skin_thickness,39
+380,No diabetes,insulin,72
+380,No diabetes,bmi,43.4
+380,No diabetes,pedigree,1.021
+380,No diabetes,age,35
+381,No diabetes,pregnancies,1
+381,No diabetes,glucose,107
+381,No diabetes,blood_pressure,72
+381,No diabetes,skin_thickness,30
+381,No diabetes,insulin,82
+381,No diabetes,bmi,30.8
+381,No diabetes,pedigree,0.821
+381,No diabetes,age,24
+382,No diabetes,pregnancies,0
+382,No diabetes,glucose,105
+382,No diabetes,blood_pressure,68
+382,No diabetes,skin_thickness,22
+382,No diabetes,insulin,NA
+382,No diabetes,bmi,20
+382,No diabetes,pedigree,0.236
+382,No diabetes,age,22
+383,No diabetes,pregnancies,1
+383,No diabetes,glucose,109
+383,No diabetes,blood_pressure,60
+383,No diabetes,skin_thickness,8
+383,No diabetes,insulin,182
+383,No diabetes,bmi,25.4
+383,No diabetes,pedigree,0.947
+383,No diabetes,age,21
+384,No diabetes,pregnancies,1
+384,No diabetes,glucose,90
+384,No diabetes,blood_pressure,62
+384,No diabetes,skin_thickness,18
+384,No diabetes,insulin,59
+384,No diabetes,bmi,25.1
+384,No diabetes,pedigree,1.268
+384,No diabetes,age,25
+385,No diabetes,pregnancies,1
+385,No diabetes,glucose,125
+385,No diabetes,blood_pressure,70
+385,No diabetes,skin_thickness,24
+385,No diabetes,insulin,110
+385,No diabetes,bmi,24.3
+385,No diabetes,pedigree,0.221
+385,No diabetes,age,25
+386,No diabetes,pregnancies,1
+386,No diabetes,glucose,119
+386,No diabetes,blood_pressure,54
+386,No diabetes,skin_thickness,13
+386,No diabetes,insulin,50
+386,No diabetes,bmi,22.3
+386,No diabetes,pedigree,0.205
+386,No diabetes,age,24
+387,Diabetes,pregnancies,5
+387,Diabetes,glucose,116
+387,Diabetes,blood_pressure,74
+387,Diabetes,skin_thickness,29
+387,Diabetes,insulin,NA
+387,Diabetes,bmi,32.3
+387,Diabetes,pedigree,0.66
+387,Diabetes,age,35
+388,Diabetes,pregnancies,8
+388,Diabetes,glucose,105
+388,Diabetes,blood_pressure,100
+388,Diabetes,skin_thickness,36
+388,Diabetes,insulin,NA
+388,Diabetes,bmi,43.3
+388,Diabetes,pedigree,0.239
+388,Diabetes,age,45
+389,Diabetes,pregnancies,5
+389,Diabetes,glucose,144
+389,Diabetes,blood_pressure,82
+389,Diabetes,skin_thickness,26
+389,Diabetes,insulin,285
+389,Diabetes,bmi,32
+389,Diabetes,pedigree,0.452
+389,Diabetes,age,58
+390,No diabetes,pregnancies,3
+390,No diabetes,glucose,100
+390,No diabetes,blood_pressure,68
+390,No diabetes,skin_thickness,23
+390,No diabetes,insulin,81
+390,No diabetes,bmi,31.6
+390,No diabetes,pedigree,0.949
+390,No diabetes,age,28
+391,No diabetes,pregnancies,1
+391,No diabetes,glucose,100
+391,No diabetes,blood_pressure,66
+391,No diabetes,skin_thickness,29
+391,No diabetes,insulin,196
+391,No diabetes,bmi,32
+391,No diabetes,pedigree,0.444
+391,No diabetes,age,42
+392,Diabetes,pregnancies,5
+392,Diabetes,glucose,166
+392,Diabetes,blood_pressure,76
+392,Diabetes,skin_thickness,NA
+392,Diabetes,insulin,NA
+392,Diabetes,bmi,45.7
+392,Diabetes,pedigree,0.34
+392,Diabetes,age,27
+393,No diabetes,pregnancies,1
+393,No diabetes,glucose,131
+393,No diabetes,blood_pressure,64
+393,No diabetes,skin_thickness,14
+393,No diabetes,insulin,415
+393,No diabetes,bmi,23.7
+393,No diabetes,pedigree,0.389
+393,No diabetes,age,21
+394,No diabetes,pregnancies,4
+394,No diabetes,glucose,116
+394,No diabetes,blood_pressure,72
+394,No diabetes,skin_thickness,12
+394,No diabetes,insulin,87
+394,No diabetes,bmi,22.1
+394,No diabetes,pedigree,0.463
+394,No diabetes,age,37
+395,Diabetes,pregnancies,4
+395,Diabetes,glucose,158
+395,Diabetes,blood_pressure,78
+395,Diabetes,skin_thickness,NA
+395,Diabetes,insulin,NA
+395,Diabetes,bmi,32.9
+395,Diabetes,pedigree,0.803
+395,Diabetes,age,31
+396,No diabetes,pregnancies,2
+396,No diabetes,glucose,127
+396,No diabetes,blood_pressure,58
+396,No diabetes,skin_thickness,24
+396,No diabetes,insulin,275
+396,No diabetes,bmi,27.7
+396,No diabetes,pedigree,1.6
+396,No diabetes,age,25
+397,No diabetes,pregnancies,3
+397,No diabetes,glucose,96
+397,No diabetes,blood_pressure,56
+397,No diabetes,skin_thickness,34
+397,No diabetes,insulin,115
+397,No diabetes,bmi,24.7
+397,No diabetes,pedigree,0.944
+397,No diabetes,age,39
+398,Diabetes,pregnancies,0
+398,Diabetes,glucose,131
+398,Diabetes,blood_pressure,66
+398,Diabetes,skin_thickness,40
+398,Diabetes,insulin,NA
+398,Diabetes,bmi,34.3
+398,Diabetes,pedigree,0.196
+398,Diabetes,age,22
+399,No diabetes,pregnancies,3
+399,No diabetes,glucose,82
+399,No diabetes,blood_pressure,70
+399,No diabetes,skin_thickness,NA
+399,No diabetes,insulin,NA
+399,No diabetes,bmi,21.1
+399,No diabetes,pedigree,0.389
+399,No diabetes,age,25
+400,Diabetes,pregnancies,3
+400,Diabetes,glucose,193
+400,Diabetes,blood_pressure,70
+400,Diabetes,skin_thickness,31
+400,Diabetes,insulin,NA
+400,Diabetes,bmi,34.9
+400,Diabetes,pedigree,0.241
+400,Diabetes,age,25
+401,Diabetes,pregnancies,4
+401,Diabetes,glucose,95
+401,Diabetes,blood_pressure,64
+401,Diabetes,skin_thickness,NA
+401,Diabetes,insulin,NA
+401,Diabetes,bmi,32
+401,Diabetes,pedigree,0.161
+401,Diabetes,age,31
+402,No diabetes,pregnancies,6
+402,No diabetes,glucose,137
+402,No diabetes,blood_pressure,61
+402,No diabetes,skin_thickness,NA
+402,No diabetes,insulin,NA
+402,No diabetes,bmi,24.2
+402,No diabetes,pedigree,0.151
+402,No diabetes,age,55
+403,Diabetes,pregnancies,5
+403,Diabetes,glucose,136
+403,Diabetes,blood_pressure,84
+403,Diabetes,skin_thickness,41
+403,Diabetes,insulin,88
+403,Diabetes,bmi,35
+403,Diabetes,pedigree,0.286
+403,Diabetes,age,35
+404,No diabetes,pregnancies,9
+404,No diabetes,glucose,72
+404,No diabetes,blood_pressure,78
+404,No diabetes,skin_thickness,25
+404,No diabetes,insulin,NA
+404,No diabetes,bmi,31.6
+404,No diabetes,pedigree,0.28
+404,No diabetes,age,38
+405,Diabetes,pregnancies,5
+405,Diabetes,glucose,168
+405,Diabetes,blood_pressure,64
+405,Diabetes,skin_thickness,NA
+405,Diabetes,insulin,NA
+405,Diabetes,bmi,32.9
+405,Diabetes,pedigree,0.135
+405,Diabetes,age,41
+406,No diabetes,pregnancies,2
+406,No diabetes,glucose,123
+406,No diabetes,blood_pressure,48
+406,No diabetes,skin_thickness,32
+406,No diabetes,insulin,165
+406,No diabetes,bmi,42.1
+406,No diabetes,pedigree,0.52
+406,No diabetes,age,26
+407,Diabetes,pregnancies,4
+407,Diabetes,glucose,115
+407,Diabetes,blood_pressure,72
+407,Diabetes,skin_thickness,NA
+407,Diabetes,insulin,NA
+407,Diabetes,bmi,28.9
+407,Diabetes,pedigree,0.376
+407,Diabetes,age,46
+408,No diabetes,pregnancies,0
+408,No diabetes,glucose,101
+408,No diabetes,blood_pressure,62
+408,No diabetes,skin_thickness,NA
+408,No diabetes,insulin,NA
+408,No diabetes,bmi,21.9
+408,No diabetes,pedigree,0.336
+408,No diabetes,age,25
+409,Diabetes,pregnancies,8
+409,Diabetes,glucose,197
+409,Diabetes,blood_pressure,74
+409,Diabetes,skin_thickness,NA
+409,Diabetes,insulin,NA
+409,Diabetes,bmi,25.9
+409,Diabetes,pedigree,1.191
+409,Diabetes,age,39
+410,Diabetes,pregnancies,1
+410,Diabetes,glucose,172
+410,Diabetes,blood_pressure,68
+410,Diabetes,skin_thickness,49
+410,Diabetes,insulin,579
+410,Diabetes,bmi,42.4
+410,Diabetes,pedigree,0.702
+410,Diabetes,age,28
+411,No diabetes,pregnancies,6
+411,No diabetes,glucose,102
+411,No diabetes,blood_pressure,90
+411,No diabetes,skin_thickness,39
+411,No diabetes,insulin,NA
+411,No diabetes,bmi,35.7
+411,No diabetes,pedigree,0.674
+411,No diabetes,age,28
+412,No diabetes,pregnancies,1
+412,No diabetes,glucose,112
+412,No diabetes,blood_pressure,72
+412,No diabetes,skin_thickness,30
+412,No diabetes,insulin,176
+412,No diabetes,bmi,34.4
+412,No diabetes,pedigree,0.528
+412,No diabetes,age,25
+413,No diabetes,pregnancies,1
+413,No diabetes,glucose,143
+413,No diabetes,blood_pressure,84
+413,No diabetes,skin_thickness,23
+413,No diabetes,insulin,310
+413,No diabetes,bmi,42.4
+413,No diabetes,pedigree,1.076
+413,No diabetes,age,22
+414,No diabetes,pregnancies,1
+414,No diabetes,glucose,143
+414,No diabetes,blood_pressure,74
+414,No diabetes,skin_thickness,22
+414,No diabetes,insulin,61
+414,No diabetes,bmi,26.2
+414,No diabetes,pedigree,0.256
+414,No diabetes,age,21
+415,Diabetes,pregnancies,0
+415,Diabetes,glucose,138
+415,Diabetes,blood_pressure,60
+415,Diabetes,skin_thickness,35
+415,Diabetes,insulin,167
+415,Diabetes,bmi,34.6
+415,Diabetes,pedigree,0.534
+415,Diabetes,age,21
+416,Diabetes,pregnancies,3
+416,Diabetes,glucose,173
+416,Diabetes,blood_pressure,84
+416,Diabetes,skin_thickness,33
+416,Diabetes,insulin,474
+416,Diabetes,bmi,35.7
+416,Diabetes,pedigree,0.258
+416,Diabetes,age,22
+417,No diabetes,pregnancies,1
+417,No diabetes,glucose,97
+417,No diabetes,blood_pressure,68
+417,No diabetes,skin_thickness,21
+417,No diabetes,insulin,NA
+417,No diabetes,bmi,27.2
+417,No diabetes,pedigree,1.095
+417,No diabetes,age,22
+418,Diabetes,pregnancies,4
+418,Diabetes,glucose,144
+418,Diabetes,blood_pressure,82
+418,Diabetes,skin_thickness,32
+418,Diabetes,insulin,NA
+418,Diabetes,bmi,38.5
+418,Diabetes,pedigree,0.554
+418,Diabetes,age,37
+419,No diabetes,pregnancies,1
+419,No diabetes,glucose,83
+419,No diabetes,blood_pressure,68
+419,No diabetes,skin_thickness,NA
+419,No diabetes,insulin,NA
+419,No diabetes,bmi,18.2
+419,No diabetes,pedigree,0.624
+419,No diabetes,age,27
+420,Diabetes,pregnancies,3
+420,Diabetes,glucose,129
+420,Diabetes,blood_pressure,64
+420,Diabetes,skin_thickness,29
+420,Diabetes,insulin,115
+420,Diabetes,bmi,26.4
+420,Diabetes,pedigree,0.219
+420,Diabetes,age,28
+421,No diabetes,pregnancies,1
+421,No diabetes,glucose,119
+421,No diabetes,blood_pressure,88
+421,No diabetes,skin_thickness,41
+421,No diabetes,insulin,170
+421,No diabetes,bmi,45.3
+421,No diabetes,pedigree,0.507
+421,No diabetes,age,26
+422,No diabetes,pregnancies,2
+422,No diabetes,glucose,94
+422,No diabetes,blood_pressure,68
+422,No diabetes,skin_thickness,18
+422,No diabetes,insulin,76
+422,No diabetes,bmi,26
+422,No diabetes,pedigree,0.561
+422,No diabetes,age,21
+423,No diabetes,pregnancies,0
+423,No diabetes,glucose,102
+423,No diabetes,blood_pressure,64
+423,No diabetes,skin_thickness,46
+423,No diabetes,insulin,78
+423,No diabetes,bmi,40.6
+423,No diabetes,pedigree,0.496
+423,No diabetes,age,21
+424,No diabetes,pregnancies,2
+424,No diabetes,glucose,115
+424,No diabetes,blood_pressure,64
+424,No diabetes,skin_thickness,22
+424,No diabetes,insulin,NA
+424,No diabetes,bmi,30.8
+424,No diabetes,pedigree,0.421
+424,No diabetes,age,21
+425,Diabetes,pregnancies,8
+425,Diabetes,glucose,151
+425,Diabetes,blood_pressure,78
+425,Diabetes,skin_thickness,32
+425,Diabetes,insulin,210
+425,Diabetes,bmi,42.9
+425,Diabetes,pedigree,0.516
+425,Diabetes,age,36
+426,Diabetes,pregnancies,4
+426,Diabetes,glucose,184
+426,Diabetes,blood_pressure,78
+426,Diabetes,skin_thickness,39
+426,Diabetes,insulin,277
+426,Diabetes,bmi,37
+426,Diabetes,pedigree,0.264
+426,Diabetes,age,31
+427,No diabetes,pregnancies,0
+427,No diabetes,glucose,94
+427,No diabetes,blood_pressure,NA
+427,No diabetes,skin_thickness,NA
+427,No diabetes,insulin,NA
+427,No diabetes,bmi,NA
+427,No diabetes,pedigree,0.256
+427,No diabetes,age,25
+428,Diabetes,pregnancies,1
+428,Diabetes,glucose,181
+428,Diabetes,blood_pressure,64
+428,Diabetes,skin_thickness,30
+428,Diabetes,insulin,180
+428,Diabetes,bmi,34.1
+428,Diabetes,pedigree,0.328
+428,Diabetes,age,38
+429,No diabetes,pregnancies,0
+429,No diabetes,glucose,135
+429,No diabetes,blood_pressure,94
+429,No diabetes,skin_thickness,46
+429,No diabetes,insulin,145
+429,No diabetes,bmi,40.6
+429,No diabetes,pedigree,0.284
+429,No diabetes,age,26
+430,Diabetes,pregnancies,1
+430,Diabetes,glucose,95
+430,Diabetes,blood_pressure,82
+430,Diabetes,skin_thickness,25
+430,Diabetes,insulin,180
+430,Diabetes,bmi,35
+430,Diabetes,pedigree,0.233
+430,Diabetes,age,43
+431,No diabetes,pregnancies,2
+431,No diabetes,glucose,99
+431,No diabetes,blood_pressure,NA
+431,No diabetes,skin_thickness,NA
+431,No diabetes,insulin,NA
+431,No diabetes,bmi,22.2
+431,No diabetes,pedigree,0.108
+431,No diabetes,age,23
+432,No diabetes,pregnancies,3
+432,No diabetes,glucose,89
+432,No diabetes,blood_pressure,74
+432,No diabetes,skin_thickness,16
+432,No diabetes,insulin,85
+432,No diabetes,bmi,30.4
+432,No diabetes,pedigree,0.551
+432,No diabetes,age,38
+433,No diabetes,pregnancies,1
+433,No diabetes,glucose,80
+433,No diabetes,blood_pressure,74
+433,No diabetes,skin_thickness,11
+433,No diabetes,insulin,60
+433,No diabetes,bmi,30
+433,No diabetes,pedigree,0.527
+433,No diabetes,age,22
+434,No diabetes,pregnancies,2
+434,No diabetes,glucose,139
+434,No diabetes,blood_pressure,75
+434,No diabetes,skin_thickness,NA
+434,No diabetes,insulin,NA
+434,No diabetes,bmi,25.6
+434,No diabetes,pedigree,0.167
+434,No diabetes,age,29
+435,No diabetes,pregnancies,1
+435,No diabetes,glucose,90
+435,No diabetes,blood_pressure,68
+435,No diabetes,skin_thickness,8
+435,No diabetes,insulin,NA
+435,No diabetes,bmi,24.5
+435,No diabetes,pedigree,1.138
+435,No diabetes,age,36
+436,Diabetes,pregnancies,0
+436,Diabetes,glucose,141
+436,Diabetes,blood_pressure,NA
+436,Diabetes,skin_thickness,NA
+436,Diabetes,insulin,NA
+436,Diabetes,bmi,42.4
+436,Diabetes,pedigree,0.205
+436,Diabetes,age,29
+437,No diabetes,pregnancies,12
+437,No diabetes,glucose,140
+437,No diabetes,blood_pressure,85
+437,No diabetes,skin_thickness,33
+437,No diabetes,insulin,NA
+437,No diabetes,bmi,37.4
+437,No diabetes,pedigree,0.244
+437,No diabetes,age,41
+438,No diabetes,pregnancies,5
+438,No diabetes,glucose,147
+438,No diabetes,blood_pressure,75
+438,No diabetes,skin_thickness,NA
+438,No diabetes,insulin,NA
+438,No diabetes,bmi,29.9
+438,No diabetes,pedigree,0.434
+438,No diabetes,age,28
+439,No diabetes,pregnancies,1
+439,No diabetes,glucose,97
+439,No diabetes,blood_pressure,70
+439,No diabetes,skin_thickness,15
+439,No diabetes,insulin,NA
+439,No diabetes,bmi,18.2
+439,No diabetes,pedigree,0.147
+439,No diabetes,age,21
+440,No diabetes,pregnancies,6
+440,No diabetes,glucose,107
+440,No diabetes,blood_pressure,88
+440,No diabetes,skin_thickness,NA
+440,No diabetes,insulin,NA
+440,No diabetes,bmi,36.8
+440,No diabetes,pedigree,0.727
+440,No diabetes,age,31
+441,Diabetes,pregnancies,0
+441,Diabetes,glucose,189
+441,Diabetes,blood_pressure,104
+441,Diabetes,skin_thickness,25
+441,Diabetes,insulin,NA
+441,Diabetes,bmi,34.3
+441,Diabetes,pedigree,0.435
+441,Diabetes,age,41
+442,No diabetes,pregnancies,2
+442,No diabetes,glucose,83
+442,No diabetes,blood_pressure,66
+442,No diabetes,skin_thickness,23
+442,No diabetes,insulin,50
+442,No diabetes,bmi,32.2
+442,No diabetes,pedigree,0.497
+442,No diabetes,age,22
+443,No diabetes,pregnancies,4
+443,No diabetes,glucose,117
+443,No diabetes,blood_pressure,64
+443,No diabetes,skin_thickness,27
+443,No diabetes,insulin,120
+443,No diabetes,bmi,33.2
+443,No diabetes,pedigree,0.23
+443,No diabetes,age,24
+444,Diabetes,pregnancies,8
+444,Diabetes,glucose,108
+444,Diabetes,blood_pressure,70
+444,Diabetes,skin_thickness,NA
+444,Diabetes,insulin,NA
+444,Diabetes,bmi,30.5
+444,Diabetes,pedigree,0.955
+444,Diabetes,age,33
+445,Diabetes,pregnancies,4
+445,Diabetes,glucose,117
+445,Diabetes,blood_pressure,62
+445,Diabetes,skin_thickness,12
+445,Diabetes,insulin,NA
+445,Diabetes,bmi,29.7
+445,Diabetes,pedigree,0.38
+445,Diabetes,age,30
+446,Diabetes,pregnancies,0
+446,Diabetes,glucose,180
+446,Diabetes,blood_pressure,78
+446,Diabetes,skin_thickness,63
+446,Diabetes,insulin,14
+446,Diabetes,bmi,59.4
+446,Diabetes,pedigree,2.42
+446,Diabetes,age,25
+447,No diabetes,pregnancies,1
+447,No diabetes,glucose,100
+447,No diabetes,blood_pressure,72
+447,No diabetes,skin_thickness,12
+447,No diabetes,insulin,70
+447,No diabetes,bmi,25.3
+447,No diabetes,pedigree,0.658
+447,No diabetes,age,28
+448,No diabetes,pregnancies,0
+448,No diabetes,glucose,95
+448,No diabetes,blood_pressure,80
+448,No diabetes,skin_thickness,45
+448,No diabetes,insulin,92
+448,No diabetes,bmi,36.5
+448,No diabetes,pedigree,0.33
+448,No diabetes,age,26
+449,Diabetes,pregnancies,0
+449,Diabetes,glucose,104
+449,Diabetes,blood_pressure,64
+449,Diabetes,skin_thickness,37
+449,Diabetes,insulin,64
+449,Diabetes,bmi,33.6
+449,Diabetes,pedigree,0.51
+449,Diabetes,age,22
+450,No diabetes,pregnancies,0
+450,No diabetes,glucose,120
+450,No diabetes,blood_pressure,74
+450,No diabetes,skin_thickness,18
+450,No diabetes,insulin,63
+450,No diabetes,bmi,30.5
+450,No diabetes,pedigree,0.285
+450,No diabetes,age,26
+451,No diabetes,pregnancies,1
+451,No diabetes,glucose,82
+451,No diabetes,blood_pressure,64
+451,No diabetes,skin_thickness,13
+451,No diabetes,insulin,95
+451,No diabetes,bmi,21.2
+451,No diabetes,pedigree,0.415
+451,No diabetes,age,23
+452,Diabetes,pregnancies,2
+452,Diabetes,glucose,134
+452,Diabetes,blood_pressure,70
+452,Diabetes,skin_thickness,NA
+452,Diabetes,insulin,NA
+452,Diabetes,bmi,28.9
+452,Diabetes,pedigree,0.542
+452,Diabetes,age,23
+453,No diabetes,pregnancies,0
+453,No diabetes,glucose,91
+453,No diabetes,blood_pressure,68
+453,No diabetes,skin_thickness,32
+453,No diabetes,insulin,210
+453,No diabetes,bmi,39.9
+453,No diabetes,pedigree,0.381
+453,No diabetes,age,25
+454,No diabetes,pregnancies,2
+454,No diabetes,glucose,119
+454,No diabetes,blood_pressure,NA
+454,No diabetes,skin_thickness,NA
+454,No diabetes,insulin,NA
+454,No diabetes,bmi,19.6
+454,No diabetes,pedigree,0.832
+454,No diabetes,age,72
+455,No diabetes,pregnancies,2
+455,No diabetes,glucose,100
+455,No diabetes,blood_pressure,54
+455,No diabetes,skin_thickness,28
+455,No diabetes,insulin,105
+455,No diabetes,bmi,37.8
+455,No diabetes,pedigree,0.498
+455,No diabetes,age,24
+456,Diabetes,pregnancies,14
+456,Diabetes,glucose,175
+456,Diabetes,blood_pressure,62
+456,Diabetes,skin_thickness,30
+456,Diabetes,insulin,NA
+456,Diabetes,bmi,33.6
+456,Diabetes,pedigree,0.212
+456,Diabetes,age,38
+457,No diabetes,pregnancies,1
+457,No diabetes,glucose,135
+457,No diabetes,blood_pressure,54
+457,No diabetes,skin_thickness,NA
+457,No diabetes,insulin,NA
+457,No diabetes,bmi,26.7
+457,No diabetes,pedigree,0.687
+457,No diabetes,age,62
+458,No diabetes,pregnancies,5
+458,No diabetes,glucose,86
+458,No diabetes,blood_pressure,68
+458,No diabetes,skin_thickness,28
+458,No diabetes,insulin,71
+458,No diabetes,bmi,30.2
+458,No diabetes,pedigree,0.364
+458,No diabetes,age,24
+459,Diabetes,pregnancies,10
+459,Diabetes,glucose,148
+459,Diabetes,blood_pressure,84
+459,Diabetes,skin_thickness,48
+459,Diabetes,insulin,237
+459,Diabetes,bmi,37.6
+459,Diabetes,pedigree,1.001
+459,Diabetes,age,51
+460,No diabetes,pregnancies,9
+460,No diabetes,glucose,134
+460,No diabetes,blood_pressure,74
+460,No diabetes,skin_thickness,33
+460,No diabetes,insulin,60
+460,No diabetes,bmi,25.9
+460,No diabetes,pedigree,0.46
+460,No diabetes,age,81
+461,No diabetes,pregnancies,9
+461,No diabetes,glucose,120
+461,No diabetes,blood_pressure,72
+461,No diabetes,skin_thickness,22
+461,No diabetes,insulin,56
+461,No diabetes,bmi,20.8
+461,No diabetes,pedigree,0.733
+461,No diabetes,age,48
+462,No diabetes,pregnancies,1
+462,No diabetes,glucose,71
+462,No diabetes,blood_pressure,62
+462,No diabetes,skin_thickness,NA
+462,No diabetes,insulin,NA
+462,No diabetes,bmi,21.8
+462,No diabetes,pedigree,0.416
+462,No diabetes,age,26
+463,No diabetes,pregnancies,8
+463,No diabetes,glucose,74
+463,No diabetes,blood_pressure,70
+463,No diabetes,skin_thickness,40
+463,No diabetes,insulin,49
+463,No diabetes,bmi,35.3
+463,No diabetes,pedigree,0.705
+463,No diabetes,age,39
+464,No diabetes,pregnancies,5
+464,No diabetes,glucose,88
+464,No diabetes,blood_pressure,78
+464,No diabetes,skin_thickness,30
+464,No diabetes,insulin,NA
+464,No diabetes,bmi,27.6
+464,No diabetes,pedigree,0.258
+464,No diabetes,age,37
+465,No diabetes,pregnancies,10
+465,No diabetes,glucose,115
+465,No diabetes,blood_pressure,98
+465,No diabetes,skin_thickness,NA
+465,No diabetes,insulin,NA
+465,No diabetes,bmi,24
+465,No diabetes,pedigree,1.022
+465,No diabetes,age,34
+466,No diabetes,pregnancies,0
+466,No diabetes,glucose,124
+466,No diabetes,blood_pressure,56
+466,No diabetes,skin_thickness,13
+466,No diabetes,insulin,105
+466,No diabetes,bmi,21.8
+466,No diabetes,pedigree,0.452
+466,No diabetes,age,21
+467,No diabetes,pregnancies,0
+467,No diabetes,glucose,74
+467,No diabetes,blood_pressure,52
+467,No diabetes,skin_thickness,10
+467,No diabetes,insulin,36
+467,No diabetes,bmi,27.8
+467,No diabetes,pedigree,0.269
+467,No diabetes,age,22
+468,No diabetes,pregnancies,0
+468,No diabetes,glucose,97
+468,No diabetes,blood_pressure,64
+468,No diabetes,skin_thickness,36
+468,No diabetes,insulin,100
+468,No diabetes,bmi,36.8
+468,No diabetes,pedigree,0.6
+468,No diabetes,age,25
+469,Diabetes,pregnancies,8
+469,Diabetes,glucose,120
+469,Diabetes,blood_pressure,NA
+469,Diabetes,skin_thickness,NA
+469,Diabetes,insulin,NA
+469,Diabetes,bmi,30
+469,Diabetes,pedigree,0.183
+469,Diabetes,age,38
+470,No diabetes,pregnancies,6
+470,No diabetes,glucose,154
+470,No diabetes,blood_pressure,78
+470,No diabetes,skin_thickness,41
+470,No diabetes,insulin,140
+470,No diabetes,bmi,46.1
+470,No diabetes,pedigree,0.571
+470,No diabetes,age,27
+471,No diabetes,pregnancies,1
+471,No diabetes,glucose,144
+471,No diabetes,blood_pressure,82
+471,No diabetes,skin_thickness,40
+471,No diabetes,insulin,NA
+471,No diabetes,bmi,41.3
+471,No diabetes,pedigree,0.607
+471,No diabetes,age,28
+472,No diabetes,pregnancies,0
+472,No diabetes,glucose,137
+472,No diabetes,blood_pressure,70
+472,No diabetes,skin_thickness,38
+472,No diabetes,insulin,NA
+472,No diabetes,bmi,33.2
+472,No diabetes,pedigree,0.17
+472,No diabetes,age,22
+473,No diabetes,pregnancies,0
+473,No diabetes,glucose,119
+473,No diabetes,blood_pressure,66
+473,No diabetes,skin_thickness,27
+473,No diabetes,insulin,NA
+473,No diabetes,bmi,38.8
+473,No diabetes,pedigree,0.259
+473,No diabetes,age,22
+474,No diabetes,pregnancies,7
+474,No diabetes,glucose,136
+474,No diabetes,blood_pressure,90
+474,No diabetes,skin_thickness,NA
+474,No diabetes,insulin,NA
+474,No diabetes,bmi,29.9
+474,No diabetes,pedigree,0.21
+474,No diabetes,age,50
+475,No diabetes,pregnancies,4
+475,No diabetes,glucose,114
+475,No diabetes,blood_pressure,64
+475,No diabetes,skin_thickness,NA
+475,No diabetes,insulin,NA
+475,No diabetes,bmi,28.9
+475,No diabetes,pedigree,0.126
+475,No diabetes,age,24
+476,No diabetes,pregnancies,0
+476,No diabetes,glucose,137
+476,No diabetes,blood_pressure,84
+476,No diabetes,skin_thickness,27
+476,No diabetes,insulin,NA
+476,No diabetes,bmi,27.3
+476,No diabetes,pedigree,0.231
+476,No diabetes,age,59
+477,Diabetes,pregnancies,2
+477,Diabetes,glucose,105
+477,Diabetes,blood_pressure,80
+477,Diabetes,skin_thickness,45
+477,Diabetes,insulin,191
+477,Diabetes,bmi,33.7
+477,Diabetes,pedigree,0.711
+477,Diabetes,age,29
+478,No diabetes,pregnancies,7
+478,No diabetes,glucose,114
+478,No diabetes,blood_pressure,76
+478,No diabetes,skin_thickness,17
+478,No diabetes,insulin,110
+478,No diabetes,bmi,23.8
+478,No diabetes,pedigree,0.466
+478,No diabetes,age,31
+479,No diabetes,pregnancies,8
+479,No diabetes,glucose,126
+479,No diabetes,blood_pressure,74
+479,No diabetes,skin_thickness,38
+479,No diabetes,insulin,75
+479,No diabetes,bmi,25.9
+479,No diabetes,pedigree,0.162
+479,No diabetes,age,39
+480,No diabetes,pregnancies,4
+480,No diabetes,glucose,132
+480,No diabetes,blood_pressure,86
+480,No diabetes,skin_thickness,31
+480,No diabetes,insulin,NA
+480,No diabetes,bmi,28
+480,No diabetes,pedigree,0.419
+480,No diabetes,age,63
+481,Diabetes,pregnancies,3
+481,Diabetes,glucose,158
+481,Diabetes,blood_pressure,70
+481,Diabetes,skin_thickness,30
+481,Diabetes,insulin,328
+481,Diabetes,bmi,35.5
+481,Diabetes,pedigree,0.344
+481,Diabetes,age,35
+482,No diabetes,pregnancies,0
+482,No diabetes,glucose,123
+482,No diabetes,blood_pressure,88
+482,No diabetes,skin_thickness,37
+482,No diabetes,insulin,NA
+482,No diabetes,bmi,35.2
+482,No diabetes,pedigree,0.197
+482,No diabetes,age,29
+483,No diabetes,pregnancies,4
+483,No diabetes,glucose,85
+483,No diabetes,blood_pressure,58
+483,No diabetes,skin_thickness,22
+483,No diabetes,insulin,49
+483,No diabetes,bmi,27.8
+483,No diabetes,pedigree,0.306
+483,No diabetes,age,28
+484,No diabetes,pregnancies,0
+484,No diabetes,glucose,84
+484,No diabetes,blood_pressure,82
+484,No diabetes,skin_thickness,31
+484,No diabetes,insulin,125
+484,No diabetes,bmi,38.2
+484,No diabetes,pedigree,0.233
+484,No diabetes,age,23
+485,Diabetes,pregnancies,0
+485,Diabetes,glucose,145
+485,Diabetes,blood_pressure,NA
+485,Diabetes,skin_thickness,NA
+485,Diabetes,insulin,NA
+485,Diabetes,bmi,44.2
+485,Diabetes,pedigree,0.63
+485,Diabetes,age,31
+486,Diabetes,pregnancies,0
+486,Diabetes,glucose,135
+486,Diabetes,blood_pressure,68
+486,Diabetes,skin_thickness,42
+486,Diabetes,insulin,250
+486,Diabetes,bmi,42.3
+486,Diabetes,pedigree,0.365
+486,Diabetes,age,24
+487,No diabetes,pregnancies,1
+487,No diabetes,glucose,139
+487,No diabetes,blood_pressure,62
+487,No diabetes,skin_thickness,41
+487,No diabetes,insulin,480
+487,No diabetes,bmi,40.7
+487,No diabetes,pedigree,0.536
+487,No diabetes,age,21
+488,No diabetes,pregnancies,0
+488,No diabetes,glucose,173
+488,No diabetes,blood_pressure,78
+488,No diabetes,skin_thickness,32
+488,No diabetes,insulin,265
+488,No diabetes,bmi,46.5
+488,No diabetes,pedigree,1.159
+488,No diabetes,age,58
+489,No diabetes,pregnancies,4
+489,No diabetes,glucose,99
+489,No diabetes,blood_pressure,72
+489,No diabetes,skin_thickness,17
+489,No diabetes,insulin,NA
+489,No diabetes,bmi,25.6
+489,No diabetes,pedigree,0.294
+489,No diabetes,age,28
+490,No diabetes,pregnancies,8
+490,No diabetes,glucose,194
+490,No diabetes,blood_pressure,80
+490,No diabetes,skin_thickness,NA
+490,No diabetes,insulin,NA
+490,No diabetes,bmi,26.1
+490,No diabetes,pedigree,0.551
+490,No diabetes,age,67
+491,No diabetes,pregnancies,2
+491,No diabetes,glucose,83
+491,No diabetes,blood_pressure,65
+491,No diabetes,skin_thickness,28
+491,No diabetes,insulin,66
+491,No diabetes,bmi,36.8
+491,No diabetes,pedigree,0.629
+491,No diabetes,age,24
+492,No diabetes,pregnancies,2
+492,No diabetes,glucose,89
+492,No diabetes,blood_pressure,90
+492,No diabetes,skin_thickness,30
+492,No diabetes,insulin,NA
+492,No diabetes,bmi,33.5
+492,No diabetes,pedigree,0.292
+492,No diabetes,age,42
+493,No diabetes,pregnancies,4
+493,No diabetes,glucose,99
+493,No diabetes,blood_pressure,68
+493,No diabetes,skin_thickness,38
+493,No diabetes,insulin,NA
+493,No diabetes,bmi,32.8
+493,No diabetes,pedigree,0.145
+493,No diabetes,age,33
+494,Diabetes,pregnancies,4
+494,Diabetes,glucose,125
+494,Diabetes,blood_pressure,70
+494,Diabetes,skin_thickness,18
+494,Diabetes,insulin,122
+494,Diabetes,bmi,28.9
+494,Diabetes,pedigree,1.144
+494,Diabetes,age,45
+495,No diabetes,pregnancies,3
+495,No diabetes,glucose,80
+495,No diabetes,blood_pressure,NA
+495,No diabetes,skin_thickness,NA
+495,No diabetes,insulin,NA
+495,No diabetes,bmi,NA
+495,No diabetes,pedigree,0.174
+495,No diabetes,age,22
+496,No diabetes,pregnancies,6
+496,No diabetes,glucose,166
+496,No diabetes,blood_pressure,74
+496,No diabetes,skin_thickness,NA
+496,No diabetes,insulin,NA
+496,No diabetes,bmi,26.6
+496,No diabetes,pedigree,0.304
+496,No diabetes,age,66
+497,No diabetes,pregnancies,5
+497,No diabetes,glucose,110
+497,No diabetes,blood_pressure,68
+497,No diabetes,skin_thickness,NA
+497,No diabetes,insulin,NA
+497,No diabetes,bmi,26
+497,No diabetes,pedigree,0.292
+497,No diabetes,age,30
+498,No diabetes,pregnancies,2
+498,No diabetes,glucose,81
+498,No diabetes,blood_pressure,72
+498,No diabetes,skin_thickness,15
+498,No diabetes,insulin,76
+498,No diabetes,bmi,30.1
+498,No diabetes,pedigree,0.547
+498,No diabetes,age,25
+499,Diabetes,pregnancies,7
+499,Diabetes,glucose,195
+499,Diabetes,blood_pressure,70
+499,Diabetes,skin_thickness,33
+499,Diabetes,insulin,145
+499,Diabetes,bmi,25.1
+499,Diabetes,pedigree,0.163
+499,Diabetes,age,55
+500,No diabetes,pregnancies,6
+500,No diabetes,glucose,154
+500,No diabetes,blood_pressure,74
+500,No diabetes,skin_thickness,32
+500,No diabetes,insulin,193
+500,No diabetes,bmi,29.3
+500,No diabetes,pedigree,0.839
+500,No diabetes,age,39
+501,No diabetes,pregnancies,2
+501,No diabetes,glucose,117
+501,No diabetes,blood_pressure,90
+501,No diabetes,skin_thickness,19
+501,No diabetes,insulin,71
+501,No diabetes,bmi,25.2
+501,No diabetes,pedigree,0.313
+501,No diabetes,age,21
+502,No diabetes,pregnancies,3
+502,No diabetes,glucose,84
+502,No diabetes,blood_pressure,72
+502,No diabetes,skin_thickness,32
+502,No diabetes,insulin,NA
+502,No diabetes,bmi,37.2
+502,No diabetes,pedigree,0.267
+502,No diabetes,age,28
+503,Diabetes,pregnancies,6
+503,Diabetes,glucose,NA
+503,Diabetes,blood_pressure,68
+503,Diabetes,skin_thickness,41
+503,Diabetes,insulin,NA
+503,Diabetes,bmi,39
+503,Diabetes,pedigree,0.727
+503,Diabetes,age,41
+504,No diabetes,pregnancies,7
+504,No diabetes,glucose,94
+504,No diabetes,blood_pressure,64
+504,No diabetes,skin_thickness,25
+504,No diabetes,insulin,79
+504,No diabetes,bmi,33.3
+504,No diabetes,pedigree,0.738
+504,No diabetes,age,41
+505,No diabetes,pregnancies,3
+505,No diabetes,glucose,96
+505,No diabetes,blood_pressure,78
+505,No diabetes,skin_thickness,39
+505,No diabetes,insulin,NA
+505,No diabetes,bmi,37.3
+505,No diabetes,pedigree,0.238
+505,No diabetes,age,40
+506,No diabetes,pregnancies,10
+506,No diabetes,glucose,75
+506,No diabetes,blood_pressure,82
+506,No diabetes,skin_thickness,NA
+506,No diabetes,insulin,NA
+506,No diabetes,bmi,33.3
+506,No diabetes,pedigree,0.263
+506,No diabetes,age,38
+507,Diabetes,pregnancies,0
+507,Diabetes,glucose,180
+507,Diabetes,blood_pressure,90
+507,Diabetes,skin_thickness,26
+507,Diabetes,insulin,90
+507,Diabetes,bmi,36.5
+507,Diabetes,pedigree,0.314
+507,Diabetes,age,35
+508,No diabetes,pregnancies,1
+508,No diabetes,glucose,130
+508,No diabetes,blood_pressure,60
+508,No diabetes,skin_thickness,23
+508,No diabetes,insulin,170
+508,No diabetes,bmi,28.6
+508,No diabetes,pedigree,0.692
+508,No diabetes,age,21
+509,No diabetes,pregnancies,2
+509,No diabetes,glucose,84
+509,No diabetes,blood_pressure,50
+509,No diabetes,skin_thickness,23
+509,No diabetes,insulin,76
+509,No diabetes,bmi,30.4
+509,No diabetes,pedigree,0.968
+509,No diabetes,age,21
+510,No diabetes,pregnancies,8
+510,No diabetes,glucose,120
+510,No diabetes,blood_pressure,78
+510,No diabetes,skin_thickness,NA
+510,No diabetes,insulin,NA
+510,No diabetes,bmi,25
+510,No diabetes,pedigree,0.409
+510,No diabetes,age,64
+511,Diabetes,pregnancies,12
+511,Diabetes,glucose,84
+511,Diabetes,blood_pressure,72
+511,Diabetes,skin_thickness,31
+511,Diabetes,insulin,NA
+511,Diabetes,bmi,29.7
+511,Diabetes,pedigree,0.297
+511,Diabetes,age,46
+512,No diabetes,pregnancies,0
+512,No diabetes,glucose,139
+512,No diabetes,blood_pressure,62
+512,No diabetes,skin_thickness,17
+512,No diabetes,insulin,210
+512,No diabetes,bmi,22.1
+512,No diabetes,pedigree,0.207
+512,No diabetes,age,21
+513,No diabetes,pregnancies,9
+513,No diabetes,glucose,91
+513,No diabetes,blood_pressure,68
+513,No diabetes,skin_thickness,NA
+513,No diabetes,insulin,NA
+513,No diabetes,bmi,24.2
+513,No diabetes,pedigree,0.2
+513,No diabetes,age,58
+514,No diabetes,pregnancies,2
+514,No diabetes,glucose,91
+514,No diabetes,blood_pressure,62
+514,No diabetes,skin_thickness,NA
+514,No diabetes,insulin,NA
+514,No diabetes,bmi,27.3
+514,No diabetes,pedigree,0.525
+514,No diabetes,age,22
+515,No diabetes,pregnancies,3
+515,No diabetes,glucose,99
+515,No diabetes,blood_pressure,54
+515,No diabetes,skin_thickness,19
+515,No diabetes,insulin,86
+515,No diabetes,bmi,25.6
+515,No diabetes,pedigree,0.154
+515,No diabetes,age,24
+516,Diabetes,pregnancies,3
+516,Diabetes,glucose,163
+516,Diabetes,blood_pressure,70
+516,Diabetes,skin_thickness,18
+516,Diabetes,insulin,105
+516,Diabetes,bmi,31.6
+516,Diabetes,pedigree,0.268
+516,Diabetes,age,28
+517,Diabetes,pregnancies,9
+517,Diabetes,glucose,145
+517,Diabetes,blood_pressure,88
+517,Diabetes,skin_thickness,34
+517,Diabetes,insulin,165
+517,Diabetes,bmi,30.3
+517,Diabetes,pedigree,0.771
+517,Diabetes,age,53
+518,No diabetes,pregnancies,7
+518,No diabetes,glucose,125
+518,No diabetes,blood_pressure,86
+518,No diabetes,skin_thickness,NA
+518,No diabetes,insulin,NA
+518,No diabetes,bmi,37.6
+518,No diabetes,pedigree,0.304
+518,No diabetes,age,51
+519,No diabetes,pregnancies,13
+519,No diabetes,glucose,76
+519,No diabetes,blood_pressure,60
+519,No diabetes,skin_thickness,NA
+519,No diabetes,insulin,NA
+519,No diabetes,bmi,32.8
+519,No diabetes,pedigree,0.18
+519,No diabetes,age,41
+520,No diabetes,pregnancies,6
+520,No diabetes,glucose,129
+520,No diabetes,blood_pressure,90
+520,No diabetes,skin_thickness,7
+520,No diabetes,insulin,326
+520,No diabetes,bmi,19.6
+520,No diabetes,pedigree,0.582
+520,No diabetes,age,60
+521,No diabetes,pregnancies,2
+521,No diabetes,glucose,68
+521,No diabetes,blood_pressure,70
+521,No diabetes,skin_thickness,32
+521,No diabetes,insulin,66
+521,No diabetes,bmi,25
+521,No diabetes,pedigree,0.187
+521,No diabetes,age,25
+522,No diabetes,pregnancies,3
+522,No diabetes,glucose,124
+522,No diabetes,blood_pressure,80
+522,No diabetes,skin_thickness,33
+522,No diabetes,insulin,130
+522,No diabetes,bmi,33.2
+522,No diabetes,pedigree,0.305
+522,No diabetes,age,26
+523,No diabetes,pregnancies,6
+523,No diabetes,glucose,114
+523,No diabetes,blood_pressure,NA
+523,No diabetes,skin_thickness,NA
+523,No diabetes,insulin,NA
+523,No diabetes,bmi,NA
+523,No diabetes,pedigree,0.189
+523,No diabetes,age,26
+524,Diabetes,pregnancies,9
+524,Diabetes,glucose,130
+524,Diabetes,blood_pressure,70
+524,Diabetes,skin_thickness,NA
+524,Diabetes,insulin,NA
+524,Diabetes,bmi,34.2
+524,Diabetes,pedigree,0.652
+524,Diabetes,age,45
+525,No diabetes,pregnancies,3
+525,No diabetes,glucose,125
+525,No diabetes,blood_pressure,58
+525,No diabetes,skin_thickness,NA
+525,No diabetes,insulin,NA
+525,No diabetes,bmi,31.6
+525,No diabetes,pedigree,0.151
+525,No diabetes,age,24
+526,No diabetes,pregnancies,3
+526,No diabetes,glucose,87
+526,No diabetes,blood_pressure,60
+526,No diabetes,skin_thickness,18
+526,No diabetes,insulin,NA
+526,No diabetes,bmi,21.8
+526,No diabetes,pedigree,0.444
+526,No diabetes,age,21
+527,No diabetes,pregnancies,1
+527,No diabetes,glucose,97
+527,No diabetes,blood_pressure,64
+527,No diabetes,skin_thickness,19
+527,No diabetes,insulin,82
+527,No diabetes,bmi,18.2
+527,No diabetes,pedigree,0.299
+527,No diabetes,age,21
+528,No diabetes,pregnancies,3
+528,No diabetes,glucose,116
+528,No diabetes,blood_pressure,74
+528,No diabetes,skin_thickness,15
+528,No diabetes,insulin,105
+528,No diabetes,bmi,26.3
+528,No diabetes,pedigree,0.107
+528,No diabetes,age,24
+529,No diabetes,pregnancies,0
+529,No diabetes,glucose,117
+529,No diabetes,blood_pressure,66
+529,No diabetes,skin_thickness,31
+529,No diabetes,insulin,188
+529,No diabetes,bmi,30.8
+529,No diabetes,pedigree,0.493
+529,No diabetes,age,22
+530,No diabetes,pregnancies,0
+530,No diabetes,glucose,111
+530,No diabetes,blood_pressure,65
+530,No diabetes,skin_thickness,NA
+530,No diabetes,insulin,NA
+530,No diabetes,bmi,24.6
+530,No diabetes,pedigree,0.66
+530,No diabetes,age,31
+531,No diabetes,pregnancies,2
+531,No diabetes,glucose,122
+531,No diabetes,blood_pressure,60
+531,No diabetes,skin_thickness,18
+531,No diabetes,insulin,106
+531,No diabetes,bmi,29.8
+531,No diabetes,pedigree,0.717
+531,No diabetes,age,22
+532,No diabetes,pregnancies,0
+532,No diabetes,glucose,107
+532,No diabetes,blood_pressure,76
+532,No diabetes,skin_thickness,NA
+532,No diabetes,insulin,NA
+532,No diabetes,bmi,45.3
+532,No diabetes,pedigree,0.686
+532,No diabetes,age,24
+533,No diabetes,pregnancies,1
+533,No diabetes,glucose,86
+533,No diabetes,blood_pressure,66
+533,No diabetes,skin_thickness,52
+533,No diabetes,insulin,65
+533,No diabetes,bmi,41.3
+533,No diabetes,pedigree,0.917
+533,No diabetes,age,29
+534,No diabetes,pregnancies,6
+534,No diabetes,glucose,91
+534,No diabetes,blood_pressure,NA
+534,No diabetes,skin_thickness,NA
+534,No diabetes,insulin,NA
+534,No diabetes,bmi,29.8
+534,No diabetes,pedigree,0.501
+534,No diabetes,age,31
+535,No diabetes,pregnancies,1
+535,No diabetes,glucose,77
+535,No diabetes,blood_pressure,56
+535,No diabetes,skin_thickness,30
+535,No diabetes,insulin,56
+535,No diabetes,bmi,33.3
+535,No diabetes,pedigree,1.251
+535,No diabetes,age,24
+536,Diabetes,pregnancies,4
+536,Diabetes,glucose,132
+536,Diabetes,blood_pressure,NA
+536,Diabetes,skin_thickness,NA
+536,Diabetes,insulin,NA
+536,Diabetes,bmi,32.9
+536,Diabetes,pedigree,0.302
+536,Diabetes,age,23
+537,No diabetes,pregnancies,0
+537,No diabetes,glucose,105
+537,No diabetes,blood_pressure,90
+537,No diabetes,skin_thickness,NA
+537,No diabetes,insulin,NA
+537,No diabetes,bmi,29.6
+537,No diabetes,pedigree,0.197
+537,No diabetes,age,46
+538,No diabetes,pregnancies,0
+538,No diabetes,glucose,57
+538,No diabetes,blood_pressure,60
+538,No diabetes,skin_thickness,NA
+538,No diabetes,insulin,NA
+538,No diabetes,bmi,21.7
+538,No diabetes,pedigree,0.735
+538,No diabetes,age,67
+539,No diabetes,pregnancies,0
+539,No diabetes,glucose,127
+539,No diabetes,blood_pressure,80
+539,No diabetes,skin_thickness,37
+539,No diabetes,insulin,210
+539,No diabetes,bmi,36.3
+539,No diabetes,pedigree,0.804
+539,No diabetes,age,23
+540,Diabetes,pregnancies,3
+540,Diabetes,glucose,129
+540,Diabetes,blood_pressure,92
+540,Diabetes,skin_thickness,49
+540,Diabetes,insulin,155
+540,Diabetes,bmi,36.4
+540,Diabetes,pedigree,0.968
+540,Diabetes,age,32
+541,Diabetes,pregnancies,8
+541,Diabetes,glucose,100
+541,Diabetes,blood_pressure,74
+541,Diabetes,skin_thickness,40
+541,Diabetes,insulin,215
+541,Diabetes,bmi,39.4
+541,Diabetes,pedigree,0.661
+541,Diabetes,age,43
+542,Diabetes,pregnancies,3
+542,Diabetes,glucose,128
+542,Diabetes,blood_pressure,72
+542,Diabetes,skin_thickness,25
+542,Diabetes,insulin,190
+542,Diabetes,bmi,32.4
+542,Diabetes,pedigree,0.549
+542,Diabetes,age,27
+543,Diabetes,pregnancies,10
+543,Diabetes,glucose,90
+543,Diabetes,blood_pressure,85
+543,Diabetes,skin_thickness,32
+543,Diabetes,insulin,NA
+543,Diabetes,bmi,34.9
+543,Diabetes,pedigree,0.825
+543,Diabetes,age,56
+544,No diabetes,pregnancies,4
+544,No diabetes,glucose,84
+544,No diabetes,blood_pressure,90
+544,No diabetes,skin_thickness,23
+544,No diabetes,insulin,56
+544,No diabetes,bmi,39.5
+544,No diabetes,pedigree,0.159
+544,No diabetes,age,25
+545,No diabetes,pregnancies,1
+545,No diabetes,glucose,88
+545,No diabetes,blood_pressure,78
+545,No diabetes,skin_thickness,29
+545,No diabetes,insulin,76
+545,No diabetes,bmi,32
+545,No diabetes,pedigree,0.365
+545,No diabetes,age,29
+546,Diabetes,pregnancies,8
+546,Diabetes,glucose,186
+546,Diabetes,blood_pressure,90
+546,Diabetes,skin_thickness,35
+546,Diabetes,insulin,225
+546,Diabetes,bmi,34.5
+546,Diabetes,pedigree,0.423
+546,Diabetes,age,37
+547,Diabetes,pregnancies,5
+547,Diabetes,glucose,187
+547,Diabetes,blood_pressure,76
+547,Diabetes,skin_thickness,27
+547,Diabetes,insulin,207
+547,Diabetes,bmi,43.6
+547,Diabetes,pedigree,1.034
+547,Diabetes,age,53
+548,No diabetes,pregnancies,4
+548,No diabetes,glucose,131
+548,No diabetes,blood_pressure,68
+548,No diabetes,skin_thickness,21
+548,No diabetes,insulin,166
+548,No diabetes,bmi,33.1
+548,No diabetes,pedigree,0.16
+548,No diabetes,age,28
+549,No diabetes,pregnancies,1
+549,No diabetes,glucose,164
+549,No diabetes,blood_pressure,82
+549,No diabetes,skin_thickness,43
+549,No diabetes,insulin,67
+549,No diabetes,bmi,32.8
+549,No diabetes,pedigree,0.341
+549,No diabetes,age,50
+550,No diabetes,pregnancies,4
+550,No diabetes,glucose,189
+550,No diabetes,blood_pressure,110
+550,No diabetes,skin_thickness,31
+550,No diabetes,insulin,NA
+550,No diabetes,bmi,28.5
+550,No diabetes,pedigree,0.68
+550,No diabetes,age,37
+551,No diabetes,pregnancies,1
+551,No diabetes,glucose,116
+551,No diabetes,blood_pressure,70
+551,No diabetes,skin_thickness,28
+551,No diabetes,insulin,NA
+551,No diabetes,bmi,27.4
+551,No diabetes,pedigree,0.204
+551,No diabetes,age,21
+552,No diabetes,pregnancies,3
+552,No diabetes,glucose,84
+552,No diabetes,blood_pressure,68
+552,No diabetes,skin_thickness,30
+552,No diabetes,insulin,106
+552,No diabetes,bmi,31.9
+552,No diabetes,pedigree,0.591
+552,No diabetes,age,25
+553,No diabetes,pregnancies,6
+553,No diabetes,glucose,114
+553,No diabetes,blood_pressure,88
+553,No diabetes,skin_thickness,NA
+553,No diabetes,insulin,NA
+553,No diabetes,bmi,27.8
+553,No diabetes,pedigree,0.247
+553,No diabetes,age,66
+554,No diabetes,pregnancies,1
+554,No diabetes,glucose,88
+554,No diabetes,blood_pressure,62
+554,No diabetes,skin_thickness,24
+554,No diabetes,insulin,44
+554,No diabetes,bmi,29.9
+554,No diabetes,pedigree,0.422
+554,No diabetes,age,23
+555,No diabetes,pregnancies,1
+555,No diabetes,glucose,84
+555,No diabetes,blood_pressure,64
+555,No diabetes,skin_thickness,23
+555,No diabetes,insulin,115
+555,No diabetes,bmi,36.9
+555,No diabetes,pedigree,0.471
+555,No diabetes,age,28
+556,No diabetes,pregnancies,7
+556,No diabetes,glucose,124
+556,No diabetes,blood_pressure,70
+556,No diabetes,skin_thickness,33
+556,No diabetes,insulin,215
+556,No diabetes,bmi,25.5
+556,No diabetes,pedigree,0.161
+556,No diabetes,age,37
+557,No diabetes,pregnancies,1
+557,No diabetes,glucose,97
+557,No diabetes,blood_pressure,70
+557,No diabetes,skin_thickness,40
+557,No diabetes,insulin,NA
+557,No diabetes,bmi,38.1
+557,No diabetes,pedigree,0.218
+557,No diabetes,age,30
+558,No diabetes,pregnancies,8
+558,No diabetes,glucose,110
+558,No diabetes,blood_pressure,76
+558,No diabetes,skin_thickness,NA
+558,No diabetes,insulin,NA
+558,No diabetes,bmi,27.8
+558,No diabetes,pedigree,0.237
+558,No diabetes,age,58
+559,No diabetes,pregnancies,11
+559,No diabetes,glucose,103
+559,No diabetes,blood_pressure,68
+559,No diabetes,skin_thickness,40
+559,No diabetes,insulin,NA
+559,No diabetes,bmi,46.2
+559,No diabetes,pedigree,0.126
+559,No diabetes,age,42
+560,No diabetes,pregnancies,11
+560,No diabetes,glucose,85
+560,No diabetes,blood_pressure,74
+560,No diabetes,skin_thickness,NA
+560,No diabetes,insulin,NA
+560,No diabetes,bmi,30.1
+560,No diabetes,pedigree,0.3
+560,No diabetes,age,35
+561,Diabetes,pregnancies,6
+561,Diabetes,glucose,125
+561,Diabetes,blood_pressure,76
+561,Diabetes,skin_thickness,NA
+561,Diabetes,insulin,NA
+561,Diabetes,bmi,33.8
+561,Diabetes,pedigree,0.121
+561,Diabetes,age,54
+562,Diabetes,pregnancies,0
+562,Diabetes,glucose,198
+562,Diabetes,blood_pressure,66
+562,Diabetes,skin_thickness,32
+562,Diabetes,insulin,274
+562,Diabetes,bmi,41.3
+562,Diabetes,pedigree,0.502
+562,Diabetes,age,28
+563,No diabetes,pregnancies,1
+563,No diabetes,glucose,87
+563,No diabetes,blood_pressure,68
+563,No diabetes,skin_thickness,34
+563,No diabetes,insulin,77
+563,No diabetes,bmi,37.6
+563,No diabetes,pedigree,0.401
+563,No diabetes,age,24
+564,No diabetes,pregnancies,6
+564,No diabetes,glucose,99
+564,No diabetes,blood_pressure,60
+564,No diabetes,skin_thickness,19
+564,No diabetes,insulin,54
+564,No diabetes,bmi,26.9
+564,No diabetes,pedigree,0.497
+564,No diabetes,age,32
+565,No diabetes,pregnancies,0
+565,No diabetes,glucose,91
+565,No diabetes,blood_pressure,80
+565,No diabetes,skin_thickness,NA
+565,No diabetes,insulin,NA
+565,No diabetes,bmi,32.4
+565,No diabetes,pedigree,0.601
+565,No diabetes,age,27
+566,No diabetes,pregnancies,2
+566,No diabetes,glucose,95
+566,No diabetes,blood_pressure,54
+566,No diabetes,skin_thickness,14
+566,No diabetes,insulin,88
+566,No diabetes,bmi,26.1
+566,No diabetes,pedigree,0.748
+566,No diabetes,age,22
+567,No diabetes,pregnancies,1
+567,No diabetes,glucose,99
+567,No diabetes,blood_pressure,72
+567,No diabetes,skin_thickness,30
+567,No diabetes,insulin,18
+567,No diabetes,bmi,38.6
+567,No diabetes,pedigree,0.412
+567,No diabetes,age,21
+568,No diabetes,pregnancies,6
+568,No diabetes,glucose,92
+568,No diabetes,blood_pressure,62
+568,No diabetes,skin_thickness,32
+568,No diabetes,insulin,126
+568,No diabetes,bmi,32
+568,No diabetes,pedigree,0.085
+568,No diabetes,age,46
+569,No diabetes,pregnancies,4
+569,No diabetes,glucose,154
+569,No diabetes,blood_pressure,72
+569,No diabetes,skin_thickness,29
+569,No diabetes,insulin,126
+569,No diabetes,bmi,31.3
+569,No diabetes,pedigree,0.338
+569,No diabetes,age,37
+570,Diabetes,pregnancies,0
+570,Diabetes,glucose,121
+570,Diabetes,blood_pressure,66
+570,Diabetes,skin_thickness,30
+570,Diabetes,insulin,165
+570,Diabetes,bmi,34.3
+570,Diabetes,pedigree,0.203
+570,Diabetes,age,33
+571,No diabetes,pregnancies,3
+571,No diabetes,glucose,78
+571,No diabetes,blood_pressure,70
+571,No diabetes,skin_thickness,NA
+571,No diabetes,insulin,NA
+571,No diabetes,bmi,32.5
+571,No diabetes,pedigree,0.27
+571,No diabetes,age,39
+572,No diabetes,pregnancies,2
+572,No diabetes,glucose,130
+572,No diabetes,blood_pressure,96
+572,No diabetes,skin_thickness,NA
+572,No diabetes,insulin,NA
+572,No diabetes,bmi,22.6
+572,No diabetes,pedigree,0.268
+572,No diabetes,age,21
+573,No diabetes,pregnancies,3
+573,No diabetes,glucose,111
+573,No diabetes,blood_pressure,58
+573,No diabetes,skin_thickness,31
+573,No diabetes,insulin,44
+573,No diabetes,bmi,29.5
+573,No diabetes,pedigree,0.43
+573,No diabetes,age,22
+574,No diabetes,pregnancies,2
+574,No diabetes,glucose,98
+574,No diabetes,blood_pressure,60
+574,No diabetes,skin_thickness,17
+574,No diabetes,insulin,120
+574,No diabetes,bmi,34.7
+574,No diabetes,pedigree,0.198
+574,No diabetes,age,22
+575,No diabetes,pregnancies,1
+575,No diabetes,glucose,143
+575,No diabetes,blood_pressure,86
+575,No diabetes,skin_thickness,30
+575,No diabetes,insulin,330
+575,No diabetes,bmi,30.1
+575,No diabetes,pedigree,0.892
+575,No diabetes,age,23
+576,No diabetes,pregnancies,1
+576,No diabetes,glucose,119
+576,No diabetes,blood_pressure,44
+576,No diabetes,skin_thickness,47
+576,No diabetes,insulin,63
+576,No diabetes,bmi,35.5
+576,No diabetes,pedigree,0.28
+576,No diabetes,age,25
+577,No diabetes,pregnancies,6
+577,No diabetes,glucose,108
+577,No diabetes,blood_pressure,44
+577,No diabetes,skin_thickness,20
+577,No diabetes,insulin,130
+577,No diabetes,bmi,24
+577,No diabetes,pedigree,0.813
+577,No diabetes,age,35
+578,Diabetes,pregnancies,2
+578,Diabetes,glucose,118
+578,Diabetes,blood_pressure,80
+578,Diabetes,skin_thickness,NA
+578,Diabetes,insulin,NA
+578,Diabetes,bmi,42.9
+578,Diabetes,pedigree,0.693
+578,Diabetes,age,21
+579,No diabetes,pregnancies,10
+579,No diabetes,glucose,133
+579,No diabetes,blood_pressure,68
+579,No diabetes,skin_thickness,NA
+579,No diabetes,insulin,NA
+579,No diabetes,bmi,27
+579,No diabetes,pedigree,0.245
+579,No diabetes,age,36
+580,Diabetes,pregnancies,2
+580,Diabetes,glucose,197
+580,Diabetes,blood_pressure,70
+580,Diabetes,skin_thickness,99
+580,Diabetes,insulin,NA
+580,Diabetes,bmi,34.7
+580,Diabetes,pedigree,0.575
+580,Diabetes,age,62
+581,Diabetes,pregnancies,0
+581,Diabetes,glucose,151
+581,Diabetes,blood_pressure,90
+581,Diabetes,skin_thickness,46
+581,Diabetes,insulin,NA
+581,Diabetes,bmi,42.1
+581,Diabetes,pedigree,0.371
+581,Diabetes,age,21
+582,No diabetes,pregnancies,6
+582,No diabetes,glucose,109
+582,No diabetes,blood_pressure,60
+582,No diabetes,skin_thickness,27
+582,No diabetes,insulin,NA
+582,No diabetes,bmi,25
+582,No diabetes,pedigree,0.206
+582,No diabetes,age,27
+583,No diabetes,pregnancies,12
+583,No diabetes,glucose,121
+583,No diabetes,blood_pressure,78
+583,No diabetes,skin_thickness,17
+583,No diabetes,insulin,NA
+583,No diabetes,bmi,26.5
+583,No diabetes,pedigree,0.259
+583,No diabetes,age,62
+584,No diabetes,pregnancies,8
+584,No diabetes,glucose,100
+584,No diabetes,blood_pressure,76
+584,No diabetes,skin_thickness,NA
+584,No diabetes,insulin,NA
+584,No diabetes,bmi,38.7
+584,No diabetes,pedigree,0.19
+584,No diabetes,age,42
+585,Diabetes,pregnancies,8
+585,Diabetes,glucose,124
+585,Diabetes,blood_pressure,76
+585,Diabetes,skin_thickness,24
+585,Diabetes,insulin,600
+585,Diabetes,bmi,28.7
+585,Diabetes,pedigree,0.687
+585,Diabetes,age,52
+586,No diabetes,pregnancies,1
+586,No diabetes,glucose,93
+586,No diabetes,blood_pressure,56
+586,No diabetes,skin_thickness,11
+586,No diabetes,insulin,NA
+586,No diabetes,bmi,22.5
+586,No diabetes,pedigree,0.417
+586,No diabetes,age,22
+587,Diabetes,pregnancies,8
+587,Diabetes,glucose,143
+587,Diabetes,blood_pressure,66
+587,Diabetes,skin_thickness,NA
+587,Diabetes,insulin,NA
+587,Diabetes,bmi,34.9
+587,Diabetes,pedigree,0.129
+587,Diabetes,age,41
+588,No diabetes,pregnancies,6
+588,No diabetes,glucose,103
+588,No diabetes,blood_pressure,66
+588,No diabetes,skin_thickness,NA
+588,No diabetes,insulin,NA
+588,No diabetes,bmi,24.3
+588,No diabetes,pedigree,0.249
+588,No diabetes,age,29
+589,Diabetes,pregnancies,3
+589,Diabetes,glucose,176
+589,Diabetes,blood_pressure,86
+589,Diabetes,skin_thickness,27
+589,Diabetes,insulin,156
+589,Diabetes,bmi,33.3
+589,Diabetes,pedigree,1.154
+589,Diabetes,age,52
+590,No diabetes,pregnancies,0
+590,No diabetes,glucose,73
+590,No diabetes,blood_pressure,NA
+590,No diabetes,skin_thickness,NA
+590,No diabetes,insulin,NA
+590,No diabetes,bmi,21.1
+590,No diabetes,pedigree,0.342
+590,No diabetes,age,25
+591,Diabetes,pregnancies,11
+591,Diabetes,glucose,111
+591,Diabetes,blood_pressure,84
+591,Diabetes,skin_thickness,40
+591,Diabetes,insulin,NA
+591,Diabetes,bmi,46.8
+591,Diabetes,pedigree,0.925
+591,Diabetes,age,45
+592,No diabetes,pregnancies,2
+592,No diabetes,glucose,112
+592,No diabetes,blood_pressure,78
+592,No diabetes,skin_thickness,50
+592,No diabetes,insulin,140
+592,No diabetes,bmi,39.4
+592,No diabetes,pedigree,0.175
+592,No diabetes,age,24
+593,Diabetes,pregnancies,3
+593,Diabetes,glucose,132
+593,Diabetes,blood_pressure,80
+593,Diabetes,skin_thickness,NA
+593,Diabetes,insulin,NA
+593,Diabetes,bmi,34.4
+593,Diabetes,pedigree,0.402
+593,Diabetes,age,44
+594,No diabetes,pregnancies,2
+594,No diabetes,glucose,82
+594,No diabetes,blood_pressure,52
+594,No diabetes,skin_thickness,22
+594,No diabetes,insulin,115
+594,No diabetes,bmi,28.5
+594,No diabetes,pedigree,1.699
+594,No diabetes,age,25
+595,No diabetes,pregnancies,6
+595,No diabetes,glucose,123
+595,No diabetes,blood_pressure,72
+595,No diabetes,skin_thickness,45
+595,No diabetes,insulin,230
+595,No diabetes,bmi,33.6
+595,No diabetes,pedigree,0.733
+595,No diabetes,age,34
+596,Diabetes,pregnancies,0
+596,Diabetes,glucose,188
+596,Diabetes,blood_pressure,82
+596,Diabetes,skin_thickness,14
+596,Diabetes,insulin,185
+596,Diabetes,bmi,32
+596,Diabetes,pedigree,0.682
+596,Diabetes,age,22
+597,No diabetes,pregnancies,0
+597,No diabetes,glucose,67
+597,No diabetes,blood_pressure,76
+597,No diabetes,skin_thickness,NA
+597,No diabetes,insulin,NA
+597,No diabetes,bmi,45.3
+597,No diabetes,pedigree,0.194
+597,No diabetes,age,46
+598,No diabetes,pregnancies,1
+598,No diabetes,glucose,89
+598,No diabetes,blood_pressure,24
+598,No diabetes,skin_thickness,19
+598,No diabetes,insulin,25
+598,No diabetes,bmi,27.8
+598,No diabetes,pedigree,0.559
+598,No diabetes,age,21
+599,Diabetes,pregnancies,1
+599,Diabetes,glucose,173
+599,Diabetes,blood_pressure,74
+599,Diabetes,skin_thickness,NA
+599,Diabetes,insulin,NA
+599,Diabetes,bmi,36.8
+599,Diabetes,pedigree,0.088
+599,Diabetes,age,38
+600,No diabetes,pregnancies,1
+600,No diabetes,glucose,109
+600,No diabetes,blood_pressure,38
+600,No diabetes,skin_thickness,18
+600,No diabetes,insulin,120
+600,No diabetes,bmi,23.1
+600,No diabetes,pedigree,0.407
+600,No diabetes,age,26
+601,No diabetes,pregnancies,1
+601,No diabetes,glucose,108
+601,No diabetes,blood_pressure,88
+601,No diabetes,skin_thickness,19
+601,No diabetes,insulin,NA
+601,No diabetes,bmi,27.1
+601,No diabetes,pedigree,0.4
+601,No diabetes,age,24
+602,No diabetes,pregnancies,6
+602,No diabetes,glucose,96
+602,No diabetes,blood_pressure,NA
+602,No diabetes,skin_thickness,NA
+602,No diabetes,insulin,NA
+602,No diabetes,bmi,23.7
+602,No diabetes,pedigree,0.19
+602,No diabetes,age,28
+603,No diabetes,pregnancies,1
+603,No diabetes,glucose,124
+603,No diabetes,blood_pressure,74
+603,No diabetes,skin_thickness,36
+603,No diabetes,insulin,NA
+603,No diabetes,bmi,27.8
+603,No diabetes,pedigree,0.1
+603,No diabetes,age,30
+604,Diabetes,pregnancies,7
+604,Diabetes,glucose,150
+604,Diabetes,blood_pressure,78
+604,Diabetes,skin_thickness,29
+604,Diabetes,insulin,126
+604,Diabetes,bmi,35.2
+604,Diabetes,pedigree,0.692
+604,Diabetes,age,54
+605,Diabetes,pregnancies,4
+605,Diabetes,glucose,183
+605,Diabetes,blood_pressure,NA
+605,Diabetes,skin_thickness,NA
+605,Diabetes,insulin,NA
+605,Diabetes,bmi,28.4
+605,Diabetes,pedigree,0.212
+605,Diabetes,age,36
+606,No diabetes,pregnancies,1
+606,No diabetes,glucose,124
+606,No diabetes,blood_pressure,60
+606,No diabetes,skin_thickness,32
+606,No diabetes,insulin,NA
+606,No diabetes,bmi,35.8
+606,No diabetes,pedigree,0.514
+606,No diabetes,age,21
+607,Diabetes,pregnancies,1
+607,Diabetes,glucose,181
+607,Diabetes,blood_pressure,78
+607,Diabetes,skin_thickness,42
+607,Diabetes,insulin,293
+607,Diabetes,bmi,40
+607,Diabetes,pedigree,1.258
+607,Diabetes,age,22
+608,No diabetes,pregnancies,1
+608,No diabetes,glucose,92
+608,No diabetes,blood_pressure,62
+608,No diabetes,skin_thickness,25
+608,No diabetes,insulin,41
+608,No diabetes,bmi,19.5
+608,No diabetes,pedigree,0.482
+608,No diabetes,age,25
+609,No diabetes,pregnancies,0
+609,No diabetes,glucose,152
+609,No diabetes,blood_pressure,82
+609,No diabetes,skin_thickness,39
+609,No diabetes,insulin,272
+609,No diabetes,bmi,41.5
+609,No diabetes,pedigree,0.27
+609,No diabetes,age,27
+610,No diabetes,pregnancies,1
+610,No diabetes,glucose,111
+610,No diabetes,blood_pressure,62
+610,No diabetes,skin_thickness,13
+610,No diabetes,insulin,182
+610,No diabetes,bmi,24
+610,No diabetes,pedigree,0.138
+610,No diabetes,age,23
+611,No diabetes,pregnancies,3
+611,No diabetes,glucose,106
+611,No diabetes,blood_pressure,54
+611,No diabetes,skin_thickness,21
+611,No diabetes,insulin,158
+611,No diabetes,bmi,30.9
+611,No diabetes,pedigree,0.292
+611,No diabetes,age,24
+612,Diabetes,pregnancies,3
+612,Diabetes,glucose,174
+612,Diabetes,blood_pressure,58
+612,Diabetes,skin_thickness,22
+612,Diabetes,insulin,194
+612,Diabetes,bmi,32.9
+612,Diabetes,pedigree,0.593
+612,Diabetes,age,36
+613,Diabetes,pregnancies,7
+613,Diabetes,glucose,168
+613,Diabetes,blood_pressure,88
+613,Diabetes,skin_thickness,42
+613,Diabetes,insulin,321
+613,Diabetes,bmi,38.2
+613,Diabetes,pedigree,0.787
+613,Diabetes,age,40
+614,No diabetes,pregnancies,6
+614,No diabetes,glucose,105
+614,No diabetes,blood_pressure,80
+614,No diabetes,skin_thickness,28
+614,No diabetes,insulin,NA
+614,No diabetes,bmi,32.5
+614,No diabetes,pedigree,0.878
+614,No diabetes,age,26
+615,Diabetes,pregnancies,11
+615,Diabetes,glucose,138
+615,Diabetes,blood_pressure,74
+615,Diabetes,skin_thickness,26
+615,Diabetes,insulin,144
+615,Diabetes,bmi,36.1
+615,Diabetes,pedigree,0.557
+615,Diabetes,age,50
+616,No diabetes,pregnancies,3
+616,No diabetes,glucose,106
+616,No diabetes,blood_pressure,72
+616,No diabetes,skin_thickness,NA
+616,No diabetes,insulin,NA
+616,No diabetes,bmi,25.8
+616,No diabetes,pedigree,0.207
+616,No diabetes,age,27
+617,No diabetes,pregnancies,6
+617,No diabetes,glucose,117
+617,No diabetes,blood_pressure,96
+617,No diabetes,skin_thickness,NA
+617,No diabetes,insulin,NA
+617,No diabetes,bmi,28.7
+617,No diabetes,pedigree,0.157
+617,No diabetes,age,30
+618,No diabetes,pregnancies,2
+618,No diabetes,glucose,68
+618,No diabetes,blood_pressure,62
+618,No diabetes,skin_thickness,13
+618,No diabetes,insulin,15
+618,No diabetes,bmi,20.1
+618,No diabetes,pedigree,0.257
+618,No diabetes,age,23
+619,Diabetes,pregnancies,9
+619,Diabetes,glucose,112
+619,Diabetes,blood_pressure,82
+619,Diabetes,skin_thickness,24
+619,Diabetes,insulin,NA
+619,Diabetes,bmi,28.2
+619,Diabetes,pedigree,1.282
+619,Diabetes,age,50
+620,Diabetes,pregnancies,0
+620,Diabetes,glucose,119
+620,Diabetes,blood_pressure,NA
+620,Diabetes,skin_thickness,NA
+620,Diabetes,insulin,NA
+620,Diabetes,bmi,32.4
+620,Diabetes,pedigree,0.141
+620,Diabetes,age,24
+621,No diabetes,pregnancies,2
+621,No diabetes,glucose,112
+621,No diabetes,blood_pressure,86
+621,No diabetes,skin_thickness,42
+621,No diabetes,insulin,160
+621,No diabetes,bmi,38.4
+621,No diabetes,pedigree,0.246
+621,No diabetes,age,28
+622,No diabetes,pregnancies,2
+622,No diabetes,glucose,92
+622,No diabetes,blood_pressure,76
+622,No diabetes,skin_thickness,20
+622,No diabetes,insulin,NA
+622,No diabetes,bmi,24.2
+622,No diabetes,pedigree,1.698
+622,No diabetes,age,28
+623,No diabetes,pregnancies,6
+623,No diabetes,glucose,183
+623,No diabetes,blood_pressure,94
+623,No diabetes,skin_thickness,NA
+623,No diabetes,insulin,NA
+623,No diabetes,bmi,40.8
+623,No diabetes,pedigree,1.461
+623,No diabetes,age,45
+624,No diabetes,pregnancies,0
+624,No diabetes,glucose,94
+624,No diabetes,blood_pressure,70
+624,No diabetes,skin_thickness,27
+624,No diabetes,insulin,115
+624,No diabetes,bmi,43.5
+624,No diabetes,pedigree,0.347
+624,No diabetes,age,21
+625,No diabetes,pregnancies,2
+625,No diabetes,glucose,108
+625,No diabetes,blood_pressure,64
+625,No diabetes,skin_thickness,NA
+625,No diabetes,insulin,NA
+625,No diabetes,bmi,30.8
+625,No diabetes,pedigree,0.158
+625,No diabetes,age,21
+626,No diabetes,pregnancies,4
+626,No diabetes,glucose,90
+626,No diabetes,blood_pressure,88
+626,No diabetes,skin_thickness,47
+626,No diabetes,insulin,54
+626,No diabetes,bmi,37.7
+626,No diabetes,pedigree,0.362
+626,No diabetes,age,29
+627,No diabetes,pregnancies,0
+627,No diabetes,glucose,125
+627,No diabetes,blood_pressure,68
+627,No diabetes,skin_thickness,NA
+627,No diabetes,insulin,NA
+627,No diabetes,bmi,24.7
+627,No diabetes,pedigree,0.206
+627,No diabetes,age,21
+628,No diabetes,pregnancies,0
+628,No diabetes,glucose,132
+628,No diabetes,blood_pressure,78
+628,No diabetes,skin_thickness,NA
+628,No diabetes,insulin,NA
+628,No diabetes,bmi,32.4
+628,No diabetes,pedigree,0.393
+628,No diabetes,age,21
+629,No diabetes,pregnancies,5
+629,No diabetes,glucose,128
+629,No diabetes,blood_pressure,80
+629,No diabetes,skin_thickness,NA
+629,No diabetes,insulin,NA
+629,No diabetes,bmi,34.6
+629,No diabetes,pedigree,0.144
+629,No diabetes,age,45
+630,No diabetes,pregnancies,4
+630,No diabetes,glucose,94
+630,No diabetes,blood_pressure,65
+630,No diabetes,skin_thickness,22
+630,No diabetes,insulin,NA
+630,No diabetes,bmi,24.7
+630,No diabetes,pedigree,0.148
+630,No diabetes,age,21
+631,Diabetes,pregnancies,7
+631,Diabetes,glucose,114
+631,Diabetes,blood_pressure,64
+631,Diabetes,skin_thickness,NA
+631,Diabetes,insulin,NA
+631,Diabetes,bmi,27.4
+631,Diabetes,pedigree,0.732
+631,Diabetes,age,34
+632,No diabetes,pregnancies,0
+632,No diabetes,glucose,102
+632,No diabetes,blood_pressure,78
+632,No diabetes,skin_thickness,40
+632,No diabetes,insulin,90
+632,No diabetes,bmi,34.5
+632,No diabetes,pedigree,0.238
+632,No diabetes,age,24
+633,No diabetes,pregnancies,2
+633,No diabetes,glucose,111
+633,No diabetes,blood_pressure,60
+633,No diabetes,skin_thickness,NA
+633,No diabetes,insulin,NA
+633,No diabetes,bmi,26.2
+633,No diabetes,pedigree,0.343
+633,No diabetes,age,23
+634,No diabetes,pregnancies,1
+634,No diabetes,glucose,128
+634,No diabetes,blood_pressure,82
+634,No diabetes,skin_thickness,17
+634,No diabetes,insulin,183
+634,No diabetes,bmi,27.5
+634,No diabetes,pedigree,0.115
+634,No diabetes,age,22
+635,No diabetes,pregnancies,10
+635,No diabetes,glucose,92
+635,No diabetes,blood_pressure,62
+635,No diabetes,skin_thickness,NA
+635,No diabetes,insulin,NA
+635,No diabetes,bmi,25.9
+635,No diabetes,pedigree,0.167
+635,No diabetes,age,31
+636,Diabetes,pregnancies,13
+636,Diabetes,glucose,104
+636,Diabetes,blood_pressure,72
+636,Diabetes,skin_thickness,NA
+636,Diabetes,insulin,NA
+636,Diabetes,bmi,31.2
+636,Diabetes,pedigree,0.465
+636,Diabetes,age,38
+637,No diabetes,pregnancies,5
+637,No diabetes,glucose,104
+637,No diabetes,blood_pressure,74
+637,No diabetes,skin_thickness,NA
+637,No diabetes,insulin,NA
+637,No diabetes,bmi,28.8
+637,No diabetes,pedigree,0.153
+637,No diabetes,age,48
+638,No diabetes,pregnancies,2
+638,No diabetes,glucose,94
+638,No diabetes,blood_pressure,76
+638,No diabetes,skin_thickness,18
+638,No diabetes,insulin,66
+638,No diabetes,bmi,31.6
+638,No diabetes,pedigree,0.649
+638,No diabetes,age,23
+639,Diabetes,pregnancies,7
+639,Diabetes,glucose,97
+639,Diabetes,blood_pressure,76
+639,Diabetes,skin_thickness,32
+639,Diabetes,insulin,91
+639,Diabetes,bmi,40.9
+639,Diabetes,pedigree,0.871
+639,Diabetes,age,32
+640,No diabetes,pregnancies,1
+640,No diabetes,glucose,100
+640,No diabetes,blood_pressure,74
+640,No diabetes,skin_thickness,12
+640,No diabetes,insulin,46
+640,No diabetes,bmi,19.5
+640,No diabetes,pedigree,0.149
+640,No diabetes,age,28
+641,No diabetes,pregnancies,0
+641,No diabetes,glucose,102
+641,No diabetes,blood_pressure,86
+641,No diabetes,skin_thickness,17
+641,No diabetes,insulin,105
+641,No diabetes,bmi,29.3
+641,No diabetes,pedigree,0.695
+641,No diabetes,age,27
+642,No diabetes,pregnancies,4
+642,No diabetes,glucose,128
+642,No diabetes,blood_pressure,70
+642,No diabetes,skin_thickness,NA
+642,No diabetes,insulin,NA
+642,No diabetes,bmi,34.3
+642,No diabetes,pedigree,0.303
+642,No diabetes,age,24
+643,Diabetes,pregnancies,6
+643,Diabetes,glucose,147
+643,Diabetes,blood_pressure,80
+643,Diabetes,skin_thickness,NA
+643,Diabetes,insulin,NA
+643,Diabetes,bmi,29.5
+643,Diabetes,pedigree,0.178
+643,Diabetes,age,50
+644,No diabetes,pregnancies,4
+644,No diabetes,glucose,90
+644,No diabetes,blood_pressure,NA
+644,No diabetes,skin_thickness,NA
+644,No diabetes,insulin,NA
+644,No diabetes,bmi,28
+644,No diabetes,pedigree,0.61
+644,No diabetes,age,31
+645,No diabetes,pregnancies,3
+645,No diabetes,glucose,103
+645,No diabetes,blood_pressure,72
+645,No diabetes,skin_thickness,30
+645,No diabetes,insulin,152
+645,No diabetes,bmi,27.6
+645,No diabetes,pedigree,0.73
+645,No diabetes,age,27
+646,No diabetes,pregnancies,2
+646,No diabetes,glucose,157
+646,No diabetes,blood_pressure,74
+646,No diabetes,skin_thickness,35
+646,No diabetes,insulin,440
+646,No diabetes,bmi,39.4
+646,No diabetes,pedigree,0.134
+646,No diabetes,age,30
+647,Diabetes,pregnancies,1
+647,Diabetes,glucose,167
+647,Diabetes,blood_pressure,74
+647,Diabetes,skin_thickness,17
+647,Diabetes,insulin,144
+647,Diabetes,bmi,23.4
+647,Diabetes,pedigree,0.447
+647,Diabetes,age,33
+648,Diabetes,pregnancies,0
+648,Diabetes,glucose,179
+648,Diabetes,blood_pressure,50
+648,Diabetes,skin_thickness,36
+648,Diabetes,insulin,159
+648,Diabetes,bmi,37.8
+648,Diabetes,pedigree,0.455
+648,Diabetes,age,22
+649,Diabetes,pregnancies,11
+649,Diabetes,glucose,136
+649,Diabetes,blood_pressure,84
+649,Diabetes,skin_thickness,35
+649,Diabetes,insulin,130
+649,Diabetes,bmi,28.3
+649,Diabetes,pedigree,0.26
+649,Diabetes,age,42
+650,No diabetes,pregnancies,0
+650,No diabetes,glucose,107
+650,No diabetes,blood_pressure,60
+650,No diabetes,skin_thickness,25
+650,No diabetes,insulin,NA
+650,No diabetes,bmi,26.4
+650,No diabetes,pedigree,0.133
+650,No diabetes,age,23
+651,No diabetes,pregnancies,1
+651,No diabetes,glucose,91
+651,No diabetes,blood_pressure,54
+651,No diabetes,skin_thickness,25
+651,No diabetes,insulin,100
+651,No diabetes,bmi,25.2
+651,No diabetes,pedigree,0.234
+651,No diabetes,age,23
+652,No diabetes,pregnancies,1
+652,No diabetes,glucose,117
+652,No diabetes,blood_pressure,60
+652,No diabetes,skin_thickness,23
+652,No diabetes,insulin,106
+652,No diabetes,bmi,33.8
+652,No diabetes,pedigree,0.466
+652,No diabetes,age,27
+653,No diabetes,pregnancies,5
+653,No diabetes,glucose,123
+653,No diabetes,blood_pressure,74
+653,No diabetes,skin_thickness,40
+653,No diabetes,insulin,77
+653,No diabetes,bmi,34.1
+653,No diabetes,pedigree,0.269
+653,No diabetes,age,28
+654,No diabetes,pregnancies,2
+654,No diabetes,glucose,120
+654,No diabetes,blood_pressure,54
+654,No diabetes,skin_thickness,NA
+654,No diabetes,insulin,NA
+654,No diabetes,bmi,26.8
+654,No diabetes,pedigree,0.455
+654,No diabetes,age,27
+655,No diabetes,pregnancies,1
+655,No diabetes,glucose,106
+655,No diabetes,blood_pressure,70
+655,No diabetes,skin_thickness,28
+655,No diabetes,insulin,135
+655,No diabetes,bmi,34.2
+655,No diabetes,pedigree,0.142
+655,No diabetes,age,22
+656,Diabetes,pregnancies,2
+656,Diabetes,glucose,155
+656,Diabetes,blood_pressure,52
+656,Diabetes,skin_thickness,27
+656,Diabetes,insulin,540
+656,Diabetes,bmi,38.7
+656,Diabetes,pedigree,0.24
+656,Diabetes,age,25
+657,No diabetes,pregnancies,2
+657,No diabetes,glucose,101
+657,No diabetes,blood_pressure,58
+657,No diabetes,skin_thickness,35
+657,No diabetes,insulin,90
+657,No diabetes,bmi,21.8
+657,No diabetes,pedigree,0.155
+657,No diabetes,age,22
+658,No diabetes,pregnancies,1
+658,No diabetes,glucose,120
+658,No diabetes,blood_pressure,80
+658,No diabetes,skin_thickness,48
+658,No diabetes,insulin,200
+658,No diabetes,bmi,38.9
+658,No diabetes,pedigree,1.162
+658,No diabetes,age,41
+659,No diabetes,pregnancies,11
+659,No diabetes,glucose,127
+659,No diabetes,blood_pressure,106
+659,No diabetes,skin_thickness,NA
+659,No diabetes,insulin,NA
+659,No diabetes,bmi,39
+659,No diabetes,pedigree,0.19
+659,No diabetes,age,51
+660,Diabetes,pregnancies,3
+660,Diabetes,glucose,80
+660,Diabetes,blood_pressure,82
+660,Diabetes,skin_thickness,31
+660,Diabetes,insulin,70
+660,Diabetes,bmi,34.2
+660,Diabetes,pedigree,1.292
+660,Diabetes,age,27
+661,No diabetes,pregnancies,10
+661,No diabetes,glucose,162
+661,No diabetes,blood_pressure,84
+661,No diabetes,skin_thickness,NA
+661,No diabetes,insulin,NA
+661,No diabetes,bmi,27.7
+661,No diabetes,pedigree,0.182
+661,No diabetes,age,54
+662,Diabetes,pregnancies,1
+662,Diabetes,glucose,199
+662,Diabetes,blood_pressure,76
+662,Diabetes,skin_thickness,43
+662,Diabetes,insulin,NA
+662,Diabetes,bmi,42.9
+662,Diabetes,pedigree,1.394
+662,Diabetes,age,22
+663,Diabetes,pregnancies,8
+663,Diabetes,glucose,167
+663,Diabetes,blood_pressure,106
+663,Diabetes,skin_thickness,46
+663,Diabetes,insulin,231
+663,Diabetes,bmi,37.6
+663,Diabetes,pedigree,0.165
+663,Diabetes,age,43
+664,Diabetes,pregnancies,9
+664,Diabetes,glucose,145
+664,Diabetes,blood_pressure,80
+664,Diabetes,skin_thickness,46
+664,Diabetes,insulin,130
+664,Diabetes,bmi,37.9
+664,Diabetes,pedigree,0.637
+664,Diabetes,age,40
+665,Diabetes,pregnancies,6
+665,Diabetes,glucose,115
+665,Diabetes,blood_pressure,60
+665,Diabetes,skin_thickness,39
+665,Diabetes,insulin,NA
+665,Diabetes,bmi,33.7
+665,Diabetes,pedigree,0.245
+665,Diabetes,age,40
+666,No diabetes,pregnancies,1
+666,No diabetes,glucose,112
+666,No diabetes,blood_pressure,80
+666,No diabetes,skin_thickness,45
+666,No diabetes,insulin,132
+666,No diabetes,bmi,34.8
+666,No diabetes,pedigree,0.217
+666,No diabetes,age,24
+667,Diabetes,pregnancies,4
+667,Diabetes,glucose,145
+667,Diabetes,blood_pressure,82
+667,Diabetes,skin_thickness,18
+667,Diabetes,insulin,NA
+667,Diabetes,bmi,32.5
+667,Diabetes,pedigree,0.235
+667,Diabetes,age,70
+668,Diabetes,pregnancies,10
+668,Diabetes,glucose,111
+668,Diabetes,blood_pressure,70
+668,Diabetes,skin_thickness,27
+668,Diabetes,insulin,NA
+668,Diabetes,bmi,27.5
+668,Diabetes,pedigree,0.141
+668,Diabetes,age,40
+669,No diabetes,pregnancies,6
+669,No diabetes,glucose,98
+669,No diabetes,blood_pressure,58
+669,No diabetes,skin_thickness,33
+669,No diabetes,insulin,190
+669,No diabetes,bmi,34
+669,No diabetes,pedigree,0.43
+669,No diabetes,age,43
+670,No diabetes,pregnancies,9
+670,No diabetes,glucose,154
+670,No diabetes,blood_pressure,78
+670,No diabetes,skin_thickness,30
+670,No diabetes,insulin,100
+670,No diabetes,bmi,30.9
+670,No diabetes,pedigree,0.164
+670,No diabetes,age,45
+671,No diabetes,pregnancies,6
+671,No diabetes,glucose,165
+671,No diabetes,blood_pressure,68
+671,No diabetes,skin_thickness,26
+671,No diabetes,insulin,168
+671,No diabetes,bmi,33.6
+671,No diabetes,pedigree,0.631
+671,No diabetes,age,49
+672,No diabetes,pregnancies,1
+672,No diabetes,glucose,99
+672,No diabetes,blood_pressure,58
+672,No diabetes,skin_thickness,10
+672,No diabetes,insulin,NA
+672,No diabetes,bmi,25.4
+672,No diabetes,pedigree,0.551
+672,No diabetes,age,21
+673,No diabetes,pregnancies,10
+673,No diabetes,glucose,68
+673,No diabetes,blood_pressure,106
+673,No diabetes,skin_thickness,23
+673,No diabetes,insulin,49
+673,No diabetes,bmi,35.5
+673,No diabetes,pedigree,0.285
+673,No diabetes,age,47
+674,No diabetes,pregnancies,3
+674,No diabetes,glucose,123
+674,No diabetes,blood_pressure,100
+674,No diabetes,skin_thickness,35
+674,No diabetes,insulin,240
+674,No diabetes,bmi,57.3
+674,No diabetes,pedigree,0.88
+674,No diabetes,age,22
+675,No diabetes,pregnancies,8
+675,No diabetes,glucose,91
+675,No diabetes,blood_pressure,82
+675,No diabetes,skin_thickness,NA
+675,No diabetes,insulin,NA
+675,No diabetes,bmi,35.6
+675,No diabetes,pedigree,0.587
+675,No diabetes,age,68
+676,Diabetes,pregnancies,6
+676,Diabetes,glucose,195
+676,Diabetes,blood_pressure,70
+676,Diabetes,skin_thickness,NA
+676,Diabetes,insulin,NA
+676,Diabetes,bmi,30.9
+676,Diabetes,pedigree,0.328
+676,Diabetes,age,31
+677,Diabetes,pregnancies,9
+677,Diabetes,glucose,156
+677,Diabetes,blood_pressure,86
+677,Diabetes,skin_thickness,NA
+677,Diabetes,insulin,NA
+677,Diabetes,bmi,24.8
+677,Diabetes,pedigree,0.23
+677,Diabetes,age,53
+678,No diabetes,pregnancies,0
+678,No diabetes,glucose,93
+678,No diabetes,blood_pressure,60
+678,No diabetes,skin_thickness,NA
+678,No diabetes,insulin,NA
+678,No diabetes,bmi,35.3
+678,No diabetes,pedigree,0.263
+678,No diabetes,age,25
+679,Diabetes,pregnancies,3
+679,Diabetes,glucose,121
+679,Diabetes,blood_pressure,52
+679,Diabetes,skin_thickness,NA
+679,Diabetes,insulin,NA
+679,Diabetes,bmi,36
+679,Diabetes,pedigree,0.127
+679,Diabetes,age,25
+680,No diabetes,pregnancies,2
+680,No diabetes,glucose,101
+680,No diabetes,blood_pressure,58
+680,No diabetes,skin_thickness,17
+680,No diabetes,insulin,265
+680,No diabetes,bmi,24.2
+680,No diabetes,pedigree,0.614
+680,No diabetes,age,23
+681,No diabetes,pregnancies,2
+681,No diabetes,glucose,56
+681,No diabetes,blood_pressure,56
+681,No diabetes,skin_thickness,28
+681,No diabetes,insulin,45
+681,No diabetes,bmi,24.2
+681,No diabetes,pedigree,0.332
+681,No diabetes,age,22
+682,Diabetes,pregnancies,0
+682,Diabetes,glucose,162
+682,Diabetes,blood_pressure,76
+682,Diabetes,skin_thickness,36
+682,Diabetes,insulin,NA
+682,Diabetes,bmi,49.6
+682,Diabetes,pedigree,0.364
+682,Diabetes,age,26
+683,No diabetes,pregnancies,0
+683,No diabetes,glucose,95
+683,No diabetes,blood_pressure,64
+683,No diabetes,skin_thickness,39
+683,No diabetes,insulin,105
+683,No diabetes,bmi,44.6
+683,No diabetes,pedigree,0.366
+683,No diabetes,age,22
+684,Diabetes,pregnancies,4
+684,Diabetes,glucose,125
+684,Diabetes,blood_pressure,80
+684,Diabetes,skin_thickness,NA
+684,Diabetes,insulin,NA
+684,Diabetes,bmi,32.3
+684,Diabetes,pedigree,0.536
+684,Diabetes,age,27
+685,No diabetes,pregnancies,5
+685,No diabetes,glucose,136
+685,No diabetes,blood_pressure,82
+685,No diabetes,skin_thickness,NA
+685,No diabetes,insulin,NA
+685,No diabetes,bmi,NA
+685,No diabetes,pedigree,0.64
+685,No diabetes,age,69
+686,No diabetes,pregnancies,2
+686,No diabetes,glucose,129
+686,No diabetes,blood_pressure,74
+686,No diabetes,skin_thickness,26
+686,No diabetes,insulin,205
+686,No diabetes,bmi,33.2
+686,No diabetes,pedigree,0.591
+686,No diabetes,age,25
+687,No diabetes,pregnancies,3
+687,No diabetes,glucose,130
+687,No diabetes,blood_pressure,64
+687,No diabetes,skin_thickness,NA
+687,No diabetes,insulin,NA
+687,No diabetes,bmi,23.1
+687,No diabetes,pedigree,0.314
+687,No diabetes,age,22
+688,No diabetes,pregnancies,1
+688,No diabetes,glucose,107
+688,No diabetes,blood_pressure,50
+688,No diabetes,skin_thickness,19
+688,No diabetes,insulin,NA
+688,No diabetes,bmi,28.3
+688,No diabetes,pedigree,0.181
+688,No diabetes,age,29
+689,No diabetes,pregnancies,1
+689,No diabetes,glucose,140
+689,No diabetes,blood_pressure,74
+689,No diabetes,skin_thickness,26
+689,No diabetes,insulin,180
+689,No diabetes,bmi,24.1
+689,No diabetes,pedigree,0.828
+689,No diabetes,age,23
+690,Diabetes,pregnancies,1
+690,Diabetes,glucose,144
+690,Diabetes,blood_pressure,82
+690,Diabetes,skin_thickness,46
+690,Diabetes,insulin,180
+690,Diabetes,bmi,46.1
+690,Diabetes,pedigree,0.335
+690,Diabetes,age,46
+691,No diabetes,pregnancies,8
+691,No diabetes,glucose,107
+691,No diabetes,blood_pressure,80
+691,No diabetes,skin_thickness,NA
+691,No diabetes,insulin,NA
+691,No diabetes,bmi,24.6
+691,No diabetes,pedigree,0.856
+691,No diabetes,age,34
+692,Diabetes,pregnancies,13
+692,Diabetes,glucose,158
+692,Diabetes,blood_pressure,114
+692,Diabetes,skin_thickness,NA
+692,Diabetes,insulin,NA
+692,Diabetes,bmi,42.3
+692,Diabetes,pedigree,0.257
+692,Diabetes,age,44
+693,No diabetes,pregnancies,2
+693,No diabetes,glucose,121
+693,No diabetes,blood_pressure,70
+693,No diabetes,skin_thickness,32
+693,No diabetes,insulin,95
+693,No diabetes,bmi,39.1
+693,No diabetes,pedigree,0.886
+693,No diabetes,age,23
+694,Diabetes,pregnancies,7
+694,Diabetes,glucose,129
+694,Diabetes,blood_pressure,68
+694,Diabetes,skin_thickness,49
+694,Diabetes,insulin,125
+694,Diabetes,bmi,38.5
+694,Diabetes,pedigree,0.439
+694,Diabetes,age,43
+695,No diabetes,pregnancies,2
+695,No diabetes,glucose,90
+695,No diabetes,blood_pressure,60
+695,No diabetes,skin_thickness,NA
+695,No diabetes,insulin,NA
+695,No diabetes,bmi,23.5
+695,No diabetes,pedigree,0.191
+695,No diabetes,age,25
+696,Diabetes,pregnancies,7
+696,Diabetes,glucose,142
+696,Diabetes,blood_pressure,90
+696,Diabetes,skin_thickness,24
+696,Diabetes,insulin,480
+696,Diabetes,bmi,30.4
+696,Diabetes,pedigree,0.128
+696,Diabetes,age,43
+697,Diabetes,pregnancies,3
+697,Diabetes,glucose,169
+697,Diabetes,blood_pressure,74
+697,Diabetes,skin_thickness,19
+697,Diabetes,insulin,125
+697,Diabetes,bmi,29.9
+697,Diabetes,pedigree,0.268
+697,Diabetes,age,31
+698,No diabetes,pregnancies,0
+698,No diabetes,glucose,99
+698,No diabetes,blood_pressure,NA
+698,No diabetes,skin_thickness,NA
+698,No diabetes,insulin,NA
+698,No diabetes,bmi,25
+698,No diabetes,pedigree,0.253
+698,No diabetes,age,22
+699,No diabetes,pregnancies,4
+699,No diabetes,glucose,127
+699,No diabetes,blood_pressure,88
+699,No diabetes,skin_thickness,11
+699,No diabetes,insulin,155
+699,No diabetes,bmi,34.5
+699,No diabetes,pedigree,0.598
+699,No diabetes,age,28
+700,No diabetes,pregnancies,4
+700,No diabetes,glucose,118
+700,No diabetes,blood_pressure,70
+700,No diabetes,skin_thickness,NA
+700,No diabetes,insulin,NA
+700,No diabetes,bmi,44.5
+700,No diabetes,pedigree,0.904
+700,No diabetes,age,26
+701,No diabetes,pregnancies,2
+701,No diabetes,glucose,122
+701,No diabetes,blood_pressure,76
+701,No diabetes,skin_thickness,27
+701,No diabetes,insulin,200
+701,No diabetes,bmi,35.9
+701,No diabetes,pedigree,0.483
+701,No diabetes,age,26
+702,Diabetes,pregnancies,6
+702,Diabetes,glucose,125
+702,Diabetes,blood_pressure,78
+702,Diabetes,skin_thickness,31
+702,Diabetes,insulin,NA
+702,Diabetes,bmi,27.6
+702,Diabetes,pedigree,0.565
+702,Diabetes,age,49
+703,Diabetes,pregnancies,1
+703,Diabetes,glucose,168
+703,Diabetes,blood_pressure,88
+703,Diabetes,skin_thickness,29
+703,Diabetes,insulin,NA
+703,Diabetes,bmi,35
+703,Diabetes,pedigree,0.905
+703,Diabetes,age,52
+704,No diabetes,pregnancies,2
+704,No diabetes,glucose,129
+704,No diabetes,blood_pressure,NA
+704,No diabetes,skin_thickness,NA
+704,No diabetes,insulin,NA
+704,No diabetes,bmi,38.5
+704,No diabetes,pedigree,0.304
+704,No diabetes,age,41
+705,No diabetes,pregnancies,4
+705,No diabetes,glucose,110
+705,No diabetes,blood_pressure,76
+705,No diabetes,skin_thickness,20
+705,No diabetes,insulin,100
+705,No diabetes,bmi,28.4
+705,No diabetes,pedigree,0.118
+705,No diabetes,age,27
+706,No diabetes,pregnancies,6
+706,No diabetes,glucose,80
+706,No diabetes,blood_pressure,80
+706,No diabetes,skin_thickness,36
+706,No diabetes,insulin,NA
+706,No diabetes,bmi,39.8
+706,No diabetes,pedigree,0.177
+706,No diabetes,age,28
+707,Diabetes,pregnancies,10
+707,Diabetes,glucose,115
+707,Diabetes,blood_pressure,NA
+707,Diabetes,skin_thickness,NA
+707,Diabetes,insulin,NA
+707,Diabetes,bmi,NA
+707,Diabetes,pedigree,0.261
+707,Diabetes,age,30
+708,No diabetes,pregnancies,2
+708,No diabetes,glucose,127
+708,No diabetes,blood_pressure,46
+708,No diabetes,skin_thickness,21
+708,No diabetes,insulin,335
+708,No diabetes,bmi,34.4
+708,No diabetes,pedigree,0.176
+708,No diabetes,age,22
+709,Diabetes,pregnancies,9
+709,Diabetes,glucose,164
+709,Diabetes,blood_pressure,78
+709,Diabetes,skin_thickness,NA
+709,Diabetes,insulin,NA
+709,Diabetes,bmi,32.8
+709,Diabetes,pedigree,0.148
+709,Diabetes,age,45
+710,Diabetes,pregnancies,2
+710,Diabetes,glucose,93
+710,Diabetes,blood_pressure,64
+710,Diabetes,skin_thickness,32
+710,Diabetes,insulin,160
+710,Diabetes,bmi,38
+710,Diabetes,pedigree,0.674
+710,Diabetes,age,23
+711,No diabetes,pregnancies,3
+711,No diabetes,glucose,158
+711,No diabetes,blood_pressure,64
+711,No diabetes,skin_thickness,13
+711,No diabetes,insulin,387
+711,No diabetes,bmi,31.2
+711,No diabetes,pedigree,0.295
+711,No diabetes,age,24
+712,No diabetes,pregnancies,5
+712,No diabetes,glucose,126
+712,No diabetes,blood_pressure,78
+712,No diabetes,skin_thickness,27
+712,No diabetes,insulin,22
+712,No diabetes,bmi,29.6
+712,No diabetes,pedigree,0.439
+712,No diabetes,age,40
+713,Diabetes,pregnancies,10
+713,Diabetes,glucose,129
+713,Diabetes,blood_pressure,62
+713,Diabetes,skin_thickness,36
+713,Diabetes,insulin,NA
+713,Diabetes,bmi,41.2
+713,Diabetes,pedigree,0.441
+713,Diabetes,age,38
+714,No diabetes,pregnancies,0
+714,No diabetes,glucose,134
+714,No diabetes,blood_pressure,58
+714,No diabetes,skin_thickness,20
+714,No diabetes,insulin,291
+714,No diabetes,bmi,26.4
+714,No diabetes,pedigree,0.352
+714,No diabetes,age,21
+715,No diabetes,pregnancies,3
+715,No diabetes,glucose,102
+715,No diabetes,blood_pressure,74
+715,No diabetes,skin_thickness,NA
+715,No diabetes,insulin,NA
+715,No diabetes,bmi,29.5
+715,No diabetes,pedigree,0.121
+715,No diabetes,age,32
+716,Diabetes,pregnancies,7
+716,Diabetes,glucose,187
+716,Diabetes,blood_pressure,50
+716,Diabetes,skin_thickness,33
+716,Diabetes,insulin,392
+716,Diabetes,bmi,33.9
+716,Diabetes,pedigree,0.826
+716,Diabetes,age,34
+717,Diabetes,pregnancies,3
+717,Diabetes,glucose,173
+717,Diabetes,blood_pressure,78
+717,Diabetes,skin_thickness,39
+717,Diabetes,insulin,185
+717,Diabetes,bmi,33.8
+717,Diabetes,pedigree,0.97
+717,Diabetes,age,31
+718,No diabetes,pregnancies,10
+718,No diabetes,glucose,94
+718,No diabetes,blood_pressure,72
+718,No diabetes,skin_thickness,18
+718,No diabetes,insulin,NA
+718,No diabetes,bmi,23.1
+718,No diabetes,pedigree,0.595
+718,No diabetes,age,56
+719,No diabetes,pregnancies,1
+719,No diabetes,glucose,108
+719,No diabetes,blood_pressure,60
+719,No diabetes,skin_thickness,46
+719,No diabetes,insulin,178
+719,No diabetes,bmi,35.5
+719,No diabetes,pedigree,0.415
+719,No diabetes,age,24
+720,Diabetes,pregnancies,5
+720,Diabetes,glucose,97
+720,Diabetes,blood_pressure,76
+720,Diabetes,skin_thickness,27
+720,Diabetes,insulin,NA
+720,Diabetes,bmi,35.6
+720,Diabetes,pedigree,0.378
+720,Diabetes,age,52
+721,No diabetes,pregnancies,4
+721,No diabetes,glucose,83
+721,No diabetes,blood_pressure,86
+721,No diabetes,skin_thickness,19
+721,No diabetes,insulin,NA
+721,No diabetes,bmi,29.3
+721,No diabetes,pedigree,0.317
+721,No diabetes,age,34
+722,No diabetes,pregnancies,1
+722,No diabetes,glucose,114
+722,No diabetes,blood_pressure,66
+722,No diabetes,skin_thickness,36
+722,No diabetes,insulin,200
+722,No diabetes,bmi,38.1
+722,No diabetes,pedigree,0.289
+722,No diabetes,age,21
+723,Diabetes,pregnancies,1
+723,Diabetes,glucose,149
+723,Diabetes,blood_pressure,68
+723,Diabetes,skin_thickness,29
+723,Diabetes,insulin,127
+723,Diabetes,bmi,29.3
+723,Diabetes,pedigree,0.349
+723,Diabetes,age,42
+724,No diabetes,pregnancies,5
+724,No diabetes,glucose,117
+724,No diabetes,blood_pressure,86
+724,No diabetes,skin_thickness,30
+724,No diabetes,insulin,105
+724,No diabetes,bmi,39.1
+724,No diabetes,pedigree,0.251
+724,No diabetes,age,42
+725,No diabetes,pregnancies,1
+725,No diabetes,glucose,111
+725,No diabetes,blood_pressure,94
+725,No diabetes,skin_thickness,NA
+725,No diabetes,insulin,NA
+725,No diabetes,bmi,32.8
+725,No diabetes,pedigree,0.265
+725,No diabetes,age,45
+726,No diabetes,pregnancies,4
+726,No diabetes,glucose,112
+726,No diabetes,blood_pressure,78
+726,No diabetes,skin_thickness,40
+726,No diabetes,insulin,NA
+726,No diabetes,bmi,39.4
+726,No diabetes,pedigree,0.236
+726,No diabetes,age,38
+727,No diabetes,pregnancies,1
+727,No diabetes,glucose,116
+727,No diabetes,blood_pressure,78
+727,No diabetes,skin_thickness,29
+727,No diabetes,insulin,180
+727,No diabetes,bmi,36.1
+727,No diabetes,pedigree,0.496
+727,No diabetes,age,25
+728,No diabetes,pregnancies,0
+728,No diabetes,glucose,141
+728,No diabetes,blood_pressure,84
+728,No diabetes,skin_thickness,26
+728,No diabetes,insulin,NA
+728,No diabetes,bmi,32.4
+728,No diabetes,pedigree,0.433
+728,No diabetes,age,22
+729,No diabetes,pregnancies,2
+729,No diabetes,glucose,175
+729,No diabetes,blood_pressure,88
+729,No diabetes,skin_thickness,NA
+729,No diabetes,insulin,NA
+729,No diabetes,bmi,22.9
+729,No diabetes,pedigree,0.326
+729,No diabetes,age,22
+730,No diabetes,pregnancies,2
+730,No diabetes,glucose,92
+730,No diabetes,blood_pressure,52
+730,No diabetes,skin_thickness,NA
+730,No diabetes,insulin,NA
+730,No diabetes,bmi,30.1
+730,No diabetes,pedigree,0.141
+730,No diabetes,age,22
+731,Diabetes,pregnancies,3
+731,Diabetes,glucose,130
+731,Diabetes,blood_pressure,78
+731,Diabetes,skin_thickness,23
+731,Diabetes,insulin,79
+731,Diabetes,bmi,28.4
+731,Diabetes,pedigree,0.323
+731,Diabetes,age,34
+732,Diabetes,pregnancies,8
+732,Diabetes,glucose,120
+732,Diabetes,blood_pressure,86
+732,Diabetes,skin_thickness,NA
+732,Diabetes,insulin,NA
+732,Diabetes,bmi,28.4
+732,Diabetes,pedigree,0.259
+732,Diabetes,age,22
+733,Diabetes,pregnancies,2
+733,Diabetes,glucose,174
+733,Diabetes,blood_pressure,88
+733,Diabetes,skin_thickness,37
+733,Diabetes,insulin,120
+733,Diabetes,bmi,44.5
+733,Diabetes,pedigree,0.646
+733,Diabetes,age,24
+734,No diabetes,pregnancies,2
+734,No diabetes,glucose,106
+734,No diabetes,blood_pressure,56
+734,No diabetes,skin_thickness,27
+734,No diabetes,insulin,165
+734,No diabetes,bmi,29
+734,No diabetes,pedigree,0.426
+734,No diabetes,age,22
+735,No diabetes,pregnancies,2
+735,No diabetes,glucose,105
+735,No diabetes,blood_pressure,75
+735,No diabetes,skin_thickness,NA
+735,No diabetes,insulin,NA
+735,No diabetes,bmi,23.3
+735,No diabetes,pedigree,0.56
+735,No diabetes,age,53
+736,No diabetes,pregnancies,4
+736,No diabetes,glucose,95
+736,No diabetes,blood_pressure,60
+736,No diabetes,skin_thickness,32
+736,No diabetes,insulin,NA
+736,No diabetes,bmi,35.4
+736,No diabetes,pedigree,0.284
+736,No diabetes,age,28
+737,No diabetes,pregnancies,0
+737,No diabetes,glucose,126
+737,No diabetes,blood_pressure,86
+737,No diabetes,skin_thickness,27
+737,No diabetes,insulin,120
+737,No diabetes,bmi,27.4
+737,No diabetes,pedigree,0.515
+737,No diabetes,age,21
+738,No diabetes,pregnancies,8
+738,No diabetes,glucose,65
+738,No diabetes,blood_pressure,72
+738,No diabetes,skin_thickness,23
+738,No diabetes,insulin,NA
+738,No diabetes,bmi,32
+738,No diabetes,pedigree,0.6
+738,No diabetes,age,42
+739,No diabetes,pregnancies,2
+739,No diabetes,glucose,99
+739,No diabetes,blood_pressure,60
+739,No diabetes,skin_thickness,17
+739,No diabetes,insulin,160
+739,No diabetes,bmi,36.6
+739,No diabetes,pedigree,0.453
+739,No diabetes,age,21
+740,Diabetes,pregnancies,1
+740,Diabetes,glucose,102
+740,Diabetes,blood_pressure,74
+740,Diabetes,skin_thickness,NA
+740,Diabetes,insulin,NA
+740,Diabetes,bmi,39.5
+740,Diabetes,pedigree,0.293
+740,Diabetes,age,42
+741,Diabetes,pregnancies,11
+741,Diabetes,glucose,120
+741,Diabetes,blood_pressure,80
+741,Diabetes,skin_thickness,37
+741,Diabetes,insulin,150
+741,Diabetes,bmi,42.3
+741,Diabetes,pedigree,0.785
+741,Diabetes,age,48
+742,No diabetes,pregnancies,3
+742,No diabetes,glucose,102
+742,No diabetes,blood_pressure,44
+742,No diabetes,skin_thickness,20
+742,No diabetes,insulin,94
+742,No diabetes,bmi,30.8
+742,No diabetes,pedigree,0.4
+742,No diabetes,age,26
+743,No diabetes,pregnancies,1
+743,No diabetes,glucose,109
+743,No diabetes,blood_pressure,58
+743,No diabetes,skin_thickness,18
+743,No diabetes,insulin,116
+743,No diabetes,bmi,28.5
+743,No diabetes,pedigree,0.219
+743,No diabetes,age,22
+744,Diabetes,pregnancies,9
+744,Diabetes,glucose,140
+744,Diabetes,blood_pressure,94
+744,Diabetes,skin_thickness,NA
+744,Diabetes,insulin,NA
+744,Diabetes,bmi,32.7
+744,Diabetes,pedigree,0.734
+744,Diabetes,age,45
+745,No diabetes,pregnancies,13
+745,No diabetes,glucose,153
+745,No diabetes,blood_pressure,88
+745,No diabetes,skin_thickness,37
+745,No diabetes,insulin,140
+745,No diabetes,bmi,40.6
+745,No diabetes,pedigree,1.174
+745,No diabetes,age,39
+746,No diabetes,pregnancies,12
+746,No diabetes,glucose,100
+746,No diabetes,blood_pressure,84
+746,No diabetes,skin_thickness,33
+746,No diabetes,insulin,105
+746,No diabetes,bmi,30
+746,No diabetes,pedigree,0.488
+746,No diabetes,age,46
+747,Diabetes,pregnancies,1
+747,Diabetes,glucose,147
+747,Diabetes,blood_pressure,94
+747,Diabetes,skin_thickness,41
+747,Diabetes,insulin,NA
+747,Diabetes,bmi,49.3
+747,Diabetes,pedigree,0.358
+747,Diabetes,age,27
+748,No diabetes,pregnancies,1
+748,No diabetes,glucose,81
+748,No diabetes,blood_pressure,74
+748,No diabetes,skin_thickness,41
+748,No diabetes,insulin,57
+748,No diabetes,bmi,46.3
+748,No diabetes,pedigree,1.096
+748,No diabetes,age,32
+749,Diabetes,pregnancies,3
+749,Diabetes,glucose,187
+749,Diabetes,blood_pressure,70
+749,Diabetes,skin_thickness,22
+749,Diabetes,insulin,200
+749,Diabetes,bmi,36.4
+749,Diabetes,pedigree,0.408
+749,Diabetes,age,36
+750,Diabetes,pregnancies,6
+750,Diabetes,glucose,162
+750,Diabetes,blood_pressure,62
+750,Diabetes,skin_thickness,NA
+750,Diabetes,insulin,NA
+750,Diabetes,bmi,24.3
+750,Diabetes,pedigree,0.178
+750,Diabetes,age,50
+751,Diabetes,pregnancies,4
+751,Diabetes,glucose,136
+751,Diabetes,blood_pressure,70
+751,Diabetes,skin_thickness,NA
+751,Diabetes,insulin,NA
+751,Diabetes,bmi,31.2
+751,Diabetes,pedigree,1.182
+751,Diabetes,age,22
+752,No diabetes,pregnancies,1
+752,No diabetes,glucose,121
+752,No diabetes,blood_pressure,78
+752,No diabetes,skin_thickness,39
+752,No diabetes,insulin,74
+752,No diabetes,bmi,39
+752,No diabetes,pedigree,0.261
+752,No diabetes,age,28
+753,No diabetes,pregnancies,3
+753,No diabetes,glucose,108
+753,No diabetes,blood_pressure,62
+753,No diabetes,skin_thickness,24
+753,No diabetes,insulin,NA
+753,No diabetes,bmi,26
+753,No diabetes,pedigree,0.223
+753,No diabetes,age,25
+754,Diabetes,pregnancies,0
+754,Diabetes,glucose,181
+754,Diabetes,blood_pressure,88
+754,Diabetes,skin_thickness,44
+754,Diabetes,insulin,510
+754,Diabetes,bmi,43.3
+754,Diabetes,pedigree,0.222
+754,Diabetes,age,26
+755,Diabetes,pregnancies,8
+755,Diabetes,glucose,154
+755,Diabetes,blood_pressure,78
+755,Diabetes,skin_thickness,32
+755,Diabetes,insulin,NA
+755,Diabetes,bmi,32.4
+755,Diabetes,pedigree,0.443
+755,Diabetes,age,45
+756,Diabetes,pregnancies,1
+756,Diabetes,glucose,128
+756,Diabetes,blood_pressure,88
+756,Diabetes,skin_thickness,39
+756,Diabetes,insulin,110
+756,Diabetes,bmi,36.5
+756,Diabetes,pedigree,1.057
+756,Diabetes,age,37
+757,No diabetes,pregnancies,7
+757,No diabetes,glucose,137
+757,No diabetes,blood_pressure,90
+757,No diabetes,skin_thickness,41
+757,No diabetes,insulin,NA
+757,No diabetes,bmi,32
+757,No diabetes,pedigree,0.391
+757,No diabetes,age,39
+758,Diabetes,pregnancies,0
+758,Diabetes,glucose,123
+758,Diabetes,blood_pressure,72
+758,Diabetes,skin_thickness,NA
+758,Diabetes,insulin,NA
+758,Diabetes,bmi,36.3
+758,Diabetes,pedigree,0.258
+758,Diabetes,age,52
+759,No diabetes,pregnancies,1
+759,No diabetes,glucose,106
+759,No diabetes,blood_pressure,76
+759,No diabetes,skin_thickness,NA
+759,No diabetes,insulin,NA
+759,No diabetes,bmi,37.5
+759,No diabetes,pedigree,0.197
+759,No diabetes,age,26
+760,Diabetes,pregnancies,6
+760,Diabetes,glucose,190
+760,Diabetes,blood_pressure,92
+760,Diabetes,skin_thickness,NA
+760,Diabetes,insulin,NA
+760,Diabetes,bmi,35.5
+760,Diabetes,pedigree,0.278
+760,Diabetes,age,66
+761,No diabetes,pregnancies,2
+761,No diabetes,glucose,88
+761,No diabetes,blood_pressure,58
+761,No diabetes,skin_thickness,26
+761,No diabetes,insulin,16
+761,No diabetes,bmi,28.4
+761,No diabetes,pedigree,0.766
+761,No diabetes,age,22
+762,Diabetes,pregnancies,9
+762,Diabetes,glucose,170
+762,Diabetes,blood_pressure,74
+762,Diabetes,skin_thickness,31
+762,Diabetes,insulin,NA
+762,Diabetes,bmi,44
+762,Diabetes,pedigree,0.403
+762,Diabetes,age,43
+763,No diabetes,pregnancies,9
+763,No diabetes,glucose,89
+763,No diabetes,blood_pressure,62
+763,No diabetes,skin_thickness,NA
+763,No diabetes,insulin,NA
+763,No diabetes,bmi,22.5
+763,No diabetes,pedigree,0.142
+763,No diabetes,age,33
+764,No diabetes,pregnancies,10
+764,No diabetes,glucose,101
+764,No diabetes,blood_pressure,76
+764,No diabetes,skin_thickness,48
+764,No diabetes,insulin,180
+764,No diabetes,bmi,32.9
+764,No diabetes,pedigree,0.171
+764,No diabetes,age,63
+765,No diabetes,pregnancies,2
+765,No diabetes,glucose,122
+765,No diabetes,blood_pressure,70
+765,No diabetes,skin_thickness,27
+765,No diabetes,insulin,NA
+765,No diabetes,bmi,36.8
+765,No diabetes,pedigree,0.34
+765,No diabetes,age,27
+766,No diabetes,pregnancies,5
+766,No diabetes,glucose,121
+766,No diabetes,blood_pressure,72
+766,No diabetes,skin_thickness,23
+766,No diabetes,insulin,112
+766,No diabetes,bmi,26.2
+766,No diabetes,pedigree,0.245
+766,No diabetes,age,30
+767,Diabetes,pregnancies,1
+767,Diabetes,glucose,126
+767,Diabetes,blood_pressure,60
+767,Diabetes,skin_thickness,NA
+767,Diabetes,insulin,NA
+767,Diabetes,bmi,30.1
+767,Diabetes,pedigree,0.349
+767,Diabetes,age,47
+768,No diabetes,pregnancies,1
+768,No diabetes,glucose,93
+768,No diabetes,blood_pressure,70
+768,No diabetes,skin_thickness,31
+768,No diabetes,insulin,NA
+768,No diabetes,bmi,30.4
+768,No diabetes,pedigree,0.315
+768,No diabetes,age,23

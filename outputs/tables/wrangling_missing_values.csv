@@ -1,0 +1,6 @@
+variable,zeros_recoded_to_NA,pct_missing
+glucose,5,0.7
+blood_pressure,35,4.6
+skin_thickness,227,29.6
+insulin,374,48.7
+bmi,11,1.4
