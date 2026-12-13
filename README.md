@@ -2,7 +2,6 @@
 
 **IS 6114 Data Analytics – Course Project, First Semester 2026/2027**
 
-Group: Abdulmalik Almonif · [Group member 2] · [Group member 3]
 
 ## Question
 
