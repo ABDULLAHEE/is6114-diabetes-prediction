@@ -1,0 +1,11 @@
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+*.log
+report/*.tex
+report/*_files/
+slides/*.jpg
+slides/*.pdf
+node_modules/
+outputs/models/*.rds
