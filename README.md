@@ -82,8 +82,10 @@ To rebuild the slides (optional): `npm install pptxgenjs` and run `node slides/b
 | Member | Main responsibility |
 |---|---|
 | Abdulmalik Almonif | Machine learning, integration, report assembly |
-| [Group member 2] | Data wrangling and EDA |
-| [Group member 3] | Statistical analysis and presentation |
+| Abdullah Bin Talib | Data wrangling and EDA |
+| Abdullah  albishi | Statistical analysis and presentation |
+| Mamdoh Fahad Alenazi | report assembly, final revision |
+
 
 ## References
 
