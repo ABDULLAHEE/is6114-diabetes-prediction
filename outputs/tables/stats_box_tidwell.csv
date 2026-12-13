@@ -1,0 +1,7 @@
+term,p_value
+glucose,0.282
+bmi,0.0901
+age,6.57e-6
+pedigree,0.0097
+blood_pressure,0.989
+preg1,0.457

@@ -1,0 +1,9 @@
+variable,shapiro_W,p_value,normal_at_5pct
+pregnancies,0.904,1.6100000000000001e-21,FALSE
+glucose,0.97,1.72e-11,FALSE
+blood_pressure,0.99,9.45e-5,FALSE
+skin_thickness,0.968,1.78e-9,FALSE
+insulin,0.804,1.7e-21,FALSE
+bmi,0.98,8.56e-9,FALSE
+pedigree,0.837,2.4800000000000003e-27,FALSE
+age,0.875,2.4e-24,FALSE
