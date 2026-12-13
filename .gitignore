@@ -4,8 +4,11 @@
 .Ruserdata
 *.log
 report/*.tex
+report/*
 report/*_files/
 slides/*.jpg
 slides/*.pdf
+
+slides/*
 node_modules/
 outputs/models/*.rds
